@@ -24,3 +24,9 @@ VLESS Reality نگه داشته می‌شوند.
 
 - **Xray clients:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.txt
 - **keqdroid / FlClash:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.yaml
+
+
+## Separate NodesRadar subscription (wbnet-radar)
+
+- **Xray clients:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt
+- **keqdroid / FlClash:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.yaml
