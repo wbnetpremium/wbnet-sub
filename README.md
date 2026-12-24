@@ -1,5 +1,8 @@
 # wbnet-sub
 
+## [one-click import page](https://muse.ai/s/sbhy-wbnet-xml7jxjxmxzxxwxtxe/r8iK1AnFLoG3DRwqI7SHYckqE-kUDdKJXLu6_O3yAP4)
+
+
 ## درباره
 
 این مخزن، سابسکریپشن خودکار و به‌روزشوندهٔ VLESS Reality از VPN CLUB است که هر ۶ ساعت از منبع‌های زیادی به‌روزرسانی می‌شود و فقط نودهای معتبر Reality در آن نگه داشته می‌شوند تا دسترسی آزاد و بدون محدودیت به اینترنت داشته باشید.
