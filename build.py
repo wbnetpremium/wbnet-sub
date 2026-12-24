@@ -43,7 +43,7 @@ def add(p):
         return
     seen.add(key)
     p = dict(p)
-    p['name'] = f"{p.get('name') or 'wbnet'}-{len(proxies)+1}"[:80]
+    p['name'] = f"wbnet-{len(proxies)+1}"
     proxies.append(p)
 
 def parse_link(line):
