@@ -21,6 +21,15 @@ with concurrent.futures.ThreadPoolExecutor(20) as ex:
 
 proxies, seen = [], set()
 
+
+COUNTRIES={'US': 'USA', 'DE': 'Germany', 'NL': 'Netherlands', 'FR': 'France', 'GB': 'UK', 'FI': 'Finland', 'SE': 'Sweden', 'PL': 'Poland', 'TR': 'Turkey', 'AE': 'UAE', 'SG': 'Singapore', 'JP': 'Japan', 'KR': 'South Korea', 'HK': 'Hong Kong', 'TW': 'Taiwan', 'CA': 'Canada', 'AU': 'Australia', 'CH': 'Switzerland', 'AT': 'Austria', 'IT': 'Italy', 'ES': 'Spain', 'NO': 'Norway', 'DK': 'Denmark', 'CZ': 'Czechia', 'RO': 'Romania', 'BG': 'Bulgaria', 'UA': 'Ukraine', 'RU': 'Russia', 'KZ': 'Kazakhstan', 'AM': 'Armenia', 'GE': 'Georgia', 'AZ': 'Azerbaijan', 'LV': 'Latvia', 'LT': 'Lithuania', 'EE': 'Estonia', 'IE': 'Ireland', 'BE': 'Belgium', 'PT': 'Portugal', 'GR': 'Greece', 'HU': 'Hungary', 'SK': 'Slovakia', 'HR': 'Croatia', 'RS': 'Serbia', 'MD': 'Moldova', 'IN': 'India', 'ID': 'Indonesia', 'MY': 'Malaysia', 'TH': 'Thailand', 'VN': 'Vietnam', 'PH': 'Philippines', 'BR': 'Brazil', 'MX': 'Mexico', 'AR': 'Argentina', 'CL': 'Chile', 'ZA': 'South Africa', 'EG': 'Egypt', 'SA': 'Saudi Arabia', 'QA': 'Qatar', 'KW': 'Kuwait', 'IQ': 'Iraq', 'PK': 'Pakistan', 'AF': 'Afghanistan', 'UZ': 'Uzbekistan', 'KG': 'Kyrgyzstan', 'TJ': 'Tajikistan', 'TM': 'Turkmenistan', 'BY': 'Belarus', 'IS': 'Iceland', 'LU': 'Luxembourg', 'MT': 'Malta', 'CY': 'Cyprus', 'AL': 'Albania', 'MK': 'North Macedonia', 'ME': 'Montenegro', 'BA': 'Bosnia', 'SI': 'Slovenia', 'NZ': 'New Zealand', 'IL': 'Israel', 'LB': 'Lebanon', 'JO': 'Jordan', 'OM': 'Oman', 'BH': 'Bahrain'}
+def country_of(name):
+    m=re.search(r'[\U0001F1E6-\U0001F1FF]{2}', str(name or ''))
+    if not m: return ''
+    flag=m.group(0)
+    code=''.join(chr(ord(c)-0x1F1E6+65) for c in flag)
+    return flag+' '+COUNTRIES.get(code, code)
+
 def add(p):
     if not isinstance(p, dict) or p.get('type') != 'vless':
         return
@@ -43,7 +52,8 @@ def add(p):
         return
     seen.add(key)
     p = dict(p)
-    flag=''.join(re.findall(r'[\U0001F1E6-\U0001F1FF]{2}', str(p.get('name') or ''))[:1]); p['name']=f"wbnet-{flag}-{len(proxies)+1}" if flag else f"wbnet-{len(proxies)+1}"
+    c=country_of(p.get('name'))
+    p['name'] = f"wbnet-{c}-{len(proxies)+1}" if c else f"wbnet-{len(proxies)+1}"
     proxies.append(p)
 
 def parse_link(line):
