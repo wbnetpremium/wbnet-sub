@@ -146,3 +146,31 @@ doc = {'mixed-port': 7890, 'allow-lan': False, 'mode': 'rule', 'log-level': 'inf
            {'name': 'SELECT', 'type': 'select', 'proxies': ['AUTO'] + names}],
        'rules': ['GEOIP,IR,DIRECT', 'MATCH,SELECT']}
 yaml.safe_dump(doc, open('wbnet.yaml', 'w'), allow_unicode=True, sort_keys=False, width=200)
+
+
+# --- separate Russian source (igareck), kept apart from main sub ---
+proxies, seen = [], set()
+ru = fetch('https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt')
+if ru:
+    for line in ru.decode('utf-8','ignore').splitlines():
+        parse_link(line)
+for i,p in enumerate(proxies,1):
+    p['name'] = p['name'].replace('wbnet-','wbnet-ru-',1)
+print('ru nodes:', len(proxies))
+lines=[]
+for x in proxies:
+    ro=x.get('reality-opts') or {}
+    q={'type':x.get('network','tcp'),'security':'reality','pbk':ro.get('public-key',''),'sid':ro.get('short-id',''),'sni':x.get('servername',''),'fp':x.get('client-fingerprint','chrome')}
+    if x.get('flow'): q['flow']=x['flow']
+    q={k:v for k,v in q.items() if v not in ('',None)}
+    lines.append(f"vless://{x['uuid']}@{x['server']}:{x['port']}?{urlencode(q)}#{quote(x['name'])}")
+if len(lines)>=20:
+    open('ru.txt','w').write('\n'.join(lines)+'\n')
+    names=[p['name'] for p in proxies]
+    doc={'mixed-port':7890,'allow-lan':False,'mode':'rule','log-level':'info','ipv6':True,'unified-delay':True,
+         'dns':{'enable':True,'enhanced-mode':'fake-ip','fake-ip-range':'198.18.0.1/16','nameserver':['1.1.1.1','8.8.8.8']},
+         'proxies':proxies,
+         'proxy-groups':[{'name':'AUTO','type':'url-test','url':'http://www.gstatic.com/generate_204','interval':300,'tolerance':50,'proxies':names},
+                         {'name':'SELECT','type':'select','proxies':['AUTO']+names}],
+         'rules':['GEOIP,IR,DIRECT','MATCH,SELECT']}
+    yaml.safe_dump(doc, open('ru.yaml','w'), allow_unicode=True, sort_keys=False, width=200)
