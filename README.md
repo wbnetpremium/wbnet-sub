@@ -7,3 +7,7 @@ VLESS Reality نگه داشته می‌شوند.
 
 - `sub.txt` — لینک‌های vless برای ZedSecure و کلاینت‌های Xray
 - `wbnet.yaml` — کانفیگ Mihomo برای FlClash و keqdroid
+## Subscription links
+
+- **ZedSecure / Xray clients:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt
+- **keqdroid / FlClash (mihomo):** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/wbnet.yaml
