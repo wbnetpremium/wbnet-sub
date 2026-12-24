@@ -9,5 +9,5 @@ VLESS Reality نگه داشته می‌شوند.
 - `wbnet.yaml` — کانفیگ Mihomo برای FlClash و keqdroid
 ## Subscription links
 
-- **ZedSecure / Xray clients:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt
+- **ZedSecure, v2rayNG, v2rayN, Hiddify, Streisand and other Xray clients:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt
 - **keqdroid / FlClash (mihomo):** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/wbnet.yaml
