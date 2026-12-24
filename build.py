@@ -178,7 +178,7 @@ if len(lines)>=20:
 
 # --- separate NodesRadar recommended source ---
 proxies, seen = [], set()
-rd = fetch('https://radarhub.top/v2ray.txt')
+rd = fetch('https://radarhub.top/by-protocol/vless.txt')
 if rd:
     text = rd.decode('utf-8','ignore')
     if '://' not in text[:2000]:
