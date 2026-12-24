@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Fetch subscription sources, keep only valid VLESS Reality nodes,
+write sub.txt (share links) and wbnet.yaml (mihomo)."""
+import urllib.request, concurrent.futures, base64, re, uuid
+from urllib.parse import urlparse, parse_qs, unquote, quote, urlencode
+
+import yaml
+
+urls = [l.strip() for l in open('subs.txt') if l.strip()]
+
+def fetch(u):
+    try:
+        req = urllib.request.Request(u, headers={'User-Agent': 'clash-meta'})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            return r.read(8000000)
+    except Exception:
+        return b''
+
+with concurrent.futures.ThreadPoolExecutor(20) as ex:
+    datas = list(ex.map(fetch, urls))
+
+proxies, seen = [], set()
+
+def add(p):
+    if not isinstance(p, dict) or p.get('type') != 'vless':
+        return
+    ro = p.get('reality-opts') or {}
+    pk = str(ro.get('public-key', '')).strip()
+    if len(pk) != 43 or len(set(pk)) < 8:
+        return
+    try:
+        raw = base64.urlsafe_b64decode(pk + '=')
+        if len(raw) != 32:
+            return
+        uuid.UUID(str(p.get('uuid', '')))
+        port = int(p.get('port', 0))
+        if not 1 <= port <= 65535 or not p.get('server') or ' ' in str(p['server']):
+            return
+    except Exception:
+        return
+    key = (str(p['server']), port, str(p['uuid']))
+    if key in seen:
+        return
+    seen.add(key)
+    p = dict(p)
+    p['name'] = f"{p.get('name') or 'wbnet'}-{len(proxies)+1}"[:80]
+    proxies.append(p)
+
+def parse_link(line):
+    line = line.strip()
+    if not line.lower().startswith('vless://'):
+        return
+    try:
+        u = urlparse(line)
+        q = {k: v[0] for k, v in parse_qs(u.query).items()}
+        if q.get('security') != 'reality':
+            return
+        p = {'name': unquote(u.fragment) if u.fragment else 'wbnet',
+             'type': 'vless', 'server': u.hostname, 'port': u.port or 443,
+             'uuid': unquote(u.username or ''), 'udp': True, 'tls': True,
+             'servername': q.get('sni') or q.get('host') or u.hostname,
+             'client-fingerprint': q.get('fp', 'chrome'),
+             'reality-opts': {'public-key': q.get('pbk', ''), 'short-id': q.get('sid', '')}}
+        net = q.get('type', 'tcp')
+        if net == 'ws':
+            p['network'] = 'ws'
+            p['ws-opts'] = {'path': q.get('path', '/'), 'headers': {'Host': q.get('host', '')}}
+        elif net == 'grpc':
+            p['network'] = 'grpc'
+            p['grpc-opts'] = {'grpc-service-name': q.get('serviceName', '')}
+        elif net in ('xhttp', 'splithttp'):
+            p['network'] = 'xhttp'
+            p['xhttp-opts'] = {'path': q.get('path', '/'), 'host': q.get('host', '')}
+        if q.get('flow'):
+            p['flow'] = q['flow']
+        add(p)
+    except Exception:
+        pass
+
+for data in datas:
+    if not data:
+        continue
+    text = data.decode('utf-8', 'ignore')
+    if 'proxies:' in text[:5000]:
+        try:
+            doc = yaml.safe_load(text)
+            for p in (doc or {}).get('proxies', [])[:500]:
+                add(p)
+            continue
+        except Exception:
+            pass
+    if '://' not in text[:2000]:
+        try:
+            text = base64.b64decode(re.sub(r'\s', '', text) + '==').decode('utf-8', 'ignore')
+        except Exception:
+            continue
+    for line in text.splitlines()[:1000]:
+        parse_link(line)
+
+print('vless reality nodes:', len(proxies))
+
+lines = []
+for x in proxies:
+    ro = x.get('reality-opts') or {}
+    q = {'type': x.get('network', 'tcp'), 'security': 'reality',
+         'pbk': ro.get('public-key', ''), 'sid': ro.get('short-id', ''),
+         'sni': x.get('servername', ''), 'fp': x.get('client-fingerprint', 'chrome')}
+    if x.get('flow'):
+        q['flow'] = x['flow']
+    net = x.get('network', 'tcp')
+    if net == 'ws':
+        wo = x.get('ws-opts') or {}
+        q['path'] = wo.get('path', '/')
+        q['host'] = (wo.get('headers') or {}).get('Host', '')
+    if net == 'grpc':
+        q['serviceName'] = (x.get('grpc-opts') or {}).get('grpc-service-name', '')
+    if net == 'xhttp':
+        xo = x.get('xhttp-opts') or {}
+        q['path'] = xo.get('path', '/')
+        q['host'] = xo.get('host', '')
+    q = {k: v for k, v in q.items() if v not in ('', None)}
+    lines.append(f"vless://{x['uuid']}@{x['server']}:{x['port']}?{urlencode(q)}#{quote(x['name'])}")
+
+open('sub.txt', 'w').write('\n'.join(lines) + '\n')
+
+names = [p['name'] for p in proxies]
+doc = {'mixed-port': 7890, 'allow-lan': False, 'mode': 'rule', 'log-level': 'info',
+       'ipv6': True, 'unified-delay': True,
+       'dns': {'enable': True, 'enhanced-mode': 'fake-ip',
+               'fake-ip-range': '198.18.0.1/16', 'nameserver': ['1.1.1.1', '8.8.8.8']},
+       'proxies': proxies,
+       'proxy-groups': [
+           {'name': 'AUTO', 'type': 'url-test',
+            'url': 'http://www.gstatic.com/generate_204', 'interval': 300,
+            'tolerance': 50, 'proxies': names},
+           {'name': 'SELECT', 'type': 'select', 'proxies': ['AUTO'] + names}],
+       'rules': ['GEOIP,IR,DIRECT', 'MATCH,SELECT']}
+yaml.safe_dump(doc, open('wbnet.yaml', 'w'), allow_unicode=True, sort_keys=False, width=200)
