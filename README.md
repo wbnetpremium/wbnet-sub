@@ -30,3 +30,46 @@ VLESS Reality نگه داشته می‌شوند.
 
 - **Xray clients:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt
 - **keqdroid / FlClash:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.yaml
+
+
+## One-click import
+
+- **Main — v2rayNG:** [Import main subscription](v2rayng://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt)
+- **Main — Clash / FlClash:** [Import main subscription](clash://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/wbnet.yaml)
+- **Russian (igareck) — v2rayNG:** [Import Russian subscription](v2rayng://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.txt)
+- **Russian (igareck) — Clash / FlClash:** [Import Russian subscription](clash://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.yaml)
+- **NodesRadar (wbnet-radar) — v2rayNG:** [Import wbnet-radar subscription](v2rayng://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt)
+- **NodesRadar (wbnet-radar) — Clash / FlClash:** [Import wbnet-radar subscription](clash://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.yaml)
+
+
+> GitHub does not make custom app schemes clickable in the rendered README, so copy a link below and open/paste it in the app.
+
+### Main (wbnet)
+
+- **v2rayNG:** `v2rayng://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt`
+- **v2rayN:** `v2rayn://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt`
+- **Hiddify:** `hiddify://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt`
+- **FlClash / Clash:** `clash://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/wbnet.yaml`
+- **Streisand:** `streisand://import/https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt`
+- **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/wbnet.yaml#wbnet`
+- **Shadowrocket:** `shadowrocket://add/sub://aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3dibmV0cHJlbWl1bS93Ym5ldC1zdWIvbWFpbi9zdWIudHh0?remark=wbnet`
+
+### Russian (igareck)
+
+- **v2rayNG:** `v2rayng://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.txt`
+- **v2rayN:** `v2rayn://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.txt`
+- **Hiddify:** `hiddify://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.txt`
+- **FlClash / Clash:** `clash://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.yaml`
+- **Streisand:** `streisand://import/https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.txt`
+- **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.yaml#wbnet-ru`
+- **Shadowrocket:** `shadowrocket://add/sub://aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3dibmV0cHJlbWl1bS93Ym5ldC1zdWIvbWFpbi9ydS50eHQ=?remark=wbnet-ru`
+
+### NodesRadar (wbnet-radar)
+
+- **v2rayNG:** `v2rayng://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt`
+- **v2rayN:** `v2rayn://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt`
+- **Hiddify:** `hiddify://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt`
+- **FlClash / Clash:** `clash://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.yaml`
+- **Streisand:** `streisand://import/https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt`
+- **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.yaml#wbnet-radar`
+- **Shadowrocket:** `shadowrocket://add/sub://aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3dibmV0cHJlbWl1bS93Ym5ldC1zdWIvbWFpbi9yYWRhci50eHQ=?remark=wbnet-radar`
