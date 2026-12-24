@@ -43,7 +43,7 @@ def add(p):
         return
     seen.add(key)
     p = dict(p)
-    p['name'] = f"wbnet-{len(proxies)+1}"
+    flag=''.join(re.findall(r'[\U0001F1E6-\U0001F1FF]{2}', str(p.get('name') or ''))[:1]); p['name']=f"wbnet-{flag}-{len(proxies)+1}" if flag else f"wbnet-{len(proxies)+1}"
     proxies.append(p)
 
 def parse_link(line):
