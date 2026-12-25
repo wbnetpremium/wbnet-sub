@@ -178,7 +178,7 @@ if len(lines)>=20:
 
 # --- separate NodesRadar recommended source ---
 proxies, seen = [], set()
-rd = fetch('https://radarhub.top/by-protocol/vless.txt')
+rd = fetch('https://radarhub.top/v2ray.txt')
 if rd:
     text = rd.decode('utf-8','ignore')
     if '://' not in text[:2000]:
@@ -206,3 +206,30 @@ if len(lines)>=10:
                          {'name':'SELECT','type':'select','proxies':['AUTO']+names}],
          'rules':['GEOIP,IR,DIRECT','MATCH,SELECT']}
     yaml.safe_dump(doc, open('radar.yaml','w'), allow_unicode=True, sort_keys=False, width=200)
+
+# --- wbnet-ss (Shadowsocks, separate) ---
+SS_SOURCES = [
+ "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/ss.txt",
+ "https://github.com/zengfr/free-vpn-subscribe/raw/main/vpn_sub_raw_shadowsocks.txt",
+ "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/SS44-gold.txt",
+ "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt",
+ "https://github.com/Epodonios/v2ray-configs/raw/main/Splitted-By-Protocol/ss.txt",
+ "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Splitted-By-Protocol/ss.txt",
+ "https://vless.svinakraft.workers.dev/ss.txt",
+]
+ss_links=[]
+for src in SS_SOURCES:
+    try:
+        text=fetch(src)
+    except Exception:
+        continue
+    for line in text.splitlines():
+        line=line.strip()
+        if line.startswith("ss://"):
+            base=line.split("#")[0]
+            ss_links.append(base)
+ss_links=list(dict.fromkeys(ss_links))
+if len(ss_links)>=10:
+    named=[f"{l}#wbnet-ss-{i+1}" for i,l in enumerate(ss_links)]
+    open("ss.txt","w").write("\n".join(named)+"\n")
+    print("ss nodes:",len(named))
