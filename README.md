@@ -76,3 +76,7 @@ VLESS Reality نگه داشته می‌شوند.
 - **Streisand:** `streisand://import/https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt`
 - **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.yaml#wbnet-radar`
 - **Shadowrocket:** `shadowrocket://add/sub://aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3dibmV0cHJlbWl1bS93Ym5ldC1zdWIvbWFpbi9yYWRhci50eHQ=?remark=wbnet-radar`
+
+### Shadowsocks (wbnet-ss)
+
+- **Subscription:** `https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ss.txt`
