@@ -113,4 +113,4 @@ http://cp.cloudflare.com
 
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-iran.txt
 https://raw.githubusercontent.com/solnce-sb/kisel/main/sub/vless
-https://raw.githubusercontent.com/ByeWhiteLists/ByeWhiteLists2/refs/heads/main/ByeWhiteLists2.txt
+https://raw.githubusercontent.com/hussaroff/lte-universal-checked/main/whitelist.txt
