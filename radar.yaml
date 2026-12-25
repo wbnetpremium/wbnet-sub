@@ -14,19 +14,6 @@ dns:
 proxies:
 - name: wbnet-radar-🇭🇰 Hong Kong-1
   type: vless
-  server: 8.210.92.38
-  port: 443
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  udp: true
-  tls: true
-  servername: www.ebay.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇭🇰 Hong Kong-2
-  type: vless
   server: 187.54.52.254
   port: 15670
   uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
@@ -38,7 +25,7 @@ proxies:
     public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
     short-id: d405e0cb146f67f2
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇭🇰 Hong Kong-3
+- name: wbnet-radar-🇭🇰 Hong Kong-2
   type: vless
   server: 151.247.44.16
   port: 52014
@@ -51,7 +38,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇭🇰 Hong Kong-4
+- name: wbnet-radar-🇭🇰 Hong Kong-3
   type: vless
   server: 151.247.44.7
   port: 52014
@@ -64,7 +51,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇭🇰 Hong Kong-5
+- name: wbnet-radar-🇭🇰 Hong Kong-4
   type: vless
   server: 8.217.1.203
   port: 8443
@@ -77,7 +64,7 @@ proxies:
     public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
     short-id: 0bf55f64
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇯🇵 Japan-6
+- name: wbnet-radar-🇯🇵 Japan-5
   type: vless
   server: 82.47.148.25
   port: 52014
@@ -90,7 +77,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇯🇵 Japan-7
+- name: wbnet-radar-🇯🇵 Japan-6
   type: vless
   server: 82.41.50.104
   port: 20057
@@ -102,7 +89,7 @@ proxies:
   reality-opts:
     public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
     short-id: 46e3b75cd192562a
-- name: wbnet-radar-🇯🇵 Japan-8
+- name: wbnet-radar-🇯🇵 Japan-7
   type: vless
   server: 82.47.148.16
   port: 52014
@@ -115,33 +102,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
+- name: wbnet-radar-🇯🇵 Japan-8
+  type: vless
+  server: 158.101.151.157
+  port: 443
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  flow: xtls-rprx-vision
 - name: wbnet-radar-🇯🇵 Japan-9
-  type: vless
-  server: 82.47.148.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇯🇵 Japan-10
-  type: vless
-  server: 82.47.148.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇯🇵 Japan-11
   type: vless
   server: 116.206.93.33
   port: 443
@@ -154,20 +128,7 @@ proxies:
     public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
     short-id: 9b395e284c122848
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇯🇵 Japan-12
-  type: vless
-  server: 88.216.193.204
-  port: 443
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-  udp: true
-  tls: true
-  servername: jp.bvps.cloud
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
-    short-id: cb8f5700dbc2f15f
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇯🇵 Japan-13
+- name: wbnet-radar-🇯🇵 Japan-10
   type: vless
   server: 136.176.200.7
   port: 52014
@@ -180,7 +141,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇯🇵 Japan-14
+- name: wbnet-radar-🇯🇵 Japan-11
   type: vless
   server: 31.76.91.98
   port: 443
@@ -192,6 +153,44 @@ proxies:
   reality-opts:
     public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
     short-id: bd6f67b6b2152b45
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇯🇵 Japan-12
+  type: vless
+  server: 46.250.250.149
+  port: 2053
+  uuid: 2b15d6db-6642-4a90-9e4a-4ff838f43e67
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+- name: wbnet-radar-🇯🇵 Japan-13
+  type: vless
+  server: 140.238.55.215
+  port: 46935
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  udp: true
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇯🇵 Japan-14
+  type: vless
+  server: 23.175.24.62
+  port: 443
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  udp: true
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: safari
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
   flow: xtls-rprx-vision
 - name: wbnet-radar-🇸🇬 Singapore-15
   type: vless
@@ -208,7 +207,7 @@ proxies:
   flow: xtls-rprx-vision
 - name: wbnet-radar-🇸🇬 Singapore-16
   type: vless
-  server: 149.88.106.72
+  server: 149.88.106.68
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -221,6 +220,32 @@ proxies:
   flow: xtls-rprx-vision
 - name: wbnet-radar-🇸🇬 Singapore-17
   type: vless
+  server: 149.88.106.72
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇸🇬 Singapore-18
+  type: vless
+  server: 178.83.114.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇸🇬 Singapore-19
+  type: vless
   server: 5.34.177.164
   port: 443
   uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
@@ -232,7 +257,19 @@ proxies:
     public-key: cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA
     short-id: b2efed6d157e7bb0
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-18
+- name: wbnet-radar-🇸🇬 Singapore-20
+  type: vless
+  server: 203.27.106.51
+  port: 443
+  uuid: e75a9a41-8a5b-4856-b374-cba1b4e31c38
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ea6ODQW7vOyKr7Xz9fp1hkHIQr-IiR1Id97kocOE4js
+    short-id: 61c7ad85793e9bb4
+- name: wbnet-radar-🇸🇬 Singapore-21
   type: vless
   server: 163.128.98.104
   port: 443
@@ -245,7 +282,7 @@ proxies:
     public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
     short-id: 147ee475565ba91c
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-19
+- name: wbnet-radar-🇸🇬 Singapore-22
   type: vless
   server: 66.90.116.78
   port: 443
@@ -258,7 +295,7 @@ proxies:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
     short-id: e148f71a25c7f167
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-20
+- name: wbnet-radar-🇸🇬 Singapore-23
   type: vless
   server: 147.136.86.16
   port: 52014
@@ -271,7 +308,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-21
+- name: wbnet-radar-🇸🇬 Singapore-24
   type: vless
   server: 147.136.86.7
   port: 52014
@@ -284,20 +321,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-22
-  type: vless
-  server: 149.88.106.68
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-23
+- name: wbnet-radar-🇸🇬 Singapore-25
   type: vless
   server: 149.88.106.76
   port: 52014
@@ -310,7 +334,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-24
+- name: wbnet-radar-🇸🇬 Singapore-26
   type: vless
   server: 149.88.106.76
   port: 8443
@@ -323,7 +347,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-25
+- name: wbnet-radar-🇸🇬 Singapore-27
   type: vless
   server: 149.88.106.81
   port: 8443
@@ -336,7 +360,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-26
+- name: wbnet-radar-🇸🇬 Singapore-28
   type: vless
   server: 149.88.107.35
   port: 52014
@@ -349,7 +373,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-27
+- name: wbnet-radar-🇸🇬 Singapore-29
   type: vless
   server: 149.88.107.38
   port: 52014
@@ -362,7 +386,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-28
+- name: wbnet-radar-🇸🇬 Singapore-30
   type: vless
   server: 149.88.107.38
   port: 8443
@@ -375,7 +399,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-29
+- name: wbnet-radar-🇸🇬 Singapore-31
   type: vless
   server: 149.88.107.40
   port: 8443
@@ -388,7 +412,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-30
+- name: wbnet-radar-🇸🇬 Singapore-32
   type: vless
   server: 149.88.107.54
   port: 52014
@@ -396,12 +420,12 @@ proxies:
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-31
+- name: wbnet-radar-🇸🇬 Singapore-33
   type: vless
   server: 155.117.141.16
   port: 52014
@@ -414,7 +438,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-32
+- name: wbnet-radar-🇸🇬 Singapore-34
   type: vless
   server: 155.117.141.7
   port: 52014
@@ -427,7 +451,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-33
+- name: wbnet-radar-🇸🇬 Singapore-35
   type: vless
   server: 164.37.216.16
   port: 52014
@@ -440,7 +464,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-34
+- name: wbnet-radar-🇸🇬 Singapore-36
   type: vless
   server: 164.37.216.7
   port: 52014
@@ -453,7 +477,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-35
+- name: wbnet-radar-🇸🇬 Singapore-37
   type: vless
   server: 178.83.114.106
   port: 52014
@@ -466,7 +490,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-36
+- name: wbnet-radar-🇸🇬 Singapore-38
   type: vless
   server: 178.83.114.115
   port: 52014
@@ -479,7 +503,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-37
+- name: wbnet-radar-🇸🇬 Singapore-39
   type: vless
   server: 178.83.114.25
   port: 52014
@@ -492,7 +516,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-38
+- name: wbnet-radar-🇸🇬 Singapore-40
   type: vless
   server: 178.83.114.34
   port: 52014
@@ -505,22 +529,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-39
+- name: wbnet-radar-🇸🇬 Singapore-41
   type: vless
   server: 178.83.114.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-40
-  type: vless
-  server: 178.83.114.52
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -531,7 +542,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-41
+- name: wbnet-radar-🇸🇬 Singapore-42
   type: vless
   server: 178.83.114.61
   port: 52014
@@ -544,7 +555,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-42
+- name: wbnet-radar-🇸🇬 Singapore-43
   type: vless
   server: 178.83.114.79
   port: 52014
@@ -557,22 +568,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-43
-  type: vless
-  server: 178.83.114.88
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
 - name: wbnet-radar-🇸🇬 Singapore-44
   type: vless
-  server: 217.119.143.18
+  server: 178.83.114.88
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -585,7 +583,7 @@ proxies:
   flow: xtls-rprx-vision
 - name: wbnet-radar-🇸🇬 Singapore-45
   type: vless
-  server: 217.119.143.9
+  server: 217.119.143.18
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -598,6 +596,19 @@ proxies:
   flow: xtls-rprx-vision
 - name: wbnet-radar-🇸🇬 Singapore-46
   type: vless
+  server: 217.119.143.9
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇸🇬 Singapore-47
+  type: vless
   server: 87.229.48.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -609,7 +620,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-47
+- name: wbnet-radar-🇸🇬 Singapore-48
   type: vless
   server: 95.134.118.16
   port: 52014
@@ -622,7 +633,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-48
+- name: wbnet-radar-🇸🇬 Singapore-49
   type: vless
   server: 95.134.118.7
   port: 52014
@@ -635,7 +646,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-49
+- name: wbnet-radar-🇸🇬 Singapore-50
   type: vless
   server: 66.90.116.135
   port: 443
@@ -648,7 +659,20 @@ proxies:
     public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
     short-id: 3694f3a8e358a29d
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-50
+- name: wbnet-radar-🇸🇬 Singapore-51
+  type: vless
+  server: 146.235.18.14
+  port: 47776
+  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
+  udp: true
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
+    short-id: d819a4be9016
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇸🇬 Singapore-52
   type: vless
   server: 163.128.98.245
   port: 443
@@ -661,7 +685,7 @@ proxies:
     public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
     short-id: f85930b7b7fd1b57
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-51
+- name: wbnet-radar-🇸🇬 Singapore-53
   type: vless
   server: 142.249.63.51
   port: 443
@@ -674,20 +698,7 @@ proxies:
     public-key: 0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4
     short-id: 75f8e8aa8cebf3d9
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-52
-  type: vless
-  server: 96.9.212.155
-  port: 443
-  uuid: e8bc7c8c-835c-485c-844d-d6cec6d2d3b0
-  udp: true
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 2oBpjESCS0Np7XA3MbuPIsImBCZi-Cx3dO1zmuU-vkc
-    short-id: cf2d7ad45f0bca98
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇬 Singapore-53
+- name: wbnet-radar-🇸🇬 Singapore-54
   type: vless
   server: 140.245.113.33
   port: 443
@@ -700,46 +711,7 @@ proxies:
     public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
     short-id: c940a3b6d60b8611
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-54
-  type: vless
-  server: 170.62.194.102
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  servername: anytype.io
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
 - name: wbnet-radar-🇩🇪 Germany-55
-  type: vless
-  server: 170.62.194.104
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  servername: anytype.io
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-56
-  type: vless
-  server: 170.62.194.101
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  servername: anytype.io
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-57
   type: vless
   server: 158.173.196.71
   port: 52014
@@ -752,7 +724,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-58
+- name: wbnet-radar-🇩🇪 Germany-56
   type: vless
   server: 87.86.210.16
   port: 52014
@@ -765,7 +737,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-59
+- name: wbnet-radar-🇩🇪 Germany-57
   type: vless
   server: 64.204.147.97
   port: 52014
@@ -778,7 +750,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-60
+- name: wbnet-radar-🇩🇪 Germany-58
   type: vless
   server: 64.204.147.178
   port: 52014
@@ -791,7 +763,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-61
+- name: wbnet-radar-🇩🇪 Germany-59
   type: vless
   server: 217.216.246.7
   port: 52014
@@ -804,7 +776,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-62
+- name: wbnet-radar-🇩🇪 Germany-60
   type: vless
   server: 151.242.31.106
   port: 52014
@@ -817,7 +789,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-63
+- name: wbnet-radar-🇩🇪 Germany-61
   type: vless
   server: 151.242.31.79
   port: 52014
@@ -830,7 +802,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-64
+- name: wbnet-radar-🇩🇪 Germany-62
   type: vless
   server: 217.216.243.7
   port: 52014
@@ -843,7 +815,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-65
+- name: wbnet-radar-🇩🇪 Germany-63
   type: vless
   server: 151.242.31.187
   port: 52014
@@ -856,7 +828,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-66
+- name: wbnet-radar-🇩🇪 Germany-64
   type: vless
   server: 144.31.125.60
   port: 443
@@ -869,20 +841,7 @@ proxies:
     public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
     short-id: 85c86a9863
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-67
-  type: vless
-  server: 64.204.147.142
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-68
+- name: wbnet-radar-🇩🇪 Germany-65
   type: vless
   server: 151.242.31.169
   port: 52014
@@ -895,7 +854,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-69
+- name: wbnet-radar-🇩🇪 Germany-66
   type: vless
   server: 151.242.31.160
   port: 52014
@@ -908,7 +867,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-70
+- name: wbnet-radar-🇩🇪 Germany-67
   type: vless
   server: 64.204.147.133
   port: 52014
@@ -921,7 +880,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-71
+- name: wbnet-radar-🇩🇪 Germany-68
   type: vless
   server: 151.242.31.142
   port: 52014
@@ -934,7 +893,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-72
+- name: wbnet-radar-🇩🇪 Germany-69
   type: vless
   server: 151.242.31.115
   port: 52014
@@ -947,33 +906,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-73
-  type: vless
-  server: 64.204.147.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-74
-  type: vless
-  server: 178.208.186.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-75
+- name: wbnet-radar-🇩🇪 Germany-70
   type: vless
   server: 151.242.31.34
   port: 52014
@@ -986,7 +919,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-76
+- name: wbnet-radar-🇩🇪 Germany-71
   type: vless
   server: 151.242.31.88
   port: 52014
@@ -999,20 +932,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-77
-  type: vless
-  server: 64.204.147.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-78
+- name: wbnet-radar-🇩🇪 Germany-72
   type: vless
   server: 151.242.31.43
   port: 52014
@@ -1025,20 +945,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-79
-  type: vless
-  server: 82.153.62.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-80
+- name: wbnet-radar-🇩🇪 Germany-73
   type: vless
   server: 82.153.62.106
   port: 52014
@@ -1051,397 +958,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-81
-  type: vless
-  server: 82.153.62.188
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-82
-  type: vless
-  server: 141.147.61.235
-  port: 26261
-  uuid: 0a66dfee-7f0c-4a19-b2de-ba632facc32e
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg
-    short-id: ''
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-83
-  type: vless
-  server: 151.242.31.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-84
-  type: vless
-  server: 151.242.31.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-85
-  type: vless
-  server: 158.173.198.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-86
-  type: vless
-  server: 158.173.198.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-87
-  type: vless
-  server: 158.173.199.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-88
-  type: vless
-  server: 185.176.204.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-89
-  type: vless
-  server: 186.241.190.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-90
-  type: vless
-  server: 194.45.47.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-91
-  type: vless
-  server: 212.135.83.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-92
-  type: vless
-  server: 212.60.154.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-93
-  type: vless
-  server: 217.216.242.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-94
-  type: vless
-  server: 57.129.76.128
-  port: 8443
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: adfstat.yandex.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-95
-  type: vless
-  server: 62.41.37.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-96
-  type: vless
-  server: 64.204.147.115
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-97
-  type: vless
-  server: 64.204.147.151
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-98
-  type: vless
-  server: 64.204.147.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-99
-  type: vless
-  server: 64.204.147.187
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-100
-  type: vless
-  server: 64.204.147.223
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-101
-  type: vless
-  server: 64.204.147.241
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-102
-  type: vless
-  server: 64.204.147.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-103
-  type: vless
-  server: 82.153.62.134
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-104
-  type: vless
-  server: 82.153.62.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-105
-  type: vless
-  server: 87.82.206.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-106
-  type: vless
-  server: 87.82.206.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-107
-  type: vless
-  server: 87.86.208.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-108
-  type: vless
-  server: 87.86.208.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-109
-  type: vless
-  server: 104.224.47.183
-  port: 443
-  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
-  udp: true
-  tls: true
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-110
-  type: vless
-  server: 31.172.71.141
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  servername: anytype.io
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-111
+- name: wbnet-radar-🇩🇪 Germany-74
   type: vless
   server: 195.252.179.1
   port: 443
@@ -1454,33 +971,7 @@ proxies:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
     short-id: 1c3e8241a8743df9
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-112
-  type: vless
-  server: 151.242.31.124
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-113
-  type: vless
-  server: 151.242.31.133
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-114
+- name: wbnet-radar-🇩🇪 Germany-75
   type: vless
   server: 151.242.31.151
   port: 52014
@@ -1488,25 +979,25 @@ proxies:
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-115
+- name: wbnet-radar-🇩🇪 Germany-76
   type: vless
-  server: 151.242.31.178
+  server: 151.242.31.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-116
+- name: wbnet-radar-🇩🇪 Germany-77
   type: vless
   server: 151.242.31.196
   port: 52014
@@ -1514,12 +1005,12 @@ proxies:
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-117
+- name: wbnet-radar-🇩🇪 Germany-78
   type: vless
   server: 151.242.31.61
   port: 52014
@@ -1527,25 +1018,12 @@ proxies:
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-118
-  type: vless
-  server: 151.242.31.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
   client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-119
+- name: wbnet-radar-🇩🇪 Germany-79
   type: vless
   server: 151.242.31.97
   port: 52014
@@ -1553,25 +1031,12 @@ proxies:
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-120
-  type: vless
-  server: 158.173.196.80
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
   client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-121
+- name: wbnet-radar-🇩🇪 Germany-80
   type: vless
   server: 158.173.197.16
   port: 52014
@@ -1584,9 +1049,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-122
+- name: wbnet-radar-🇩🇪 Germany-81
   type: vless
-  server: 158.173.197.7
+  server: 158.173.198.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1597,9 +1062,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-123
+- name: wbnet-radar-🇩🇪 Germany-82
   type: vless
-  server: 158.173.199.16
+  server: 158.173.198.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1610,9 +1075,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-124
+- name: wbnet-radar-🇩🇪 Germany-83
   type: vless
-  server: 186.241.190.16
+  server: 158.173.199.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1623,35 +1088,74 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-125
+- name: wbnet-radar-🇩🇪 Germany-84
   type: vless
-  server: 212.60.154.16
+  server: 186.241.190.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-126
+- name: wbnet-radar-🇩🇪 Germany-85
   type: vless
-  server: 57.129.76.106
+  server: 194.45.47.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-127
+- name: wbnet-radar-🇩🇪 Germany-86
   type: vless
-  server: 57.129.76.106
+  server: 212.135.83.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-87
+  type: vless
+  server: 212.60.154.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-88
+  type: vless
+  server: 217.216.242.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-89
+  type: vless
+  server: 57.129.76.128
   port: 8443
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1662,33 +1166,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-128
+- name: wbnet-radar-🇩🇪 Germany-90
   type: vless
-  server: 57.129.76.107
-  port: 8443
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: adfstat.yandex.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-129
-  type: vless
-  server: 57.129.76.111
+  server: 62.41.37.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-130
+- name: wbnet-radar-🇩🇪 Germany-91
   type: vless
   server: 64.204.147.106
   port: 52014
@@ -1701,9 +1192,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-131
+- name: wbnet-radar-🇩🇪 Germany-92
   type: vless
-  server: 64.204.147.124
+  server: 64.204.147.115
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1714,87 +1205,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-132
+- name: wbnet-radar-🇩🇪 Germany-93
   type: vless
-  server: 64.204.147.196
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-133
-  type: vless
-  server: 64.204.147.205
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-134
-  type: vless
-  server: 64.204.147.214
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-135
-  type: vless
-  server: 64.204.147.52
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-136
-  type: vless
-  server: 64.204.147.61
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-137
-  type: vless
-  server: 64.204.147.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-138
-  type: vless
-  server: 82.153.62.115
+  server: 64.204.147.151
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1805,7 +1218,360 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-139
+- name: wbnet-radar-🇩🇪 Germany-94
+  type: vless
+  server: 64.204.147.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-95
+  type: vless
+  server: 64.204.147.223
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-96
+  type: vless
+  server: 87.82.206.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-97
+  type: vless
+  server: 87.82.206.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-98
+  type: vless
+  server: 87.86.208.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-99
+  type: vless
+  server: 87.86.208.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-100
+  type: vless
+  server: 104.224.47.183
+  port: 443
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  udp: true
+  tls: true
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-101
+  type: vless
+  server: 31.172.71.141
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  tls: true
+  servername: anytype.io
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-102
+  type: vless
+  server: 141.147.61.235
+  port: 26261
+  uuid: 0a66dfee-7f0c-4a19-b2de-ba632facc32e
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg
+    short-id: ''
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-103
+  type: vless
+  server: 45.86.158.205
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  tls: true
+  servername: c624e4g.de22.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg
+    short-id: c65dcdc7948e0259
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 475640fa45ba
+- name: wbnet-radar-🇩🇪 Germany-104
+  type: vless
+  server: 151.242.31.124
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-105
+  type: vless
+  server: 151.242.31.133
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-106
+  type: vless
+  server: 151.242.31.178
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-107
+  type: vless
+  server: 151.242.31.52
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-108
+  type: vless
+  server: 151.242.31.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-109
+  type: vless
+  server: 158.173.196.80
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-110
+  type: vless
+  server: 158.173.197.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-111
+  type: vless
+  server: 158.173.199.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-112
+  type: vless
+  server: 178.208.179.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-113
+  type: vless
+  server: 185.176.204.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-114
+  type: vless
+  server: 186.241.190.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-115
+  type: vless
+  server: 212.135.82.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-116
+  type: vless
+  server: 212.60.154.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-117
+  type: vless
+  server: 57.129.76.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-118
+  type: vless
+  server: 57.129.76.106
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-119
+  type: vless
+  server: 57.129.76.111
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-120
+  type: vless
+  server: 64.204.147.187
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-121
   type: vless
   server: 87.83.235.16
   port: 52014
@@ -1818,7 +1584,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-140
+- name: wbnet-radar-🇩🇪 Germany-122
   type: vless
   server: 87.83.235.7
   port: 52014
@@ -1831,7 +1597,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-141
+- name: wbnet-radar-🇩🇪 Germany-123
   type: vless
   server: 87.86.210.7
   port: 52014
@@ -1844,7 +1610,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-142
+- name: wbnet-radar-🇩🇪 Germany-124
   type: vless
   server: 95.177.109.34
   port: 52014
@@ -1852,12 +1618,12 @@ proxies:
   udp: true
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-143
+- name: wbnet-radar-🇩🇪 Germany-125
   type: vless
   server: 95.177.109.35
   port: 52014
@@ -1870,7 +1636,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-144
+- name: wbnet-radar-🇩🇪 Germany-126
   type: vless
   server: 95.177.109.41
   port: 52014
@@ -1883,7 +1649,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-145
+- name: wbnet-radar-🇩🇪 Germany-127
+  type: vless
+  server: 104.224.47.123
+  port: 443
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  udp: true
+  tls: true
+  servername: mother-earth.fyi
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  flow: xtls-rprx-vision
+- name: wbnet-radar-🇩🇪 Germany-128
   type: vless
   server: 82.39.171.12
   port: 443
@@ -1896,20 +1675,7 @@ proxies:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇩🇪 Germany-146
-  type: vless
-  server: 151.245.74.121
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: true
-  servername: anytype.io
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
-- name: wbnet-radar-🇸🇪 Sweden-147
+- name: wbnet-radar-🇸🇪 Sweden-129
   type: vless
   server: 85.117.240.159
   port: 443
@@ -1921,7 +1687,7 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
-- name: wbnet-radar-🇦🇺 Australia-148
+- name: wbnet-radar-🇦🇺 Australia-130
   type: vless
   server: 155.117.215.16
   port: 52014
@@ -1934,7 +1700,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇦🇺 Australia-149
+- name: wbnet-radar-🇦🇺 Australia-131
   type: vless
   server: 82.110.49.16
   port: 52014
@@ -1947,7 +1713,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇦🇺 Australia-150
+- name: wbnet-radar-🇦🇺 Australia-132
   type: vless
   server: 82.110.49.7
   port: 52014
@@ -1960,7 +1726,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇻🇳 Vietnam-151
+- name: wbnet-radar-🇮🇳 India-133
+  type: vless
+  server: 178.212.35.198
+  port: 443
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+- name: wbnet-radar-🇻🇳 Vietnam-134
   type: vless
   server: 171.244.3.2
   port: 52014
@@ -1973,19 +1751,18 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   flow: xtls-rprx-vision
-- name: wbnet-radar-🇻🇳 Vietnam-152
+- name: wbnet-radar-🇹🇭 Thailand-135
   type: vless
-  server: 171.244.3.5
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 119.59.98.52
+  port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
   udp: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  flow: xtls-rprx-vision
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+    short-id: a6d88500078b6e0e
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -1997,7 +1774,7 @@ proxy-groups:
   - wbnet-radar-🇭🇰 Hong Kong-2
   - wbnet-radar-🇭🇰 Hong Kong-3
   - wbnet-radar-🇭🇰 Hong Kong-4
-  - wbnet-radar-🇭🇰 Hong Kong-5
+  - wbnet-radar-🇯🇵 Japan-5
   - wbnet-radar-🇯🇵 Japan-6
   - wbnet-radar-🇯🇵 Japan-7
   - wbnet-radar-🇯🇵 Japan-8
@@ -2046,7 +1823,7 @@ proxy-groups:
   - wbnet-radar-🇸🇬 Singapore-51
   - wbnet-radar-🇸🇬 Singapore-52
   - wbnet-radar-🇸🇬 Singapore-53
-  - wbnet-radar-🇩🇪 Germany-54
+  - wbnet-radar-🇸🇬 Singapore-54
   - wbnet-radar-🇩🇪 Germany-55
   - wbnet-radar-🇩🇪 Germany-56
   - wbnet-radar-🇩🇪 Germany-57
@@ -2121,30 +1898,13 @@ proxy-groups:
   - wbnet-radar-🇩🇪 Germany-126
   - wbnet-radar-🇩🇪 Germany-127
   - wbnet-radar-🇩🇪 Germany-128
-  - wbnet-radar-🇩🇪 Germany-129
-  - wbnet-radar-🇩🇪 Germany-130
-  - wbnet-radar-🇩🇪 Germany-131
-  - wbnet-radar-🇩🇪 Germany-132
-  - wbnet-radar-🇩🇪 Germany-133
-  - wbnet-radar-🇩🇪 Germany-134
-  - wbnet-radar-🇩🇪 Germany-135
-  - wbnet-radar-🇩🇪 Germany-136
-  - wbnet-radar-🇩🇪 Germany-137
-  - wbnet-radar-🇩🇪 Germany-138
-  - wbnet-radar-🇩🇪 Germany-139
-  - wbnet-radar-🇩🇪 Germany-140
-  - wbnet-radar-🇩🇪 Germany-141
-  - wbnet-radar-🇩🇪 Germany-142
-  - wbnet-radar-🇩🇪 Germany-143
-  - wbnet-radar-🇩🇪 Germany-144
-  - wbnet-radar-🇩🇪 Germany-145
-  - wbnet-radar-🇩🇪 Germany-146
-  - wbnet-radar-🇸🇪 Sweden-147
-  - wbnet-radar-🇦🇺 Australia-148
-  - wbnet-radar-🇦🇺 Australia-149
-  - wbnet-radar-🇦🇺 Australia-150
-  - wbnet-radar-🇻🇳 Vietnam-151
-  - wbnet-radar-🇻🇳 Vietnam-152
+  - wbnet-radar-🇸🇪 Sweden-129
+  - wbnet-radar-🇦🇺 Australia-130
+  - wbnet-radar-🇦🇺 Australia-131
+  - wbnet-radar-🇦🇺 Australia-132
+  - wbnet-radar-🇮🇳 India-133
+  - wbnet-radar-🇻🇳 Vietnam-134
+  - wbnet-radar-🇹🇭 Thailand-135
 - name: SELECT
   type: select
   proxies:
@@ -2153,7 +1913,7 @@ proxy-groups:
   - wbnet-radar-🇭🇰 Hong Kong-2
   - wbnet-radar-🇭🇰 Hong Kong-3
   - wbnet-radar-🇭🇰 Hong Kong-4
-  - wbnet-radar-🇭🇰 Hong Kong-5
+  - wbnet-radar-🇯🇵 Japan-5
   - wbnet-radar-🇯🇵 Japan-6
   - wbnet-radar-🇯🇵 Japan-7
   - wbnet-radar-🇯🇵 Japan-8
@@ -2202,7 +1962,7 @@ proxy-groups:
   - wbnet-radar-🇸🇬 Singapore-51
   - wbnet-radar-🇸🇬 Singapore-52
   - wbnet-radar-🇸🇬 Singapore-53
-  - wbnet-radar-🇩🇪 Germany-54
+  - wbnet-radar-🇸🇬 Singapore-54
   - wbnet-radar-🇩🇪 Germany-55
   - wbnet-radar-🇩🇪 Germany-56
   - wbnet-radar-🇩🇪 Germany-57
@@ -2277,30 +2037,13 @@ proxy-groups:
   - wbnet-radar-🇩🇪 Germany-126
   - wbnet-radar-🇩🇪 Germany-127
   - wbnet-radar-🇩🇪 Germany-128
-  - wbnet-radar-🇩🇪 Germany-129
-  - wbnet-radar-🇩🇪 Germany-130
-  - wbnet-radar-🇩🇪 Germany-131
-  - wbnet-radar-🇩🇪 Germany-132
-  - wbnet-radar-🇩🇪 Germany-133
-  - wbnet-radar-🇩🇪 Germany-134
-  - wbnet-radar-🇩🇪 Germany-135
-  - wbnet-radar-🇩🇪 Germany-136
-  - wbnet-radar-🇩🇪 Germany-137
-  - wbnet-radar-🇩🇪 Germany-138
-  - wbnet-radar-🇩🇪 Germany-139
-  - wbnet-radar-🇩🇪 Germany-140
-  - wbnet-radar-🇩🇪 Germany-141
-  - wbnet-radar-🇩🇪 Germany-142
-  - wbnet-radar-🇩🇪 Germany-143
-  - wbnet-radar-🇩🇪 Germany-144
-  - wbnet-radar-🇩🇪 Germany-145
-  - wbnet-radar-🇩🇪 Germany-146
-  - wbnet-radar-🇸🇪 Sweden-147
-  - wbnet-radar-🇦🇺 Australia-148
-  - wbnet-radar-🇦🇺 Australia-149
-  - wbnet-radar-🇦🇺 Australia-150
-  - wbnet-radar-🇻🇳 Vietnam-151
-  - wbnet-radar-🇻🇳 Vietnam-152
+  - wbnet-radar-🇸🇪 Sweden-129
+  - wbnet-radar-🇦🇺 Australia-130
+  - wbnet-radar-🇦🇺 Australia-131
+  - wbnet-radar-🇦🇺 Australia-132
+  - wbnet-radar-🇮🇳 India-133
+  - wbnet-radar-🇻🇳 Vietnam-134
+  - wbnet-radar-🇹🇭 Thailand-135
 rules:
 - GEOIP,IR,DIRECT
 - MATCH,SELECT
