@@ -212,7 +212,7 @@ SS_SOURCES = [
  "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/ss.txt",
  "https://github.com/zengfr/free-vpn-subscribe/raw/main/vpn_sub_raw_shadowsocks.txt",
  
- "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt",
+ "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt", "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/shadowsocks.txt", "https://raw.githubusercontent.com/solnce-sb/kisel/main/sub/ss", "https://raw.githubusercontent.com/hussaroff/lte-universal-checked/main/whitelist.txt",
  
  
  
@@ -233,3 +233,74 @@ if len(ss_links)>=10:
     named=[f"{l}#wbnet-ss-{i+1}" for i,l in enumerate(ss_links)]
     open("ss.txt","w").write("\n".join(named)+"\n")
     print("ss nodes:",len(named))
+
+# --- wbnet-ss strict validation (real Shadowsocks only) ---
+SS_CIPHERS = {"aes-128-gcm", "aes-256-gcm", "chacha20-ietf-poly1305", "xchacha20-ietf-poly1305", "aes-128-cfb", "aes-256-cfb", "chacha20", "chacha20-ietf", "rc4-md5", "2022-blake3-aes-128-gcm", "2022-blake3-aes-256-gcm", "2022-blake3-chacha20-poly1305", "none"}
+
+def valid_ss(link):
+    try:
+        if not link.startswith("ss://"):
+            return False
+        rest = link[5:].split("#", 1)[0].strip()
+        if not rest or any(c.isspace() for c in rest):
+            return False
+        query = rest.split("?", 1)[1] if "?" in rest else ""
+        if any(k in query for k in ("security=", "pbk=", "sid=", "flow=", "sni=", "type=")):
+            return False
+        core = rest.split("?", 1)[0].rstrip("/")
+        if "@" not in core:
+            padded = core + "=" * (-len(core) % 4)
+            core = base64.urlsafe_b64decode(padded).decode("utf-8", "strict")
+            if "@" not in core:
+                return False
+        userinfo, hostport = core.rsplit("@", 1)
+        hostport = hostport.split("/", 1)[0]
+        if hostport.startswith("["):
+            host, sep, port_s = hostport[1:].partition("]:")
+            if not sep:
+                return False
+        else:
+            host, sep, port_s = hostport.rpartition(":")
+            if not sep:
+                return False
+        if not host or not re.fullmatch(r"[A-Za-z0-9._\-:]+", host):
+            return False
+        port = int(port_s)
+        if not (1 <= port <= 65535):
+            return False
+        userinfo = unquote(userinfo)
+        if ":" in userinfo:
+            method, password = userinfo.split(":", 1)
+        else:
+            padded = userinfo + "=" * (-len(userinfo) % 4)
+            decoded = base64.urlsafe_b64decode(padded).decode("utf-8", "strict")
+            if ":" not in decoded:
+                return False
+            method, password = decoded.split(":", 1)
+        return method.strip().lower() in SS_CIPHERS and bool(password.strip())
+    except Exception:
+        return False
+
+ss_valid = []
+for src in SS_SOURCES:
+    try:
+        text = fetch(src).decode("utf-8", "ignore")
+    except Exception as e:
+        print("ss source failed:", src, e)
+        continue
+    if "ss://" not in text:
+        try:
+            text = base64.b64decode(re.sub(r"\s", "", text) + "==").decode("utf-8", "ignore")
+        except Exception:
+            pass
+    found = re.findall(r"ss://[^\s\"'<>]+", text)
+    kept = [l.split("#", 1)[0] for l in found if valid_ss(l)]
+    print("ss source:", src, "found", len(found), "valid", len(kept))
+    ss_valid.extend(kept)
+ss_valid = list(dict.fromkeys(ss_valid))
+if len(ss_valid) >= 10:
+    named = [f"{l}#wbnet-ss-{i+1}" for i, l in enumerate(ss_valid)]
+    open("ss.txt", "w").write("\n".join(named) + "\n")
+    print("ss valid nodes:", len(named))
+else:
+    print("ss valid nodes too few, keeping previous ss.txt:", len(ss_valid))
