@@ -110,3 +110,7 @@ https://raw.githubusercontent.com/miuilore/parsing-vless/refs/heads/main/wln
 https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt#patterniha
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt#0xradical
 http://cp.cloudflare.com
+
+https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-iran.txt
+https://raw.githubusercontent.com/solnce-sb/kisel/main/sub/vless
+https://raw.githubusercontent.com/ByeWhiteLists/ByeWhiteLists2/refs/heads/main/ByeWhiteLists2.txt
