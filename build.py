@@ -211,11 +211,11 @@ if len(lines)>=10:
 SS_SOURCES = [
  "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/ss.txt",
  "https://github.com/zengfr/free-vpn-subscribe/raw/main/vpn_sub_raw_shadowsocks.txt",
- "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/SS44-gold.txt",
+ 
  "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt",
- "https://github.com/Epodonios/v2ray-configs/raw/main/Splitted-By-Protocol/ss.txt",
- "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Splitted-By-Protocol/ss.txt",
- "https://vless.svinakraft.workers.dev/ss.txt",
+ 
+ 
+ 
 ]
 ss_links=[]
 for src in SS_SOURCES:
