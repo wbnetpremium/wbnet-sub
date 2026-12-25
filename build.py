@@ -220,7 +220,7 @@ SS_SOURCES = [
 ss_links=[]
 for src in SS_SOURCES:
     try:
-        text=fetch(src)
+        text=fetch(src).decode('utf-8','ignore')
     except Exception:
         continue
     for line in text.splitlines():
