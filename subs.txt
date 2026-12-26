@@ -114,3 +114,9 @@ http://cp.cloudflare.com
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-iran.txt
 https://raw.githubusercontent.com/solnce-sb/kisel/main/sub/vless
 https://raw.githubusercontent.com/hussaroff/lte-universal-checked/main/whitelist.txt
+https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt
+https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt
+https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
+
+
+
