@@ -213,6 +213,9 @@ SS_SOURCES = [
  "https://github.com/zengfr/free-vpn-subscribe/raw/main/vpn_sub_raw_shadowsocks.txt",
  
  "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt", "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/shadowsocks.txt", "https://raw.githubusercontent.com/solnce-sb/kisel/main/sub/ss", "https://raw.githubusercontent.com/hussaroff/lte-universal-checked/main/whitelist.txt",
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
+    "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt",
+    "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
  
  
  
