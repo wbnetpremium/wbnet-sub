@@ -336,7 +336,7 @@ def valid_ss(link):
         if not link.startswith("ss://"):
             return False
         rest = link[5:].split("#", 1)[0].strip()
-        if not rest or any(c.isspace() for c in rest):
+        if not rest or any(c.isspace() for c in rest) or ("@" in rest and ":" in rest.rsplit("@", 1)[0] and "/" in rest.rsplit("@", 1)[0]):
             return False
         query = rest.split("?", 1)[1] if "?" in rest else ""
         if any(k in query for k in ("security=", "pbk=", "sid=", "flow=", "sni=", "type=")):
