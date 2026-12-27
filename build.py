@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch subscription sources, keep only valid VLESS Reality nodes,
 write sub.txt (share links) and wbnet.yaml (mihomo)."""
-import urllib.request, concurrent.futures, base64, re, uuid
+import urllib.request, concurrent.futures, base64, re, uuid, json
 from urllib.parse import urlparse, parse_qs, unquote, quote, urlencode
 
 import yaml
@@ -19,7 +19,8 @@ def fetch(u):
 with concurrent.futures.ThreadPoolExecutor(20) as ex:
     datas = list(ex.map(fetch, urls))
 
-proxies, seen = [], set()
+proxies, seen = [], set(); MAIN_PHASE = True
+# main-only enrichment
 
 
 COUNTRIES={'US': 'USA', 'DE': 'Germany', 'NL': 'Netherlands', 'FR': 'France', 'GB': 'UK', 'FI': 'Finland', 'SE': 'Sweden', 'PL': 'Poland', 'TR': 'Turkey', 'AE': 'UAE', 'SG': 'Singapore', 'JP': 'Japan', 'KR': 'South Korea', 'HK': 'Hong Kong', 'TW': 'Taiwan', 'CA': 'Canada', 'AU': 'Australia', 'CH': 'Switzerland', 'AT': 'Austria', 'IT': 'Italy', 'ES': 'Spain', 'NO': 'Norway', 'DK': 'Denmark', 'CZ': 'Czechia', 'RO': 'Romania', 'BG': 'Bulgaria', 'UA': 'Ukraine', 'RU': 'Russia', 'KZ': 'Kazakhstan', 'AM': 'Armenia', 'GE': 'Georgia', 'AZ': 'Azerbaijan', 'LV': 'Latvia', 'LT': 'Lithuania', 'EE': 'Estonia', 'IE': 'Ireland', 'BE': 'Belgium', 'PT': 'Portugal', 'GR': 'Greece', 'HU': 'Hungary', 'SK': 'Slovakia', 'HR': 'Croatia', 'RS': 'Serbia', 'MD': 'Moldova', 'IN': 'India', 'ID': 'Indonesia', 'MY': 'Malaysia', 'TH': 'Thailand', 'VN': 'Vietnam', 'PH': 'Philippines', 'BR': 'Brazil', 'MX': 'Mexico', 'AR': 'Argentina', 'CL': 'Chile', 'ZA': 'South Africa', 'EG': 'Egypt', 'SA': 'Saudi Arabia', 'QA': 'Qatar', 'KW': 'Kuwait', 'IQ': 'Iraq', 'PK': 'Pakistan', 'AF': 'Afghanistan', 'UZ': 'Uzbekistan', 'KG': 'Kyrgyzstan', 'TJ': 'Tajikistan', 'TM': 'Turkmenistan', 'BY': 'Belarus', 'IS': 'Iceland', 'LU': 'Luxembourg', 'MT': 'Malta', 'CY': 'Cyprus', 'AL': 'Albania', 'MK': 'North Macedonia', 'ME': 'Montenegro', 'BA': 'Bosnia', 'SI': 'Slovenia', 'NZ': 'New Zealand', 'IL': 'Israel', 'LB': 'Lebanon', 'JO': 'Jordan', 'OM': 'Oman', 'BH': 'Bahrain'}
@@ -29,6 +30,93 @@ def country_of(name):
     flag=m.group(0)
     code=''.join(chr(ord(c)-0x1F1E6+65) for c in flag)
     return flag+' '+COUNTRIES.get(code, code)
+
+def flag_of(code):
+    return ''.join(chr(0x1F1E6+ord(c)-65) for c in code)
+
+COUNTRY_ALIASES = {'UNITED STATES':'US','UNITED KINGDOM':'GB','GREAT BRITAIN':'GB','HOLLAND':'NL','CZECHIA':'CZ','SOUTH KOREA':'KR','UAE':'AE','EMIRATES':'AE'}
+AMBIGUOUS_CODES = {'IN','AT','BE','IT','AM','DO','SO','TO','ME','MY','ID','IS'}
+
+def country_from_remark(name):
+    s = str(name or '')
+    c = country_of(s)
+    if c and c.rsplit(' ',1)[-1] in COUNTRIES.values():
+        return c
+    upper = s.upper()
+    for code, country in sorted(COUNTRIES.items(), key=lambda kv: -len(kv[1])):
+        if re.search(r'(?<![A-Z])'+re.escape(country.upper())+r'(?![A-Z])', upper):
+            return flag_of(code)+' '+country
+    for alias, code in COUNTRY_ALIASES.items():
+        if re.search(r'(?<![A-Z])'+re.escape(alias)+r'(?![A-Z])', upper):
+            return flag_of(code)+' '+COUNTRIES[code]
+    for code in re.findall(r'(?<![A-Za-z])([A-Z]{2})(?![A-Za-z])', s):
+        if code in COUNTRIES and code not in AMBIGUOUS_CODES:
+            return flag_of(code)+' '+COUNTRIES[code]
+    return ''
+
+def host_for_link(server):
+    h = str(server).strip().strip('[]')
+    return '['+h+']' if ':' in h else h
+
+def fix_ipv6_link(line):
+    m = re.match(r'(vless://[^@/]+@)([^/?#]+)(.*)', line, re.I)
+    if not m:
+        return line
+    auth, hostport, rest = m.groups()
+    if hostport.startswith('[') or hostport.count(':') < 2:
+        return line
+    host, sep, port = hostport.rpartition(':')
+    if sep and port.isdigit() and ':' in host:
+        return auth+'['+host+']:'+port+rest
+    return line
+
+def geoip_countries(hosts):
+    out = {}
+    hosts = list(dict.fromkeys(hosts))
+    for i in range(0, len(hosts), 100):
+        chunk = hosts[i:i+100]
+        try:
+            body = json.dumps([{'query':h,'fields':'status,country,countryCode,query'} for h in chunk]).encode()
+            req = urllib.request.Request('http://ip-api.com/batch', data=body, headers={'Content-Type':'application/json','User-Agent':'wbnet-sub-build'})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                rows = json.loads(r.read())
+        except Exception as e:
+            print('geoip batch failed:', e)
+            continue
+        for h, row in zip(chunk, rows if isinstance(rows, list) else []):
+            try:
+                code = str(row.get('countryCode') or '').upper()
+                if row.get('status') == 'success' and re.fullmatch(r'[A-Z]{2}', code):
+                    country = COUNTRIES.get(code) or str(row.get('country') or '').strip()
+                    if country:
+                        out[h] = flag_of(code)+' '+country
+            except Exception:
+                pass
+    return out
+
+def enrich_main():
+    global MAIN_PHASE; MAIN_PHASE = False
+    unnamed, remark_named = [], 0
+    for idx, p in enumerate(proxies):
+        remark = p.pop('_remark', '')
+        if not re.fullmatch(r'wbnet-[0-9]+', str(p.get('name',''))):
+            continue
+        c = country_from_remark(remark)
+        if c:
+            p['name'] = f"wbnet-{c}-{idx+1}"
+            remark_named += 1
+        else:
+            unnamed.append((idx, p))
+    hosts = [str(p.get('server','')).strip().strip('[]') for _, p in unnamed]
+    geo = geoip_countries([h for h in hosts if h]) if unnamed else {}
+    still = 0
+    for (idx, p), h in zip(unnamed, hosts):
+        c = geo.get(h)
+        if c:
+            p['name'] = f"wbnet-{c}-{idx+1}"
+        else:
+            still += 1
+    print(f'main country enrichment: unnamed={remark_named+len(unnamed)} remark={remark_named} geoip={len(unnamed)-still} still wbnet-<number>={still}')
 
 def add(p):
     if not isinstance(p, dict) or p.get('type') != 'vless':
@@ -52,6 +140,7 @@ def add(p):
         return
     seen.add(key)
     p = dict(p)
+    if MAIN_PHASE: p['_remark'] = p.get('name',''); p['server'] = str(p.get('server','')).strip().strip('[]')
     c=country_of(p.get('name'))
     p['name'] = f"wbnet-{c}-{len(proxies)+1}" if c else f"wbnet-{len(proxies)+1}"
     proxies.append(p)
@@ -61,6 +150,7 @@ def parse_link(line):
     if not line.lower().startswith('vless://'):
         return
     try:
+        if MAIN_PHASE: line = fix_ipv6_link(line)
         u = urlparse(line)
         q = {k: v[0] for k, v in parse_qs(u.query).items()}
         if q.get('security') != 'reality':
@@ -109,6 +199,7 @@ for data in datas:
 
 print('vless reality nodes:', len(proxies))
 
+enrich_main()
 lines = []
 for x in proxies:
     ro = x.get('reality-opts') or {}
@@ -129,7 +220,7 @@ for x in proxies:
         q['path'] = xo.get('path', '/')
         q['host'] = xo.get('host', '')
     q = {k: v for k, v in q.items() if v not in ('', None)}
-    lines.append(f"vless://{x['uuid']}@{x['server']}:{x['port']}?{urlencode(q)}#{quote(x['name'])}")
+    lines.append(f"vless://{x['uuid']}@{host_for_link(x['server'])}:{x['port']}?{urlencode(q)}#{quote(x['name'])}")
 
 open('sub.txt', 'w').write('\n'.join(lines) + '\n')
 
