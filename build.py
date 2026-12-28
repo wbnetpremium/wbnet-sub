@@ -305,7 +305,7 @@ if len(lines)>=10:
 
 # --- wbnet-ss (Shadowsocks, separate) ---
 SS_SOURCES = [
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt",
+    # igareck BLACK_SS removed: found 147, valid 0
  "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/ss.txt",
  "https://github.com/zengfr/free-vpn-subscribe/raw/main/vpn_sub_raw_shadowsocks.txt",
  
