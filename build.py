@@ -177,8 +177,10 @@ def parse_link(line):
     except Exception:
         pass
 
-for data in datas:
+for _src_i, data in enumerate(datas):
+    _before = len(proxies)
     if not data:
+        print('main source:', urls[_src_i], 'added:', 0)
         continue
     text = data.decode('utf-8', 'ignore')
     if 'proxies:' in text[:5000]:
@@ -186,6 +188,7 @@ for data in datas:
             doc = yaml.safe_load(text)
             for p in (doc or {}).get('proxies', [])[:500]:
                 add(p)
+            print('main source:', urls[_src_i], 'added:', len(proxies) - _before)
             continue
         except Exception:
             pass
@@ -193,9 +196,11 @@ for data in datas:
         try:
             text = base64.b64decode(re.sub(r'\s', '', text) + '==').decode('utf-8', 'ignore')
         except Exception:
+            print('main source:', urls[_src_i], 'added:', 0)
             continue
     for line in text.splitlines()[:1000]:
         parse_link(line)
+    print('main source:', urls[_src_i], 'added:', len(proxies) - _before)
 
 print('vless reality nodes:', len(proxies))
 
@@ -306,7 +311,7 @@ SS_SOURCES = [
  "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt", "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/shadowsocks.txt", "https://raw.githubusercontent.com/solnce-sb/kisel/main/sub/ss", "https://raw.githubusercontent.com/hussaroff/lte-universal-checked/main/whitelist.txt",
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
     "https://raw.githubusercontent.com/nostalume/FreeNodes/HEAD/nodes/merged.txt",
-    "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
+    "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt","https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/sub.base64","https://github.com/learnLi/free-nodes/releases/latest/download/list.txt",
  
  
  
