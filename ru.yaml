@@ -12,134 +12,49 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- name: wbnet-ru-🇪🇪 Estonia-1
+- name: wbnet-ru-🇫🇷 France-1
   type: vless
-  server: 4d4f0et.ee5.tidalnest.shop
+  server: 31.56.228.111
   port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: 45d2cedf-d6b7-54c3-ad80-cf61a217e2a2
   udp: true
   tls: true
-  servername: 4d4f0et.ee5.tidalnest.shop
+  servername: f.tofreedom.online
   client-fingerprint: firefox
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-- name: wbnet-ru-🇪🇪 Estonia-2
+    public-key: BErGZR6fX59mUzNzscDwMAxe1nu-5ZGLoIR0OuTJvXU
+    short-id: 22a072573d888ddd
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇩🇪 Germany-2
   type: vless
-  server: 79.182.72.202
+  server: 85.192.31.110
+  port: 11443
+  uuid: 05522c21-2c05-47eb-824c-75aaa8f2b718
+  udp: true
+  tls: true
+  servername: library.noralvio.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7DOi-_7P7m5erGRiVxongHUSDAUh8cV5xTRJEzWMSX0
+    short-id: c51cb1633e08f229
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇱🇻 Latvia-3
+  type: vless
+  server: 302fe5g.lv2.velvetoak.icu
   port: 443
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+  uuid: a9a6b3f3-c09c-439d-96d0-95853027987c
   udp: true
   tls: true
-  servername: 4d4f0et.ee5.tidalnest.shop
-  client-fingerprint: firefox
+  servername: 302fe5g.lv2.velvetoak.icu
+  client-fingerprint: chrome
   reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-- name: wbnet-ru-🇫🇷 France-3
-  type: vless
-  server: ildefrance2.tofreedom.ru
-  port: 8443
-  uuid: a6f354ee-9a5d-572d-b007-9d0e764aa629
-  udp: true
-  tls: true
-  servername: ildefrance2.tofreedom.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: iEWQkSLEp3HlZ9pp7B1wD8JLLprFW72JOhCjftXWTlU
-    short-id: 9e0b5ae53b3144b2
+    public-key: f7pwkUsSU6hmB9bA9XovkXcpRf3_3QM231ZN_D1uK2E
+    short-id: 2c7761afdc8e0830
   network: xhttp
   xhttp-opts:
-    path: /bdedf28d73825f28011048cd
+    path: /
     host: ''
-- name: wbnet-ru-🇩🇪 Germany-4
-  type: vless
-  server: d3c3bdt.de38.lindqvist.icu
-  port: 443
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
-  udp: true
-  tls: true
-  servername: d3c3bdt.de38.lindqvist.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: OtP0U-z9Pa8Df-wv-ssTr_kL3w47DZmGvxJvM3EPgkg
-    short-id: 9c2e0554927f104f
-- name: wbnet-ru-🇩🇪 Germany-5
-  type: vless
-  server: 494bbfx.de38.lindqvist.icu
-  port: 443
-  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
-  udp: true
-  tls: true
-  servername: 494bbfx.de38.lindqvist.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8
-    short-id: 3c339eb4b445bd10
-  network: xhttp
-  xhttp-opts:
-    path: /d93a7e7df7f1
-    host: 494bbfx.de38.lindqvist.icu
-- name: wbnet-ru-🇩🇪 Germany-6
-  type: vless
-  server: 82.41.162.60
-  port: 443
-  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
-  udp: true
-  tls: true
-  servername: 494bbfx.de38.lindqvist.icu
-  client-fingerprint: edge
-  reality-opts:
-    public-key: H_r7ruK_12dbMtb-L18XxE91kxSIeXsNsg6HQBJSNl8
-    short-id: 3c339eb4b445bd10
-  network: xhttp
-  xhttp-opts:
-    path: /d93a7e7df7f1
-    host: 494bbfx.de38.lindqvist.icu
-- name: wbnet-ru-🇩🇪 Germany-7
-  type: vless
-  server: e62810g.de38.lindqvist.icu
-  port: 443
-  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
-  udp: true
-  tls: true
-  servername: e62810g.de38.lindqvist.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0
-    short-id: f630e6cd677c0acc
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f96e79dee0d2
-- name: wbnet-ru-🇮🇱 Israel-8
-  type: vless
-  server: 5852aax.pl7.fernpath.top
-  port: 443
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  udp: true
-  tls: true
-  servername: 5852aax.pl7.fernpath.top
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
-  network: xhttp
-  xhttp-opts:
-    path: /6f05d6ead046
-    host: 5852aax.pl7.fernpath.top
-- name: wbnet-ru-🇱🇹 Lithuania-9
-  type: vless
-  server: bdc5a0t.lt4.h1clayd.click
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-- name: wbnet-ru-🇳🇬 NG-10
+- name: wbnet-ru-🇳🇬 NG-4
   type: vless
   server: b99f90x.es2.hopnode.icu
   port: 443
@@ -147,7 +62,7 @@ proxies:
   udp: true
   tls: true
   servername: b99f90x.es2.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ
     short-id: dcbb9788acdda38b
@@ -155,51 +70,52 @@ proxies:
   xhttp-opts:
     path: /1ea3c31d6df9
     host: ''
-- name: wbnet-ru-🇵🇱 Poland-11
+- name: wbnet-ru-🇵🇱 Poland-5
   type: vless
-  server: 19636dx.pl6.hopnode.icu
+  server: 736ad4x.pl9.pellwick.top
   port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
   udp: true
   tls: true
-  servername: 19636dx.pl6.hopnode.icu
-  client-fingerprint: chrome
+  servername: 736ad4x.pl9.pellwick.top
+  client-fingerprint: firefox
   reality-opts:
-    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
-    short-id: 466cbc3ae8aac71c
+    public-key: FMPEWEAKuMAf6ctTBsJsbyBcOOQUEaCg8q1sTPyMelY
+    short-id: 28fcf2c0380198f5
   network: xhttp
   xhttp-opts:
-    path: /b8781628721c
+    path: /ddc52d57ac92
     host: ''
-- name: wbnet-ru-🇵🇱 Poland-12
+- name: wbnet-ru-🇵🇱 Poland-6
   type: vless
-  server: c739cet.pl6.hopnode.icu
+  server: 79.182.72.177
+  port: 443
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
+  udp: true
+  tls: true
+  servername: 736ad4x.pl9.pellwick.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FMPEWEAKuMAf6ctTBsJsbyBcOOQUEaCg8q1sTPyMelY
+    short-id: 28fcf2c0380198f5
+  network: xhttp
+  xhttp-opts:
+    path: /ddc52d57ac92
+    host: ''
+- name: wbnet-ru-🇵🇱 Poland-7
+  type: vless
+  server: 109.66.98.207
   port: 443
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   udp: true
   tls: true
   servername: c739cet.pl6.hopnode.icu
-  client-fingerprint: chrome
+  client-fingerprint: random
   reality-opts:
     public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
     short-id: 4fe1be6dc5eb3a59
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇵🇱 Poland-13
-  type: vless
-  server: dc56f0g.pl6.hopnode.icu
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  tls: true
-  servername: dc56f0g.pl6.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short-id: 943707aa6d8f9300
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f285e2f0f29d
-- name: wbnet-ru-🇵🇱 Poland-14
+- name: wbnet-ru-🇵🇱 Poland-8
   type: vless
   server: 19636dx.pl15.hollins.pics
   port: 443
@@ -215,412 +131,221 @@ proxies:
   xhttp-opts:
     path: /b8781628721c
     host: 19636dx.pl15.hollins.pics
-- name: wbnet-ru-🇵🇱 Poland-15
+- name: wbnet-ru-🇵🇱 Poland-9
   type: vless
-  server: 82.41.162.62
-  port: 443
-  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+  server: 136.234.9.13
+  port: 32427
+  uuid: add05ce6-327b-49b5-82bd-afb237489d8d
   udp: true
   tls: true
-  servername: 19636dx.pl15.hollins.pics
-  client-fingerprint: chrome
+  servername: df557ag.pl8.velvetoak.icu
+  client-fingerprint: firefox
   reality-opts:
-    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
-    short-id: 466cbc3ae8aac71c
+    public-key: UkeNzhW1zA1gKwPsN5RZhnjkBuEWZyU89gtCjvbRLGQ
+    short-id: 07f6e2a77cea4f45
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 43ef95af4d60
+- name: wbnet-ru-🇪🇸 Spain-10
+  type: vless
+  server: 2adcb5g.es2.marrowby.pics
+  port: 443
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
+  udp: true
+  tls: true
+  servername: 2adcb5g.es2.marrowby.pics
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6Y08hVnZMA2PqqYqljVRDZGj_GsvL421NOQS_p82VVo
+    short-id: 8141822e7b9af1b5
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 728b4f774705
+- name: wbnet-ru-🇸🇪 Sweden-11
+  type: vless
+  server: swedennovemberfirst.live
+  port: 443
+  uuid: bb544be2-276d-4b82-8a2a-a07dd811d8e6
+  udp: true
+  tls: true
+  servername: swedennovemberfirst.live
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: toFGo9EAnRUXfR7anNFlxkkBdQ8C6JGx-WKsGgaB4AU
+    short-id: fa4945ebbd90d29f
   network: xhttp
   xhttp-opts:
-    path: /b8781628721c
-    host: 19636dx.pl15.hollins.pics
-- name: wbnet-ru-🇸🇬 Singapore-16
+    path: /c10295955d48/cd400671
+    host: swedennovemberfirst.live
+- name: wbnet-ru-🇨🇭 Switzerland-12
   type: vless
-  server: 55661dt.nl15.fenwould.pics
+  server: e2a58ax.ch5.tidalnest.shop
   port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
   udp: true
   tls: true
-  servername: 55661dt.nl15.fenwould.pics
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: wbnet-ru-🇸🇬 Singapore-17
-  type: vless
-  server: 55661dt.nl15.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: 55661dt.nl15.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: wbnet-ru-🇸🇬 Singapore-18
-  type: vless
-  server: 55661dt.nl26.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: 55661dt.nl26.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: wbnet-ru-🇸🇬 Singapore-19
-  type: vless
-  server: 55661dt.nl9.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
+  servername: e2a58ax.ch5.tidalnest.shop
   client-fingerprint: firefox
   reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: wbnet-ru-🇸🇬 Singapore-20
-  type: vless
-  server: a5f590g.nl15.fenwould.pics
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: a5f590g.nl15.fenwould.pics
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-- name: wbnet-ru-🇸🇬 Singapore-21
-  type: vless
-  server: a5f590g.nl15.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: a5f590g.nl15.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-- name: wbnet-ru-🇸🇬 Singapore-22
-  type: vless
-  server: a5f590g.nl26.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: a5f590g.nl26.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-- name: wbnet-ru-🇸🇬 Singapore-23
-  type: vless
-  server: a5f590g.nl9.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: a5f590g.nl9.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-- name: wbnet-ru-🇸🇬 Singapore-24
-  type: vless
-  server: ba59b8x.nl15.fenwould.pics
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: ba59b8x.nl15.fenwould.pics
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: 316b961d2852d759
+    public-key: qozFP6zYjbUk7W6xSbAEjZzRtiE9OH7PjuWIMUPB_i4
+    short-id: f19ef150a177d3de
   network: xhttp
   xhttp-opts:
-    path: /62dd00a41072
-    host: ba59b8x.nl15.fenwould.pics
-- name: wbnet-ru-🇸🇬 Singapore-25
-  type: vless
-  server: ba59b8x.nl15.hopnode.icu
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  udp: true
-  tls: true
-  servername: ba59b8x.nl15.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: 316b961d2852d759
-  network: xhttp
-  xhttp-opts:
-    path: /62dd00a41072
+    path: /e7c63d5821b7
     host: ''
-- name: wbnet-ru-🇸🇬 Singapore-26
+- name: wbnet-ru-🇳🇱 Netherlands-13
   type: vless
-  server: ba59b8x.nl26.hopnode.icu
+  server: nlroutes.space
   port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: bb544be2-276d-4b82-8a2a-a07dd811d8e6
   udp: true
   tls: true
-  servername: ba59b8x.nl26.hopnode.icu
+  servername: nlroutes.space
   client-fingerprint: firefox
   reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: 316b961d2852d759
+    public-key: bV8KvHq11uZPILrT8kjURC1meaePUbgx1ura6-tIFgQ
+    short-id: 5b19333c92ebbbd5
   network: xhttp
   xhttp-opts:
-    path: /62dd00a41072
-    host: ''
-- name: wbnet-ru-🇸🇬 Singapore-27
+    path: /69cfabef9488/24a2e1fa
+    host: nlroutes.space
+- name: wbnet-ru-🇹🇷 Turkey-14
   type: vless
-  server: ba59b8x.nl9.hopnode.icu
+  server: tr.direct.cactushub.cdnless.com
   port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: 43ab666c-5c3b-45d3-bfff-737576131088
   udp: true
   tls: true
-  servername: ba59b8x.nl9.hopnode.icu
+  servername: play.google.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
-    short-id: 316b961d2852d759
-  network: xhttp
-  xhttp-opts:
-    path: /62dd00a41072
-    host: ''
-- name: wbnet-ru-🇸🇪 Sweden-28
-  type: vless
-  server: 84.32.154.60
-  port: 443
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-  udp: true
-  tls: true
-  servername: se.bvps.cloud
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA
-    short-id: 936ad79fe3e2d65a
+    public-key: 1lMHY_oEqthg10oDrHSq9gSwYdqqNb6ZQc9JEewyzVk
+    short-id: bc7c4660adb53714
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇸🇪 Sweden-29
+- name: wbnet-ru-🇬🇧 UK-15
   type: vless
-  server: se.bvps.cloud
+  server: ee09a3g.uk1.hopnode.icu
   port: 443
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  uuid: 79b7083f-5117-4c74-8e8a-46ae995ba202
   udp: true
   tls: true
-  servername: se.bvps.cloud
+  servername: ee09a3g.uk1.hopnode.icu
   client-fingerprint: chrome
   reality-opts:
-    public-key: zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA
-    short-id: 936ad79fe3e2d65a
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇨🇭 Switzerland-30
-  type: vless
-  server: 82.24.145.198
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  servername: e3b2d8x.ch1.h1clayd.click
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-    short-id: c898929c408fec52
+    public-key: lBabYhDV4bAD5nUjrADZlWu3GZFdeRKSEqlHoO0B8QQ
+    short-id: ae9f520a4c99a90a
   network: xhttp
   xhttp-opts:
-    path: /958588e311e6
+    path: /
     host: ''
-- name: wbnet-ru-🇨🇭 Switzerland-31
+- name: wbnet-ru-🇺🇸 USA-16
   type: vless
-  server: e3b2d8x.ch1.h1clayd.click
+  server: hostelers-vocatives.freevideochats.org
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 0b7e579e-663f-4b8e-bd02-3307d0dec382
   udp: true
   tls: true
-  servername: e3b2d8x.ch1.h1clayd.click
+  servername: play.google.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
-    short-id: c898929c408fec52
-  network: xhttp
-  xhttp-opts:
-    path: /958588e311e6
-    host: ''
-- name: wbnet-ru-🇳🇱 Netherlands-32
-  type: vless
-  server: 62.83.164.178
-  port: 443
-  uuid: fd8ddfc9-1106-4642-9b57-39cc0e0a0f64
-  udp: true
-  tls: true
-  servername: node-nl.avara.fit
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
     short-id: ''
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇳🇱 Netherlands-33
+- name: wbnet-ru-🇺🇸 USA-17
   type: vless
-  server: node-nl.avara.fit
+  server: 8c7ca4t.de25.rushfield.top
   port: 443
-  uuid: fd8ddfc9-1106-4642-9b57-39cc0e0a0f64
+  uuid: d6eaeee8-a38b-496a-9db1-2108a9776597
   udp: true
   tls: true
-  servername: node-nl.avara.fit
+  servername: 8c7ca4t.de25.rushfield.top
   client-fingerprint: firefox
   reality-opts:
-    public-key: jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ
-    short-id: ''
+    public-key: E9XXA3EYDVdvzOuTLrJQivJvF5Dt9PH_uIXwTZhbI1E
+    short-id: a99415785d56e056
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇳🇱 Netherlands-34
+- name: wbnet-ru-🇺🇸 USA-18
   type: vless
-  server: b4a5cag.al1.safetunn.shop
+  server: 144.225.240.88
   port: 443
-  uuid: fdd021cd-0d98-4fda-bcbd-3617f319c226
+  uuid: 8e8aed49-cd8c-4673-9673-28f274a1f861
   udp: true
   tls: true
-  servername: b4a5cag.al1.safetunn.shop
+  servername: usa.bunakov.site
   client-fingerprint: firefox
   reality-opts:
-    public-key: oeeTbPn9yls8qtMsABLLGk43DpeA9fr-9nx6OPdwi2c
-    short-id: f1b47d22af96fe55
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 03fb56bb7dc2
-- name: wbnet-ru-🇳🇱 Netherlands-35
+    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
+    short-id: a1b2c3d4e5f6
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇺🇸 USA-19
   type: vless
-  server: 164.5.225.85
-  port: 443
-  uuid: fdd021cd-0d98-4fda-bcbd-3617f319c226
+  server: 48.102.40.143
+  port: 39233
+  uuid: 4e291c34-0645-4d87-bcd5-65e87a3c9e66
   udp: true
   tls: true
-  servername: b4a5cag.al1.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oeeTbPn9yls8qtMsABLLGk43DpeA9fr-9nx6OPdwi2c
-    short-id: f1b47d22af96fe55
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 03fb56bb7dc2
-- name: wbnet-ru-🇹🇷 Turkey-36
-  type: vless
-  server: 82.41.162.189
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: b555a3t.de17.dunmore.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA
-    short-id: d27691e9594ce748
-- name: wbnet-ru-🇹🇷 Turkey-37
-  type: vless
-  server: b555a3t.de17.dunmore.icu
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: b555a3t.de17.dunmore.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA
-    short-id: d27691e9594ce748
-- name: wbnet-ru-🇺🇸 USA-38
-  type: vless
-  server: 79.182.72.116
-  port: 443
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  udp: true
-  tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
+  servername: www.cloudflare.com
   client-fingerprint: chrome
   reality-opts:
-    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
-    short-id: fa70d1e471ada5da
-- name: wbnet-ru-🇺🇸 USA-39
+    public-key: -8QwkosEJNNT1zbVJde2uLd7Bn6LJSMt0zv9o9ek-QU
+    short-id: c010abae
+- name: wbnet-ru-🇺🇸 USA-20
   type: vless
-  server: 13a9c6t.de3.brisbyne.shop
+  server: 27septgerm.site
   port: 443
-  uuid: 1b60a0a8-1e24-491e-9445-038a790721af
+  uuid: bb544be2-276d-4b82-8a2a-a07dd811d8e6
   udp: true
   tls: true
-  servername: 13a9c6t.de3.brisbyne.shop
-  client-fingerprint: firefox
+  servername: 27septgerm.site
+  client-fingerprint: qq
   reality-opts:
-    public-key: 3vKMynzZG8z1lMaqpL92hRDTRqY0nEmG6elLjZt4GFs
-    short-id: 9208a7485c010536
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-40
-  type: vless
-  server: f490dex.de3.brisbyne.shop
-  port: 443
-  uuid: 1b60a0a8-1e24-491e-9445-038a790721af
-  udp: true
-  tls: true
-  servername: f490dex.de3.brisbyne.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: xfpMYGBRN2JYMT2WjqMJxnH2sMa959TrueXBP8AhRBU
-    short-id: de8b464584975fbc
+    public-key: cRcMHBINYhopxGeYOT1E4LPSyrsdLCd7DM3Gvns1PCU
+    short-id: ae4e275e5d113779
   network: xhttp
   xhttp-opts:
-    path: /04f8373043c9
-    host: f490dex.de3.brisbyne.shop
-- name: wbnet-ru-🇺🇸 USA-41
+    path: /475773b5b7fa/a8c60ea7
+    host: 27septgerm.site
+- name: wbnet-ru-🇦🇪 UAE-21
   type: vless
-  server: 179.236.128.215
+  server: 154.86.119.208
   port: 443
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
+  uuid: b3c836d3-f77a-4157-9cc7-4712117d0a19
   udp: true
   tls: true
-  servername: cli3056.tr2-bk6.wcloud.su
-  client-fingerprint: chrome
+  servername: nodenew1.brutalnode.site
+  client-fingerprint: firefox
   reality-opts:
-    public-key: FSPIZBCrolYxoc8aV0w0BN2YqXqV7mWh6pbMCA9r-Fo
-    short-id: e9f63edf15a29aba
+    public-key: PbchU045AYV05ivwtRNlEyQdZFCiefusQImubvBS_0E
+    short-id: b39a5a4ac413d9c0
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇦🇪 UAE-42
+- name: wbnet-ru-🇬🇧 UK-22
   type: vless
-  server: 130.78.31.143
-  port: 443
-  uuid: 61e35d06-e0a2-4088-bc62-cd0433cc3ff1
+  server: 135.126.121.129
+  port: 22280
+  uuid: a8dce7e0-e967-478b-82d9-bd8b20bc786f
   udp: true
   tls: true
-  servername: pl2.wlvpn.store
-  client-fingerprint: chrome
+  servername: www.handle.com
+  client-fingerprint: firefox
   reality-opts:
-    public-key: 43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU
-    short-id: ''
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇦🇪 UAE-43
+    public-key: hJh4vPMyr6OAi7t5WTOVuLNQeg6bvo1yCzmkQxo9aDs
+    short-id: 9032e2a30a
+- name: wbnet-ru-🇮🇶 Iraq-23
   type: vless
-  server: pl2.wlvpn.store
+  server: gta6speedtest.live
   port: 443
-  uuid: 61e35d06-e0a2-4088-bc62-cd0433cc3ff1
+  uuid: bb544be2-276d-4b82-8a2a-a07dd811d8e6
   udp: true
   tls: true
-  servername: pl2.wlvpn.store
-  client-fingerprint: chrome
+  servername: gta6speedtest.live
+  client-fingerprint: firefox
   reality-opts:
-    public-key: 43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU
-    short-id: ''
-  flow: xtls-rprx-vision
+    public-key: n5lmV54wCCknNYie638Ug2NDO-WCqtqVo3Yb7IJ_YkI
+    short-id: f49f0d53a52920da
+  network: xhttp
+  xhttp-opts:
+    path: /ee445bf63ce1/9a8d6ac6
+    host: gta6speedtest.live
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -628,96 +353,56 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - wbnet-ru-🇪🇪 Estonia-1
-  - wbnet-ru-🇪🇪 Estonia-2
-  - wbnet-ru-🇫🇷 France-3
-  - wbnet-ru-🇩🇪 Germany-4
-  - wbnet-ru-🇩🇪 Germany-5
-  - wbnet-ru-🇩🇪 Germany-6
-  - wbnet-ru-🇩🇪 Germany-7
-  - wbnet-ru-🇮🇱 Israel-8
-  - wbnet-ru-🇱🇹 Lithuania-9
-  - wbnet-ru-🇳🇬 NG-10
-  - wbnet-ru-🇵🇱 Poland-11
-  - wbnet-ru-🇵🇱 Poland-12
-  - wbnet-ru-🇵🇱 Poland-13
-  - wbnet-ru-🇵🇱 Poland-14
-  - wbnet-ru-🇵🇱 Poland-15
-  - wbnet-ru-🇸🇬 Singapore-16
-  - wbnet-ru-🇸🇬 Singapore-17
-  - wbnet-ru-🇸🇬 Singapore-18
-  - wbnet-ru-🇸🇬 Singapore-19
-  - wbnet-ru-🇸🇬 Singapore-20
-  - wbnet-ru-🇸🇬 Singapore-21
-  - wbnet-ru-🇸🇬 Singapore-22
-  - wbnet-ru-🇸🇬 Singapore-23
-  - wbnet-ru-🇸🇬 Singapore-24
-  - wbnet-ru-🇸🇬 Singapore-25
-  - wbnet-ru-🇸🇬 Singapore-26
-  - wbnet-ru-🇸🇬 Singapore-27
-  - wbnet-ru-🇸🇪 Sweden-28
-  - wbnet-ru-🇸🇪 Sweden-29
-  - wbnet-ru-🇨🇭 Switzerland-30
-  - wbnet-ru-🇨🇭 Switzerland-31
-  - wbnet-ru-🇳🇱 Netherlands-32
-  - wbnet-ru-🇳🇱 Netherlands-33
-  - wbnet-ru-🇳🇱 Netherlands-34
-  - wbnet-ru-🇳🇱 Netherlands-35
-  - wbnet-ru-🇹🇷 Turkey-36
-  - wbnet-ru-🇹🇷 Turkey-37
-  - wbnet-ru-🇺🇸 USA-38
-  - wbnet-ru-🇺🇸 USA-39
-  - wbnet-ru-🇺🇸 USA-40
-  - wbnet-ru-🇺🇸 USA-41
-  - wbnet-ru-🇦🇪 UAE-42
-  - wbnet-ru-🇦🇪 UAE-43
+  - wbnet-ru-🇫🇷 France-1
+  - wbnet-ru-🇩🇪 Germany-2
+  - wbnet-ru-🇱🇻 Latvia-3
+  - wbnet-ru-🇳🇬 NG-4
+  - wbnet-ru-🇵🇱 Poland-5
+  - wbnet-ru-🇵🇱 Poland-6
+  - wbnet-ru-🇵🇱 Poland-7
+  - wbnet-ru-🇵🇱 Poland-8
+  - wbnet-ru-🇵🇱 Poland-9
+  - wbnet-ru-🇪🇸 Spain-10
+  - wbnet-ru-🇸🇪 Sweden-11
+  - wbnet-ru-🇨🇭 Switzerland-12
+  - wbnet-ru-🇳🇱 Netherlands-13
+  - wbnet-ru-🇹🇷 Turkey-14
+  - wbnet-ru-🇬🇧 UK-15
+  - wbnet-ru-🇺🇸 USA-16
+  - wbnet-ru-🇺🇸 USA-17
+  - wbnet-ru-🇺🇸 USA-18
+  - wbnet-ru-🇺🇸 USA-19
+  - wbnet-ru-🇺🇸 USA-20
+  - wbnet-ru-🇦🇪 UAE-21
+  - wbnet-ru-🇬🇧 UK-22
+  - wbnet-ru-🇮🇶 Iraq-23
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - wbnet-ru-🇪🇪 Estonia-1
-  - wbnet-ru-🇪🇪 Estonia-2
-  - wbnet-ru-🇫🇷 France-3
-  - wbnet-ru-🇩🇪 Germany-4
-  - wbnet-ru-🇩🇪 Germany-5
-  - wbnet-ru-🇩🇪 Germany-6
-  - wbnet-ru-🇩🇪 Germany-7
-  - wbnet-ru-🇮🇱 Israel-8
-  - wbnet-ru-🇱🇹 Lithuania-9
-  - wbnet-ru-🇳🇬 NG-10
-  - wbnet-ru-🇵🇱 Poland-11
-  - wbnet-ru-🇵🇱 Poland-12
-  - wbnet-ru-🇵🇱 Poland-13
-  - wbnet-ru-🇵🇱 Poland-14
-  - wbnet-ru-🇵🇱 Poland-15
-  - wbnet-ru-🇸🇬 Singapore-16
-  - wbnet-ru-🇸🇬 Singapore-17
-  - wbnet-ru-🇸🇬 Singapore-18
-  - wbnet-ru-🇸🇬 Singapore-19
-  - wbnet-ru-🇸🇬 Singapore-20
-  - wbnet-ru-🇸🇬 Singapore-21
-  - wbnet-ru-🇸🇬 Singapore-22
-  - wbnet-ru-🇸🇬 Singapore-23
-  - wbnet-ru-🇸🇬 Singapore-24
-  - wbnet-ru-🇸🇬 Singapore-25
-  - wbnet-ru-🇸🇬 Singapore-26
-  - wbnet-ru-🇸🇬 Singapore-27
-  - wbnet-ru-🇸🇪 Sweden-28
-  - wbnet-ru-🇸🇪 Sweden-29
-  - wbnet-ru-🇨🇭 Switzerland-30
-  - wbnet-ru-🇨🇭 Switzerland-31
-  - wbnet-ru-🇳🇱 Netherlands-32
-  - wbnet-ru-🇳🇱 Netherlands-33
-  - wbnet-ru-🇳🇱 Netherlands-34
-  - wbnet-ru-🇳🇱 Netherlands-35
-  - wbnet-ru-🇹🇷 Turkey-36
-  - wbnet-ru-🇹🇷 Turkey-37
-  - wbnet-ru-🇺🇸 USA-38
-  - wbnet-ru-🇺🇸 USA-39
-  - wbnet-ru-🇺🇸 USA-40
-  - wbnet-ru-🇺🇸 USA-41
-  - wbnet-ru-🇦🇪 UAE-42
-  - wbnet-ru-🇦🇪 UAE-43
+  - wbnet-ru-🇫🇷 France-1
+  - wbnet-ru-🇩🇪 Germany-2
+  - wbnet-ru-🇱🇻 Latvia-3
+  - wbnet-ru-🇳🇬 NG-4
+  - wbnet-ru-🇵🇱 Poland-5
+  - wbnet-ru-🇵🇱 Poland-6
+  - wbnet-ru-🇵🇱 Poland-7
+  - wbnet-ru-🇵🇱 Poland-8
+  - wbnet-ru-🇵🇱 Poland-9
+  - wbnet-ru-🇪🇸 Spain-10
+  - wbnet-ru-🇸🇪 Sweden-11
+  - wbnet-ru-🇨🇭 Switzerland-12
+  - wbnet-ru-🇳🇱 Netherlands-13
+  - wbnet-ru-🇹🇷 Turkey-14
+  - wbnet-ru-🇬🇧 UK-15
+  - wbnet-ru-🇺🇸 USA-16
+  - wbnet-ru-🇺🇸 USA-17
+  - wbnet-ru-🇺🇸 USA-18
+  - wbnet-ru-🇺🇸 USA-19
+  - wbnet-ru-🇺🇸 USA-20
+  - wbnet-ru-🇦🇪 UAE-21
+  - wbnet-ru-🇬🇧 UK-22
+  - wbnet-ru-🇮🇶 Iraq-23
 rules:
 - GEOIP,IR,DIRECT
 - MATCH,SELECT
