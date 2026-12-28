@@ -120,3 +120,5 @@ https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
 
 
 
+https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/sub.base64#Berlinye
+https://github.com/learnLi/free-nodes/releases/latest/download/list.txt#learnLi
