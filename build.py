@@ -403,3 +403,12 @@ if len(ss_valid) >= 10:
     print("ss valid nodes:", len(named))
 else:
     print("ss valid nodes too few, keeping previous ss.txt:", len(ss_valid))
+
+import os as _os
+for _f in ('sub.txt', 'ru.txt', 'radar.txt', 'ss.txt'):
+    _ls = [l.strip() for l in open(_f) if l.strip()] if _os.path.exists(_f) else []
+    print('verify', _f, len(_ls), 'unique', len(set(_ls)), 'dup', len(_ls) - len(set(_ls)))
+_ss = open('ss.txt').read()
+print('verify ss vless', _ss.count('vless://'), 'reality', _ss.count('security=reality'), 'ss-lines', sum(1 for l in _ss.splitlines() if l.startswith('ss://')))
+_sub = open('sub.txt').read().splitlines()
+print('verify sub bad-ipv6', sum(1 for l in _sub if re.match(r'vless://[^@/]+@(?!\[)[^/?#]*:[^/?#]*:', l)))
