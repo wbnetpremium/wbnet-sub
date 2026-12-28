@@ -305,6 +305,7 @@ if len(lines)>=10:
 
 # --- wbnet-ss (Shadowsocks, separate) ---
 SS_SOURCES = [
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS+All_RUS.txt",
  "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Protocols/ss.txt",
  "https://github.com/zengfr/free-vpn-subscribe/raw/main/vpn_sub_raw_shadowsocks.txt",
  
@@ -328,11 +329,6 @@ for src in SS_SOURCES:
             base=line.split("#")[0]
             ss_links.append(base)
 ss_links=list(dict.fromkeys(ss_links))
-if len(ss_links)>=10:
-    named=[f"{l}#wbnet-ss-{i+1}" for i,l in enumerate(ss_links)]
-    open("ss.txt","w").write("\n".join(named)+"\n")
-    print("ss nodes:",len(named))
-
 # --- wbnet-ss strict validation (real Shadowsocks only) ---
 SS_CIPHERS = {"aes-128-gcm", "aes-256-gcm", "chacha20-ietf-poly1305", "xchacha20-ietf-poly1305", "aes-128-cfb", "aes-256-cfb", "chacha20", "chacha20-ietf", "rc4-md5", "2022-blake3-aes-128-gcm", "2022-blake3-aes-256-gcm", "2022-blake3-chacha20-poly1305", "none"}
 
@@ -397,7 +393,18 @@ for src in SS_SOURCES:
     print("ss source:", src, "found", len(found), "valid", len(kept))
     ss_valid.extend(kept)
 ss_valid = list(dict.fromkeys(ss_valid))
-if len(ss_valid) >= 10:
+import os as _os_ss
+_ss_marker = "ss-collapse-guard.txt"
+_ss_prev = sum(1 for _l in open("ss.txt") if _l.strip()) if _os_ss.path.exists("ss.txt") else 0
+_ss_collapsed = _ss_prev > 100 and len(ss_valid) * 2 < _ss_prev
+if _ss_collapsed and not _os_ss.path.exists(_ss_marker):
+    open(_ss_marker, "w").write("collapsed")
+    print("WARNING ss collapse guard: keeping previous ss.txt with", _ss_prev, "lines; new valid only", len(ss_valid))
+elif len(ss_valid) >= 10:
+    if _ss_collapsed:
+        print("WARNING ss collapse guard: second collapsed run, publishing smaller ss.txt;", _ss_prev, "->", len(ss_valid))
+    if _os_ss.path.exists(_ss_marker):
+        _os_ss.remove(_ss_marker)
     named = [f"{l}#wbnet-ss-{i+1}" for i, l in enumerate(ss_valid)]
     open("ss.txt", "w").write("\n".join(named) + "\n")
     print("ss valid nodes:", len(named))
