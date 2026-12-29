@@ -227,7 +227,18 @@ for x in proxies:
     q = {k: v for k, v in q.items() if v not in ('', None)}
     lines.append(f"vless://{x['uuid']}@{host_for_link(x['server'])}:{x['port']}?{urlencode(q)}#{quote(x['name'])}")
 
-open('sub.txt', 'w').write('\n'.join(lines) + '\n')
+import os as _os_main
+_main_prev = sum(1 for _l in open('sub.txt') if _l.strip()) if _os_main.path.exists('sub.txt') else 0
+_main_marker = 'main-collapse-guard.txt'
+_main_collapsed = _main_prev > 100 and len(lines) * 5 < _main_prev * 4
+_main_hold = _main_collapsed and not _os_main.path.exists(_main_marker)
+if _main_hold:
+    open(_main_marker, 'w').write('collapsed')
+    print('WARNING main collapse guard: keeping previous sub.txt with', _main_prev, 'lines; new only', len(lines))
+elif _os_main.path.exists(_main_marker):
+    _os_main.remove(_main_marker)
+if not _main_hold:
+    open('sub.txt', 'w').write('\n'.join(lines) + '\n')
 
 names = [p['name'] for p in proxies]
 doc = {'mixed-port': 7890, 'allow-lan': False, 'mode': 'rule', 'log-level': 'info',
@@ -241,7 +252,7 @@ doc = {'mixed-port': 7890, 'allow-lan': False, 'mode': 'rule', 'log-level': 'inf
             'tolerance': 50, 'proxies': names},
            {'name': 'SELECT', 'type': 'select', 'proxies': ['AUTO'] + names}],
        'rules': ['GEOIP,IR,DIRECT', 'MATCH,SELECT']}
-yaml.safe_dump(doc, open('wbnet.yaml', 'w'), allow_unicode=True, sort_keys=False, width=200)
+yaml.safe_dump(doc, open('wbnet.yaml', 'w'), allow_unicode=True, sort_keys=False, width=200) if not _main_hold else None
 
 
 # --- separate Russian source (igareck), kept apart from main sub ---
@@ -405,7 +416,7 @@ elif len(ss_valid) >= 10:
         print("WARNING ss collapse guard: second collapsed run, publishing smaller ss.txt;", _ss_prev, "->", len(ss_valid))
     if _os_ss.path.exists(_ss_marker):
         _os_ss.remove(_ss_marker)
-    named = [f"{l}#wbnet-ss-{i+1}" for i, l in enumerate(ss_valid)]
+    named = [f"{l[:-1] if l.endswith('/') and '@' not in l else l}#wbnet-ss-{i+1}" for i, l in enumerate(ss_valid)]
     open("ss.txt", "w").write("\n".join(named) + "\n")
     print("ss valid nodes:", len(named))
 else:
