@@ -21,18 +21,21 @@ VLESS Reality نگه داشته می‌شوند.
 
 - **ZedSecure, v2rayNG, v2rayN, Hiddify, Streisand and other Xray clients:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt
 - **keqdroid / FlClash (mihomo):** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/wbnet.yaml
+- **sing-box:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.json
 
 
 ## Separate Russian subscription (igareck — separate Russian tested source)
 
 - **Xray clients:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.txt
 - **keqdroid / FlClash:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.yaml
+- **sing-box:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.json
 
 
 ## Separate NodesRadar subscription (wbnet-radar)
 
 - **Xray clients:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt
 - **keqdroid / FlClash:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.yaml
+- **sing-box:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.json
 
 
 ## One-click import
@@ -54,7 +57,7 @@ VLESS Reality نگه داشته می‌شوند.
 - **Hiddify:** `hiddify://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt`
 - **FlClash / Clash:** `clash://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/wbnet.yaml`
 - **Streisand:** `streisand://import/https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt`
-- **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/wbnet.yaml#wbnet`
+- **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.json#wbnet`
 - **Shadowrocket:** `shadowrocket://add/sub://aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3dibmV0cHJlbWl1bS93Ym5ldC1zdWIvbWFpbi9zdWIudHh0?remark=wbnet`
 
 ### Russian (igareck)
@@ -64,7 +67,7 @@ VLESS Reality نگه داشته می‌شوند.
 - **Hiddify:** `hiddify://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.txt`
 - **FlClash / Clash:** `clash://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.yaml`
 - **Streisand:** `streisand://import/https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.txt`
-- **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.yaml#wbnet-ru`
+- **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ru.json#wbnet-ru`
 - **Shadowrocket:** `shadowrocket://add/sub://aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3dibmV0cHJlbWl1bS93Ym5ldC1zdWIvbWFpbi9ydS50eHQ=?remark=wbnet-ru`
 
 ### NodesRadar (wbnet-radar)
@@ -74,9 +77,11 @@ VLESS Reality نگه داشته می‌شوند.
 - **Hiddify:** `hiddify://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt`
 - **FlClash / Clash:** `clash://install-config?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.yaml`
 - **Streisand:** `streisand://import/https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.txt`
-- **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.yaml#wbnet-radar`
+- **sing-box:** `sing-box://import-remote-profile?url=https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/radar.json#wbnet-radar`
 - **Shadowrocket:** `shadowrocket://add/sub://aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3dibmV0cHJlbWl1bS93Ym5ldC1zdWIvbWFpbi9yYWRhci50eHQ=?remark=wbnet-radar`
 
 ### Shadowsocks (wbnet-ss)
 
 - **Subscription:** `https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ss.txt`
+- **FlClash / Clash (mihomo):** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ss.yaml
+- **sing-box:** https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ss.json
