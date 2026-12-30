@@ -324,6 +324,9 @@ SS_SOURCES = [
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
     
     "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt","https://raw.githubusercontent.com/Berlinye555/vpn-node-crawler/main/output/sub.base64","https://github.com/learnLi/free-nodes/releases/latest/download/list.txt",
+    "https://nodepulse.badhope.top/v2ray.txt",
+    "https://raw.githubusercontent.com/such757/freeip/main/output/residential.txt",
+    "https://raw.githubusercontent.com/such757/freeip/main/output/v2ray.txt",
  
  
  
