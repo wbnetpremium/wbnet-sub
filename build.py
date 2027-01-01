@@ -327,6 +327,10 @@ SS_SOURCES = [
     "https://nodepulse.badhope.top/v2ray.txt",
     "https://raw.githubusercontent.com/such757/freeip/main/output/residential.txt",
     "https://raw.githubusercontent.com/such757/freeip/main/output/v2ray.txt",
+"https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt",
+"https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt",
+"https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt",
+"https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs",
  
  
  
