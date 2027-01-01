@@ -10,10 +10,14 @@ def line_name(line):
             return ''
     return urllib.parse.unquote(line.split('#',1)[1]) if '#' in line else ''
 lines = [l.strip() for l in open(TXT) if l.strip()]
+def norm(n):
+    n = urllib.parse.unquote(n)
+    n = re.sub(r'[^A-Za-z0-9]+', '-', n).strip('-').lower()
+    return n
 by_name = {}
 for l in lines:
     n = line_name(l)
-    if n: by_name[n] = l
+    if n: by_name[norm(n)] = l
 yaml_text = open(YAML).read()
 names = re.findall(r'^\s*- name:\s*"?([^"\n]+)"?\s*$', yaml_text, re.M)
 print(TXT, 'lines', len(lines), 'proxies in yaml', len(names))
@@ -49,7 +53,7 @@ finally:
     proc.terminate()
 alive_names = [n for n,d in results if d]
 print(TXT, 'url-alive', len(alive_names), 'of', len(names))
-alive_lines = [by_name[n] for n in alive_names if n in by_name]
+alive_lines = [by_name[norm(n)] for n in alive_names if norm(n) in by_name]
 print(TXT, 'mapped lines', len(alive_lines))
 if lines and len(alive_lines) >= len(lines)*0.15:
     open(TXT,'w').write('\n'.join(alive_lines) + ('\n' if alive_lines else ''))
