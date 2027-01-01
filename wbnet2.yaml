@@ -14,6 +14,409 @@ dns:
         - 223.5.5.5
         - 119.29.29.29
 proxies:
+    - name: "🇵🇱 wbnet- Poland-4670"
+      type: vless
+      server: 178.95.224.16
+      port: 52014
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇪🇸 wbnet- Spain-4671"
+      type: vless
+      server: 80.174.120.16
+      port: 52014
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇰🇷 wbnet- South Korea-4672"
+      type: vless
+      server: 82.41.188.91
+      port: 443
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+        short-id: 4fe1be6dc5eb3a59
+      servername: c739cet.pl6.hopnode.icu
+      tls: true
+      uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    - name: "🇫🇮 wbnet- Finland-4673"
+      type: vless
+      server: 107.149.35.16
+      port: 52014
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇬🇧 wbnet- UK-4674"
+      type: vless
+      server: 188.191.111.47
+      port: 52014
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇱🇻 wbnet- Latvia-4675"
+      type: vless
+      server: 87.82.206.16
+      port: 52014
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇬🇧 wbnet- UK-4676"
+      type: vless
+      server: 87.83.1.7
+      port: 52014
+      client-fingerprint: random
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇫🇷 wbnet- France-4677"
+      type: vless
+      server: 82.38.129.56
+      port: 443
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: 2IZ1e6dd9AxPmpCuQCSGkOGRcQgcqgVsodFRL8P6_Q4
+        short-id: ebd1708404ef1393
+      servername: www.ubuntu.com
+      tls: true
+      uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
+    - name: "🇧🇷 wbnet- Brazil-4678"
+      type: vless
+      server: 151.243.137.69
+      port: 443
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+        short-id: 6e2db02bd362b772
+      servername: www.ubuntu.com
+      tls: true
+      uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
+    - name: "🇺🇸 wbnet- USA-4679"
+      type: vless
+      server: 74.208.55.79
+      port: 2053
+      client-fingerprint: chrome
+      network: tcp
+      reality-opts:
+        public-key: uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0
+        short-id: 792f4a18f25a3fdb
+      servername: www.apple.com
+      tls: true
+      uuid: 0e7dac83-381e-45d7-8029-a016b4023581
+    - name: "🇫🇷 wbnet- France-4680"
+      type: vless
+      server: 45.92.218.228
+      port: 443
+      client-fingerprint: qq
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: Ma23TYrnwyPdFy1FaHOtKg5iNNbJ2_e57akSlqXoa0M
+        short-id: a21df93777451caa
+      servername: fr2.huananconn.xyz
+      tls: true
+      uuid: 37e7d8a2-948e-45f0-8cfa-562c13eff26d
+    - name: "🇺🇸 wbnet- USA-4681"
+      type: vless
+      server: 142.214.215.218
+      port: 8443
+      client-fingerprint: random
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: adfstat.yandex.ru
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇪🇬 wbnet- Egypt-4682"
+      type: vless
+      server: 87.83.235.7
+      port: 52014
+      client-fingerprint: random
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇷🇴 wbnet- Romania-4683"
+      type: vless
+      server: 85.90.196.146
+      port: 443
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI
+        short-id: 01312a10bde874ca
+      servername: www.ubuntu.com
+      tls: true
+      uuid: e9c74198-8649-48c3-af41-6b9463d2f8c9
+    - name: "🇬🇧 wbnet- UK-4684"
+      type: vless
+      server: 46.250.250.149
+      port: 2053
+      client-fingerprint: chrome
+      network: tcp
+      reality-opts:
+        public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+        short-id: 1ae3e2a180b2e0f8
+      servername: www.cloudflare.com
+      tls: true
+      uuid: 1b7ff521-a2a5-479e-8cab-7f46c9dc1c6a
+    - name: "🇳🇴 wbnet- Norway-4685"
+      type: vless
+      server: 82.40.51.7
+      port: 52014
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇵🇱 wbnet- Poland-4686"
+      type: vless
+      server: 217.60.33.73
+      port: 10443
+      client-fingerprint: firefox
+      network: xhttp
+      reality-opts:
+        public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+        short-id: 4de271fe8843f745
+      servername: sirnichki.online
+      tls: true
+      uuid: 16390237-db45-4698-989e-51c12d9327ad
+      xhttp-opts:
+        path: /6ddc7f709c6ed61e
+    - name: "🇵🇱 wbnet- Poland-4687"
+      type: vless
+      server: 217.60.33.73
+      port: 9443
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+        short-id: 4de271fe8843f745
+      servername: sirnichki.online
+      tls: true
+      uuid: 16390237-db45-4698-989e-51c12d9327ad
+    - name: "🇵🇱 wbnet- Poland-4688"
+      type: vless
+      server: 45.194.66.117
+      port: 10443
+      client-fingerprint: firefox
+      network: xhttp
+      reality-opts:
+        public-key: t5LMUYAWTDKeQeWdxgmxJ5HxxxsYCLdo5SrnUay-OTo
+        short-id: 4de271fe8843f745
+      servername: sirnichki.online
+      tls: true
+      uuid: 16390237-db45-4698-989e-51c12d9327ad
+      xhttp-opts:
+        path: /6ddc7f709c6ed61e
+    - name: "🇧🇷 wbnet- Brazil-4689"
+      type: vless
+      server: 151.245.115.7
+      port: 52014
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇺🇸 wbnet- USA-4690"
+      type: vless
+      server: 173.232.182.7
+      port: 52014
+      client-fingerprint: random
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇧🇪 wbnet- Belgium-4691"
+      type: vless
+      server: 82.152.192.117
+      port: 52014
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇵🇱 wbnet- Poland-4692"
+      type: vless
+      server: 45.194.66.124
+      port: 9443
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g
+        short-id: 5df35bd583ca9bb0
+      servername: sirnichki.online
+      tls: true
+      uuid: a5073f2f-980e-4692-9228-2a9b9612641a
+    - name: "🇲🇩 wbnet- Moldova-4693"
+      type: vless
+      server: 158.173.196.71
+      port: 52014
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇯🇵 wbnet- Japan-4694"
+      type: vless
+      server: 96.62.214.20
+      port: 443
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
+        short-id: 4c9c63a5f4c30175
+      servername: www.ubuntu.com
+      tls: true
+      uuid: de992a29-f171-457c-9ef3-ee6c74c55097
+    - name: "🇧🇷 wbnet- Brazil-4695"
+      type: vless
+      server: 151.244.213.16
+      port: 52014
+      client-fingerprint: random
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇩🇪 wbnet- Germany-4696"
+      type: vless
+      server: 46.28.69.209
+      port: 443
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: u2PdzKen_5-t9FgXTEMyNTWEEjbVYDeBsWCTJxrZjhs
+        short-id: 4258ff6011769b10
+      servername: www.ubuntu.com
+      tls: true
+      uuid: f129b529-b45c-4c42-887f-9c311e157b5d
+    - name: "🇺🇸 wbnet- USA-4698"
+      type: vless
+      server: 68.67.199.79
+      port: 52014
+      client-fingerprint: random
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇧🇪 wbnet- Belgium-4699"
+      type: vless
+      server: 82.152.192.101
+      port: 52014
+      client-fingerprint: random
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇧🇪 wbnet- Belgium-4700"
+      type: vless
+      server: 82.152.192.192
+      port: 52014
+      client-fingerprint: random
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: "🇸🇪 wbnet- Sweden-4701"
+      type: vless
+      server: 62.93.166.150
+      port: 52014
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      servername: cloudflare.com
+      tls: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - name: "🇮🇱 wbnet- Israel-4702"
       type: vless
       server: 79.176.255.16
@@ -1121,6 +1524,18 @@ proxies:
       servername: de2.srv.vbuste.ru
       tls: true
       uuid: 318c935d-c195-41d3-99ad-9bbcfdab3386
+    - name: "🇳🇱 wbnet- Netherlands-5234"
+      type: vless
+      server: netherlands.vpnserverhub.com
+      port: 443
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: y8-hfUvs9-MScp_tjMFi5LKuULGmnodHbI5Q_sTk_A0
+      servername: yahoo.com
+      tls: true
+      uuid: 34529f56-8610-4ca9-b1b9-1886a6bbf178
     - name: "🇵🇱 wbnet- Poland-5235"
       type: vless
       server: 150.251.112.146
@@ -1793,6 +2208,19 @@ proxies:
       servername: cloudflare.com
       tls: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: wbnet-5372
+      type: vless
+      server: frn3.mobileemdad.top
+      port: 443
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ
+        short-id: e8f4426268c05621
+      servername: delivery.mp.microsoft.com
+      tls: true
+      uuid: a7eb93fe-4515-4e37-b30a-d78fa5265ecb
     - name: "🇳🇱 wbnet- Netherlands-5373"
       type: vless
       server: 143.246.201.99
@@ -1858,19 +2286,6 @@ proxies:
       servername: cloudflare.com
       tls: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: "🇯🇵 wbnet- Japan-5378"
-      type: vless
-      server: 129.225.216.246
-      port: 2053
-      client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
-        short-id: 4cec9735d61bb53e
-      servername: www.cloudflare.com
-      tls: true
-      uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
     - name: "🇫🇷 wbnet- France-5379"
       type: vless
       server: 172.99.189.79
@@ -2160,6 +2575,19 @@ proxies:
       xhttp-opts:
         host: panel.freesavesafe.com
         path: /
+    - name: "🇫🇮 wbnet- Finland-5404"
+      type: vless
+      server: ona.cryo-networks.com
+      port: 443
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+        short-id: eb11f7630faaaf60
+      servername: tgju.org
+      tls: true
+      uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
     - name: "🇸🇪 wbnet- Sweden-5405"
       type: vless
       server: 62.93.166.144
@@ -2571,6 +2999,19 @@ proxies:
       servername: palworld.mega-play.app
       tls: true
       uuid: d53f098c-c146-4c16-b8fc-263743fdb6b3
+    - name: wbnet-5569
+      type: vless
+      server: slowkd.sadiepinki.com
+      port: 443
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo
+        short-id: 9c2378562188c3cb
+      servername: slowkd.sadiepinki.com
+      tls: true
+      uuid: d4cae7df-50a1-428c-bd62-881c8f3bbd90
     - name: "🇳🇱 wbnet- Netherlands-5570"
       type: vless
       server: 212.46.33.5
@@ -2869,6 +3310,18 @@ proxies:
       servername: e842det.lv1.hopnode.icu
       tls: true
       uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+    - name: "🇫🇷 wbnet- France-5714"
+      type: vless
+      server: netherlands.vpnserverhub.com
+      port: 443
+      client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: y8-hfUvs9-MScp_tjMFi5LKuULGmnodHbI5Q_sTk_A0
+      servername: yahoo.com
+      tls: true
+      uuid: b9c3109f-07ac-40c7-94db-7b4e9af8904d
     - name: "🇩🇪 wbnet- Germany-5716"
       type: vless
       server: 178.214.125.5
@@ -3193,6 +3646,30 @@ proxies:
       servername: 212.192.156.15
       tls: true
       uuid: 91a840e8-f33e-42f4-8d82-1612ec893581
+    - name: "🇩🇪 wbnet- Germany-5768"
+      type: vless
+      server: panel.jorvexo.ir
+      port: 1152
+      client-fingerprint: chrome
+      network: tcp
+      reality-opts:
+        public-key: Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE
+        short-id: ead6bdba606219a2
+      servername: in.tradingview.com
+      tls: true
+      uuid: 8ebbc436-15ab-4623-9362-68bb957c5038
+    - name: "🇩🇪 wbnet- Germany-5769"
+      type: vless
+      server: panel.jorvexo.ir
+      port: 1152
+      client-fingerprint: chrome
+      network: tcp
+      reality-opts:
+        public-key: Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE
+        short-id: ead6bdba606219a2
+      servername: in.tradingview.com
+      tls: true
+      uuid: 8dd4b4f5-3e8c-4f7e-a010-5dfbf33e6bf1
     - name: "🇩🇪 wbnet- Germany-5770"
       type: vless
       server: 191.44.118.152
@@ -3219,6 +3696,18 @@ proxies:
       servername: kz1.googleservices.ru
       tls: true
       uuid: 8815a81c-84a6-45c0-b743-7c1cff740d64
+    - name: "🇩🇪 wbnet- Germany-5778"
+      type: vless
+      server: panel.jorvexo.ir
+      port: 1152
+      client-fingerprint: chrome
+      network: tcp
+      reality-opts:
+        public-key: Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE
+        short-id: ead6bdba606219a2
+      servername: in.tradingview.com
+      tls: true
+      uuid: 83c8ff7b-7be9-4235-aaff-ea03630af89f
     - name: "🇵🇱 wbnet- Poland-5787"
       type: vless
       server: 45.198.0.244
@@ -3338,6 +3827,20 @@ proxies:
       servername: 141.0.187.4
       tls: true
       uuid: 6cf6d70c-c444-4f49-894e-9f33429238b6
+    - name: "🇩🇪 wbnet- Germany-5807"
+      type: vless
+      server: panel.jorvexo.ir
+      port: 1152
+      client-fingerprint: chrome
+      network: xhttp
+      reality-opts:
+        public-key: Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE
+        short-id: ead6bdba606219a2
+      servername: in.tradingview.com
+      tls: true
+      uuid: 67f9f480-e778-4949-adac-d75a13745090
+      xhttp-opts:
+        path: /
     - name: "🇳🇱 wbnet- Netherlands-5810"
       type: vless
       server: 95.155.131.70
@@ -4521,6 +5024,21 @@ proxies:
       servername: play.google.com
       tls: true
       uuid: 1f1257a4-2e6f-4686-b0c1-75301d25ec84
+    - name: wbnet- IR-5973
+      type: vless
+      server: 217.60.243.174
+      port: 2102
+      client-fingerprint: chrome
+      network: xhttp
+      reality-opts:
+        public-key: Sw2vN5Rdl_bCHJ8mDqYu5mHxZq1dTlQwu7NW9h31aSA
+        short-id: b4ff949db1fe
+      servername: qapartners.sec.samsung.com
+      tls: true
+      uuid: 3adef6ff-e848-4c83-9578-2c29c0570698
+      xhttp-opts:
+        host: www.samsung.com
+        path: /
     - name: wbnet- IR-5974
       type: vless
       server: 46.29.34.55
@@ -4587,18 +5105,6 @@ proxies:
       uuid: d9e4e5a8-8722-4473-b9ab-811355b5cfb5
       xhttp-opts:
         path: /t3098xqdqycsrfdr
-    - name: wbnet- IR-5982
-      type: vless
-      server: 185.14.160.242
-      port: 47885
-      client-fingerprint: chrome
-      network: tcp
-      reality-opts:
-        public-key: 5iovHg9ez84Oe9iNbQtrLQRdmOl0iKAiQAvfH-kFYyM
-        short-id: c40c
-      servername: fulcrum.partners.nvidia.com
-      tls: true
-      uuid: fd589754-fd05-455c-8efd-3a979d46255f
     - name: wbnet- IR-5983
       type: vless
       server: 37.202.233.89
@@ -9112,18 +9618,6 @@ proxies:
       servername: cloudflare.com
       tls: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: "🇩🇪 wbnet- Germany-6403"
-      type: vless
-      server: 116.203.198.88
-      port: 31017
-      client-fingerprint: chrome
-      network: tcp
-      reality-opts:
-        public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
-        short-id: b6195160d1118229
-      servername: aws.amazon.com
-      tls: true
-      uuid: 3c681643-8151-4047-8d81-d99f6396b6d7
     - name: "🇩🇪 wbnet- Germany-6404"
       type: vless
       server: 116.203.198.88

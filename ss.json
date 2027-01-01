@@ -222,6 +222,14 @@
     },
     {
       "method": "2022-blake3-aes-256-gcm",
+      "password": "sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=",
+      "server": "129.150.59.74",
+      "server_port": 14384,
+      "tag": "wbnet-ss-160",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "2022-blake3-aes-256-gcm",
       "password": "p1/Moumr8GkoFTPK3U83iq/RnwV5dWAwSuOTQODP+Oo=",
       "server": "185.126.237.96",
       "server_port": 49684,
@@ -338,14 +346,6 @@
       "server": "57.129.138.142",
       "server_port": 8080,
       "tag": "wbnet-ss-206",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "chacha20-ietf-poly1305",
-      "password": "tunnel-ghugfds",
-      "server": "194.15.115.25",
-      "server_port": 8444,
-      "tag": "wbnet-ss-208",
       "type": "shadowsocks"
     },
     {
@@ -802,14 +802,6 @@
       "server": "198.98.53.130",
       "server_port": 443,
       "tag": "wbnet-ss-370",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "chacha20-ietf-poly1305",
-      "password": "gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo",
-      "server": "a-3f5364904830.cuivert.ir",
-      "server_port": 443,
-      "tag": "wbnet-ss-375",
       "type": "shadowsocks"
     },
     {
@@ -1502,22 +1494,6 @@
     },
     {
       "method": "aes-256-cfb",
-      "password": "1234!@#$",
-      "server": "49.254.204.133",
-      "server_port": 1774,
-      "tag": "wbnet-ss-509",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "aes-256-cfb",
-      "password": "1234!@#$",
-      "server": "49.254.204.134",
-      "server_port": 1774,
-      "tag": "wbnet-ss-510",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "aes-256-cfb",
       "password": "N7j3pdTYkKmsy8CR",
       "server": "217.30.10.44",
       "server_port": 9095,
@@ -1794,6 +1770,14 @@
       "server": "172.111.36.151",
       "server_port": 19999,
       "tag": "wbnet-ss-740",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D",
+      "password": "",
+      "server": "216.106.178.79",
+      "server_port": 19999,
+      "tag": "wbnet-ss-742",
       "type": "shadowsocks"
     },
     {
@@ -3191,6 +3175,14 @@
     {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "216.106.178.79",
+      "server_port": 19999,
+      "tag": "wbnet-ss-930",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "216.122.186.45",
       "server_port": 19999,
       "tag": "wbnet-ss-931",
@@ -4111,6 +4103,14 @@
     {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "95.177.109.35",
+      "server_port": 19999,
+      "tag": "wbnet-ss-1063",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "95.215.201.18",
       "server_port": 19999,
       "tag": "wbnet-ss-1064",
@@ -4930,6 +4930,14 @@
       "server": "216.106.178.242",
       "server_port": 19999,
       "tag": "wbnet-ss-1186",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "216.106.178.79",
+      "server_port": 19999,
+      "tag": "wbnet-ss-1187",
       "type": "shadowsocks"
     },
     {
@@ -5802,6 +5810,14 @@
       "server": "95.173.217.121",
       "server_port": 19999,
       "tag": "wbnet-ss-1314",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "95.177.109.35",
+      "server_port": 19999,
+      "tag": "wbnet-ss-1315",
       "type": "shadowsocks"
     },
     {
@@ -11998,14 +12014,6 @@
     },
     {
       "method": "chacha20-ietf-poly1305",
-      "password": "tunnel-ghugfds",
-      "server": "194.15.115.25",
-      "server_port": 8444,
-      "tag": "wbnet-ss-2402",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "chacha20-ietf-poly1305",
       "password": "W0ckEnVjfqE0jG6uwCSlqVwxTJqqOoVp",
       "server": "87.107.127.140",
       "server_port": 11538,
@@ -15778,14 +15786,6 @@
       "server": "fi-hs-006.superfast-vpn.com",
       "server_port": 35264,
       "tag": "wbnet-ss-2881",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "chacha20-ietf-poly1305",
-      "password": "DADe5wu9773K2MRAFuJ61C",
-      "server": "91.219.23.181",
-      "server_port": 34011,
-      "tag": "wbnet-ss-2882",
       "type": "shadowsocks"
     },
     {
@@ -20293,6 +20293,14 @@
       "type": "shadowsocks"
     },
     {
+      "method": "chacha20-ietf-poly1305",
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH",
+      "server": "107.161.174.229",
+      "server_port": 2089,
+      "tag": "wbnet-ss-3527",
+      "type": "shadowsocks"
+    },
+    {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "168.222.66.18",
@@ -22333,6 +22341,14 @@
       "type": "shadowsocks"
     },
     {
+      "method": "chacha20-ietf",
+      "password": "asd123456",
+      "server": "103.36.91.32",
+      "server_port": 8388,
+      "tag": "wbnet-ss-3930",
+      "type": "shadowsocks"
+    },
+    {
       "method": "aes-128-gcm",
       "password": "adbc1e8c-184e-4d02-b0e0-f0cb70b377df",
       "server": "123.253.227.217",
@@ -22938,14 +22954,6 @@
     },
     {
       "method": "chacha20-ietf-poly1305",
-      "password": "I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM",
-      "server": "89.47.201.124",
-      "server_port": 6464,
-      "tag": "wbnet-ss-4113",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "chacha20-ietf-poly1305",
       "password": "nodes-b211f28a",
       "server": "node-tr-1.v2sv.top",
       "server_port": 990,
@@ -23078,6 +23086,14 @@
       "server": "S23.fusetea.ir",
       "server_port": 2089,
       "tag": "wbnet-ss-4385",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "chacha20-ietf-poly1305",
+      "password": "lZZzfo1mqH7PqnloAogdi2XBhlgiofMy",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "tag": "wbnet-ss-4389",
       "type": "shadowsocks"
     },
     {
@@ -23302,6 +23318,14 @@
       "server": "47.245.173.25",
       "server_port": 443,
       "tag": "wbnet-ss-5054",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "chacha20-ietf-poly1305",
+      "password": "12242",
+      "server": "glance.asuscomm.com",
+      "server_port": 10099,
+      "tag": "wbnet-ss-5079",
       "type": "shadowsocks"
     },
     {
@@ -24413,14 +24437,6 @@
       "type": "shadowsocks"
     },
     {
-      "method": "chacha20-ietf-poly1305",
-      "password": "28789988-887e-4e41-83cd-27bbfb7999ad",
-      "server": "xunlinknode.csdjhajkshdjkas.com",
-      "server_port": 40006,
-      "tag": "wbnet-ss-7346",
-      "type": "shadowsocks"
-    },
-    {
       "method": "aes-256-gcm",
       "password": "pKEW8JPByTVTLtM",
       "server": "217.182.198.219",
@@ -24454,26 +24470,10 @@
     },
     {
       "method": "chacha20-ietf-poly1305",
-      "password": "nodes-b211f28a",
-      "server": "node-id-1.v2sv.top",
-      "server_port": 990,
-      "tag": "wbnet-ss-7581",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "chacha20-ietf-poly1305",
       "password": "1gtrkd6uCAeS",
       "server": "62.60.233.83",
       "server_port": 443,
       "tag": "wbnet-ss-7587",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "chacha20-ietf-poly1305",
-      "password": "XUMTygEM1jVYIvysXKqA5T",
-      "server": "hackney-latest-strike.freesocks.work",
-      "server_port": 443,
-      "tag": "wbnet-ss-7594",
       "type": "shadowsocks"
     },
     {
@@ -24542,6 +24542,14 @@
     },
     {
       "method": "chacha20-ietf-poly1305",
+      "password": "u17T3BvpYaaiuW2c",
+      "server": "85.210.53.76",
+      "server_port": 443,
+      "tag": "wbnet-ss-7760",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "chacha20-ietf-poly1305",
       "password": "W74XFALLLuw6m5IA",
       "server": "74.177.200.87",
       "server_port": 443,
@@ -24550,26 +24558,10 @@
     },
     {
       "method": "2022-blake3-aes-256-gcm",
-      "password": "f2Nq5YLnyclPaWR8my7/Vdd3ZX8URncXZNly5+HcUSs=:vdlsLBjmWHeUKUyK0zcFgBrUyYw8Xgyu6QugPdM0mhM=",
-      "server": "us.sajjajas.org",
-      "server_port": 8086,
-      "tag": "wbnet-ss-7815",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "2022-blake3-aes-256-gcm",
       "password": "k8IgRTFAIZdpbdRBVtNQpsYvc9ey30MXxTXzjhRs0Uw=:HaUACYvs7z4EUqvZCtOryKvG02thRCZezfzusIfPlMQ=",
       "server": "16.171.44.134",
       "server_port": 443,
       "tag": "wbnet-ss-7817",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "chacha20-ietf-poly1305",
-      "password": "fQUUCljoCc",
-      "server": "creator.morteza1388m1122.ir",
-      "server_port": 29206,
-      "tag": "wbnet-ss-7837",
       "type": "shadowsocks"
     },
     {
@@ -24589,14 +24581,6 @@
       "type": "shadowsocks"
     },
     {
-      "method": "xchacha20-ietf-poly1305",
-      "password": "mDLpXyVaIwCQ5GjuekgBxYMtVT9Z/nkb3K2SXpwHCLU=",
-      "server": "dlc.deltapc.digital",
-      "server_port": 11133,
-      "tag": "wbnet-ss-7870",
-      "type": "shadowsocks"
-    },
-    {
       "method": "chacha20-ietf-poly1305",
       "password": "u17T3BvpYaaiuW2c",
       "server": "172.165.149.31",
@@ -24610,14 +24594,6 @@
       "server": "20.164.211.25",
       "server_port": 443,
       "tag": "wbnet-ss-7950",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "aes-128-gcm",
-      "password": "ac17e2c4-2c92-4aa6-8baf-2705a8549ec6",
-      "server": "mn.qwer-cn.org",
-      "server_port": 10929,
-      "tag": "wbnet-ss-7971",
       "type": "shadowsocks"
     },
     {
@@ -26588,6 +26564,14 @@
       "server": "207.210.103.18",
       "server_port": 19999,
       "tag": "wbnet-ss-12213",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "chacha20-ietf-poly1305",
+      "password": "12242",
+      "server": "115.161.136.145",
+      "server_port": 10099,
+      "tag": "wbnet-ss-12214",
       "type": "shadowsocks"
     },
     {

@@ -14,6 +14,19 @@ dns:
         - 223.5.5.5
         - 119.29.29.29
 proxies:
+    - name: "🇷🇺 wbnet-ru-1"
+      type: vless
+      server: plcdn-a1.msemse.ru
+      port: 443
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+        short-id: 58b281371fb21d07
+      servername: plcdn-a1.msemse.ru
+      tls: true
+      uuid: 06285b43-b428-4512-9e49-715154406d4a
     - name: "🇷🇺 wbnet-ru-2"
       type: vless
       server: r8.pythonmakemigreat.wiki
@@ -88,19 +101,6 @@ proxies:
       servername: google.com
       tls: true
       uuid: 008a610f-71bd-4e5c-b5c8-a4ca39eca542
-    - name: "🇩🇪 wbnet-ru- Germany-10"
-      type: vless
-      server: 189.24.82.215
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: GRcx2r5VpaWCm_mLJgBlVwst9OHJz49FJ5Pr6OoJhWE
-        short-id: 09a10d981a490590
-      servername: www.cloudflare.com
-      tls: true
-      uuid: 544933e0-57a6-4050-9c76-526d9faf0144
     - name: "🇭🇰 wbnet-ru- Hong Kong-11"
       type: vless
       server: 16.106.48.199
@@ -205,19 +205,6 @@ proxies:
       servername: www.googletagmanager.com
       tls: true
       uuid: ef52d135-09a8-4a4d-990b-c63a1df4dda1
-    - name: "🇳🇱 wbnet-ru- Netherlands-23"
-      type: vless
-      server: 95.140.147.142
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
-        short-id: a1b2c3d4e5f6
-      servername: pro.fizdoc.ru
-      tls: true
-      uuid: 755fc463-e20f-40ee-88c6-2783f85da778
     - name: "🇳🇱 wbnet-ru- Netherlands-24"
       type: vless
       server: 195.80.51.219
@@ -268,6 +255,30 @@ proxies:
       servername: www.nvidia.com
       tls: true
       uuid: 129d2744-ba0e-4d71-89bf-fd25bdbe1abb
+    - name: "🇺🇸 wbnet-ru- USA-30"
+      type: vless
+      server: 198.44.49.11
+      port: 443
+      client-fingerprint: firefox
+      network: tcp
+      reality-opts:
+        public-key: Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg
+        short-id: ab32f78f
+      servername: www.apple.com
+      tls: true
+      uuid: 5593d19d-5ab3-4167-8564-51f1ff30ee64
+    - name: "🇺🇸 wbnet-ru- USA-31"
+      type: vless
+      server: 198.44.49.11
+      port: 443
+      client-fingerprint: chrome
+      network: tcp
+      reality-opts:
+        public-key: Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg
+        short-id: ab32f78f
+      servername: www.apple.com
+      tls: true
+      uuid: 831a174d-ff2d-493a-80ac-2ae2f7816691
     - name: "🇺🇸 wbnet-ru- USA-32"
       type: vless
       server: 216.173.64.108
@@ -320,19 +331,6 @@ proxies:
       servername: www.microsoft.com
       tls: true
       uuid: 5f01f9eb-a7fc-4dd6-92cd-b4cb8c6f09ad
-    - name: "🇺🇸 wbnet-ru- USA-37"
-      type: vless
-      server: 95.169.4.17
-      port: 27431
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: v9SQrIy5vVmGGf3Tm72lAeCODvJqM3qN7JDVydke8AY
-        short-id: 993414f0bb
-      servername: intel.com
-      tls: true
-      uuid: 3a64969c-f577-4d40-bed2-8d33b9c47783
     - name: "🇺🇸 wbnet-ru- USA-38"
       type: vless
       server: 47.77.216.98
@@ -371,6 +369,19 @@ proxies:
       servername: www.microsoft.com
       tls: true
       uuid: 71358559-2d34-4ba3-b58e-39d2509e5638
+    - name: "🇺🇸 wbnet-ru- USA-42"
+      type: vless
+      server: 167.234.214.197
+      port: 443
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: tGX4jvlxWUO4IIpLJnwLj8FBVLysZU8eTig1aODWdkY
+        short-id: 5db392ec49659f5e
+      servername: addons.mozilla.org
+      tls: true
+      uuid: d852bf93-ae99-43bd-94bc-233b3bd3368b
     - name: "🇺🇸 wbnet-ru- USA-47"
       type: vless
       server: 104.164.94.193

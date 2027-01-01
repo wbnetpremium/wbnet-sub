@@ -155,6 +155,12 @@ proxies:
       port: 2083
       cipher: 2022-blake3-aes-256-gcm
       password: cOiC+3JhAXMwdGV5exnrMSorJU0Rl5qlLCbCAuDlWY4=:HWFFJN19JkvbTKo/79AfnbRBK9uHUUaFNZJyLjEoJGs=
+    - name: wbnet-ss-160
+      type: ss
+      server: 129.150.59.74
+      port: 14384
+      cipher: 2022-blake3-aes-256-gcm
+      password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
     - name: wbnet-ss-161
       type: ss
       server: 185.126.237.96
@@ -245,12 +251,6 @@ proxies:
       port: 8080
       cipher: chacha20-ietf-poly1305
       password: 3trhawxytex6gj93
-    - name: wbnet-ss-208
-      type: ss
-      server: 194.15.115.25
-      port: 8444
-      cipher: chacha20-ietf-poly1305
-      password: tunnel-ghugfds
     - name: wbnet-ss-211
       type: ss
       server: fnq1.sublinkplas.ir
@@ -592,12 +592,6 @@ proxies:
       port: 443
       cipher: chacha20-ietf-poly1305
       password: eDfN7SODQceIOmIAbtJJtK
-    - name: wbnet-ss-375
-      type: ss
-      server: a-3f5364904830.cuivert.ir
-      port: 443
-      cipher: chacha20-ietf-poly1305
-      password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
     - name: wbnet-ss-377
       type: ss
       server: 54.39.96.233
@@ -1113,18 +1107,6 @@ proxies:
       port: 443
       cipher: aes-128-gcm
       password: shadowsocks
-    - name: wbnet-ss-509
-      type: ss
-      server: 49.254.204.133
-      port: 1774
-      cipher: aes-256-cfb
-      password: 1234!@#$
-    - name: wbnet-ss-510
-      type: ss
-      server: 49.254.204.134
-      port: 1774
-      cipher: aes-256-cfb
-      password: 1234!@#$
     - name: wbnet-ss-546
       type: ss
       server: 217.30.10.44
@@ -1328,6 +1310,11 @@ proxies:
     - name: wbnet-ss-740
       type: ss
       server: 172.111.36.151
+      port: 19999
+      cipher: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D
+    - name: wbnet-ss-742
+      type: ss
+      server: 216.106.178.79
       port: 19999
       cipher: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D
     - name: wbnet-ss-743
@@ -2364,6 +2351,12 @@ proxies:
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    - name: wbnet-ss-930
+      type: ss
+      server: 216.106.178.79
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     - name: wbnet-ss-931
       type: ss
       server: 216.122.186.45
@@ -3054,6 +3047,12 @@ proxies:
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    - name: wbnet-ss-1063
+      type: ss
+      server: 95.177.109.35
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     - name: wbnet-ss-1064
       type: ss
       server: 95.215.201.18
@@ -3670,6 +3669,12 @@ proxies:
     - name: wbnet-ss-1186
       type: ss
       server: 216.106.178.242
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    - name: wbnet-ss-1187
+      type: ss
+      server: 216.106.178.79
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -4324,6 +4329,12 @@ proxies:
     - name: wbnet-ss-1314
       type: ss
       server: 95.173.217.121
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    - name: wbnet-ss-1315
+      type: ss
+      server: 95.177.109.35
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -8973,12 +8984,6 @@ proxies:
       port: 1081
       cipher: chacha20-ietf-poly1305
       password: tH22Oz05qY9EBrezezABIA
-    - name: wbnet-ss-2402
-      type: ss
-      server: 194.15.115.25
-      port: 8444
-      cipher: chacha20-ietf-poly1305
-      password: tunnel-ghugfds
     - name: wbnet-ss-2404
       type: ss
       server: 87.107.127.140
@@ -11859,12 +11864,6 @@ proxies:
       port: 35264
       cipher: 2022-blake3-aes-256-gcm
       password: GsxW85%2F%2F047TbNrdAEkiN4pqeU%2FvQBTFM%2F7azOHldxI%3D
-    - name: wbnet-ss-2882
-      type: ss
-      server: 91.219.23.181
-      port: 34011
-      cipher: chacha20-ietf-poly1305
-      password: DADe5wu9773K2MRAFuJ61C
     - name: wbnet-ss-2883
       type: ss
       server: 171.244.3.121
@@ -15321,6 +15320,12 @@ proxies:
       port: 8388
       cipher: chacha20-ietf-poly1305
       password: VJtsgllDDJfNmaTe
+    - name: wbnet-ss-3527
+      type: ss
+      server: 107.161.174.229
+      port: 2089
+      cipher: chacha20-ietf-poly1305
+      password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
     - name: wbnet-ss-3529
       type: ss
       server: 168.222.66.18
@@ -16856,6 +16861,12 @@ proxies:
       port: 1081
       cipher: chacha20-ietf-poly1305
       password: -W2B5aIckISJpMBMz-NaTw
+    - name: wbnet-ss-3930
+      type: ss
+      server: 103.36.91.32
+      port: 8388
+      cipher: chacha20-ietf
+      password: asd123456
     - name: wbnet-ss-3931
       type: ss
       server: 123.253.227.217
@@ -17313,12 +17324,6 @@ proxies:
       port: 443
       cipher: aes-256-gcm
       password: pKEW8JPByTVTLtM
-    - name: wbnet-ss-4113
-      type: ss
-      server: 89.47.201.124
-      port: 6464
-      cipher: chacha20-ietf-poly1305
-      password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
     - name: wbnet-ss-4125
       type: ss
       server: node-tr-1.v2sv.top
@@ -17421,6 +17426,12 @@ proxies:
       port: 2089
       cipher: chacha20-ietf-poly1305
       password: DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o
+    - name: wbnet-ss-4389
+      type: ss
+      server: tr.subscriptionservice.ir
+      port: 2089
+      cipher: chacha20-ietf-poly1305
+      password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
     - name: wbnet-ss-4437
       type: ss
       server: 15.235.121.109
@@ -17589,6 +17600,12 @@ proxies:
       port: 443
       cipher: 2022-blake3-chacha20-poly1305
       password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    - name: wbnet-ss-5079
+      type: ss
+      server: glance.asuscomm.com
+      port: 10099
+      cipher: chacha20-ietf-poly1305
+      password: "12242"
     - name: wbnet-ss-5093
       type: ss
       server: 54.93.185.73
@@ -18491,12 +18508,6 @@ proxies:
       port: 443
       cipher: chacha20-ietf-poly1305
       password: 1xO2cqPazqjGfCfd
-    - name: wbnet-ss-7346
-      type: ss
-      server: xunlinknode.csdjhajkshdjkas.com
-      port: 40006
-      cipher: chacha20-ietf-poly1305
-      password: 28789988-887e-4e41-83cd-27bbfb7999ad
     - name: wbnet-ss-7362
       type: ss
       server: 217.182.198.219
@@ -18521,24 +18532,12 @@ proxies:
       port: 1443
       cipher: chacha20-ietf-poly1305
       password: tAGGzgRCi6W95UwG0qerf6
-    - name: wbnet-ss-7581
-      type: ss
-      server: node-id-1.v2sv.top
-      port: 990
-      cipher: chacha20-ietf-poly1305
-      password: nodes-b211f28a
     - name: wbnet-ss-7587
       type: ss
       server: 62.60.233.83
       port: 443
       cipher: chacha20-ietf-poly1305
       password: 1gtrkd6uCAeS
-    - name: wbnet-ss-7594
-      type: ss
-      server: hackney-latest-strike.freesocks.work
-      port: 443
-      cipher: chacha20-ietf-poly1305
-      password: XUMTygEM1jVYIvysXKqA5T
     - name: wbnet-ss-7651
       type: ss
       server: 104.21.41.184
@@ -18587,30 +18586,24 @@ proxies:
       port: 2377
       cipher: chacha20-ietf-poly1305
       password: t0srmdxrm3xyjnvqz9ewlxb2myq7rjuv
+    - name: wbnet-ss-7760
+      type: ss
+      server: 85.210.53.76
+      port: 443
+      cipher: chacha20-ietf-poly1305
+      password: u17T3BvpYaaiuW2c
     - name: wbnet-ss-7767
       type: ss
       server: 74.177.200.87
       port: 443
       cipher: chacha20-ietf-poly1305
       password: W74XFALLLuw6m5IA
-    - name: wbnet-ss-7815
-      type: ss
-      server: us.sajjajas.org
-      port: 8086
-      cipher: 2022-blake3-aes-256-gcm
-      password: f2Nq5YLnyclPaWR8my7/Vdd3ZX8URncXZNly5+HcUSs=:vdlsLBjmWHeUKUyK0zcFgBrUyYw8Xgyu6QugPdM0mhM=
     - name: wbnet-ss-7817
       type: ss
       server: 16.171.44.134
       port: 443
       cipher: 2022-blake3-aes-256-gcm
       password: k8IgRTFAIZdpbdRBVtNQpsYvc9ey30MXxTXzjhRs0Uw=:HaUACYvs7z4EUqvZCtOryKvG02thRCZezfzusIfPlMQ=
-    - name: wbnet-ss-7837
-      type: ss
-      server: creator.morteza1388m1122.ir
-      port: 29206
-      cipher: chacha20-ietf-poly1305
-      password: fQUUCljoCc
     - name: wbnet-ss-7842
       type: ss
       server: 16.60.30.137
@@ -18623,12 +18616,6 @@ proxies:
       port: 443
       cipher: aes-256-gcm
       password: bwLa2026x9KpQzRt7Nv
-    - name: wbnet-ss-7870
-      type: ss
-      server: dlc.deltapc.digital
-      port: 11133
-      cipher: xchacha20-ietf-poly1305
-      password: mDLpXyVaIwCQ5GjuekgBxYMtVT9Z/nkb3K2SXpwHCLU=
     - name: wbnet-ss-7942
       type: ss
       server: 172.165.149.31
@@ -18641,12 +18628,6 @@ proxies:
       port: 443
       cipher: chacha20-ietf-poly1305
       password: BhYMkBpjAjE6ixSw
-    - name: wbnet-ss-7971
-      type: ss
-      server: mn.qwer-cn.org
-      port: 10929
-      cipher: aes-128-gcm
-      password: ac17e2c4-2c92-4aa6-8baf-2705a8549ec6
     - name: wbnet-ss-8061
       type: ss
       server: 83.217.9.101
@@ -20126,6 +20107,12 @@ proxies:
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    - name: wbnet-ss-12214
+      type: ss
+      server: 115.161.136.145
+      port: 10099
+      cipher: chacha20-ietf-poly1305
+      password: "12242"
     - name: wbnet-ss-12215
       type: ss
       server: 167.88.61.111

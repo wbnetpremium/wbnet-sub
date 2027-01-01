@@ -419,6 +419,13 @@ proxies:
       sni: proxy.csctvawtfagent.com
       ws-opts:
         path: /trojan-cf
+    - name: wbnet-trojan-ss-49
+      type: trojan
+      server: 47.250.84.25
+      port: 443
+      password: 5931134d1cde66bf83a54acdfebe7ab2
+      skip-cert-verify: true
+      sni: 47.250.84.25
     - name: wbnet-trojan-ss-51
       type: trojan
       server: begof-qua3.shsshbssvsb.workers.dev
@@ -2072,12 +2079,6 @@ proxies:
         headers:
             Host: mitivpn---ss--s---mitivpn-33s.global.ssl.fastly.net
         path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
-    - name: wbnet-trojan-ss-271
-      type: trojan
-      server: 193.123.160.109
-      port: 8443
-      password: F3NzMNuYnG7akU2mSlBY
-      sni: 193.123.160.109
     - name: wbnet-trojan-ss-278
       type: trojan
       server: 153.52.153.2
@@ -4810,13 +4811,6 @@ proxies:
       network: grpc
       password: qo3H1TMZdq3NyjyB8L5LwvwdaFCvu-2j
       sni: fl.global-cdn.org
-    - name: wbnet-trojan-ss-931
-      type: trojan
-      server: 47.250.84.25
-      port: 443
-      password: 5931134d1cde66bf83a54acdfebe7ab2
-      skip-cert-verify: true
-      sni: moltbot.doctoroyy.net
     - name: wbnet-trojan-ss-932
       type: trojan
       server: 78.40.209.234
@@ -4969,6 +4963,12 @@ proxies:
       port: 2083
       cipher: 2022-blake3-aes-256-gcm
       password: cOiC+3JhAXMwdGV5exnrMSorJU0Rl5qlLCbCAuDlWY4=:HWFFJN19JkvbTKo/79AfnbRBK9uHUUaFNZJyLjEoJGs=
+    - name: wbnet-trojan-ss-1092
+      type: ss
+      server: 129.150.59.74
+      port: 14384
+      cipher: 2022-blake3-aes-256-gcm
+      password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
     - name: wbnet-trojan-ss-1093
       type: ss
       server: 185.126.237.96
@@ -5059,12 +5059,6 @@ proxies:
       port: 8080
       cipher: chacha20-ietf-poly1305
       password: 3trhawxytex6gj93
-    - name: wbnet-trojan-ss-1140
-      type: ss
-      server: 194.15.115.25
-      port: 8444
-      cipher: chacha20-ietf-poly1305
-      password: tunnel-ghugfds
     - name: wbnet-trojan-ss-1143
       type: ss
       server: fnq1.sublinkplas.ir
@@ -5406,12 +5400,6 @@ proxies:
       port: 443
       cipher: chacha20-ietf-poly1305
       password: eDfN7SODQceIOmIAbtJJtK
-    - name: wbnet-trojan-ss-1307
-      type: ss
-      server: a-3f5364904830.cuivert.ir
-      port: 443
-      cipher: chacha20-ietf-poly1305
-      password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
     - name: wbnet-trojan-ss-1309
       type: ss
       server: 54.39.96.233
@@ -5927,18 +5915,6 @@ proxies:
       port: 443
       cipher: aes-128-gcm
       password: shadowsocks
-    - name: wbnet-trojan-ss-1441
-      type: ss
-      server: 49.254.204.133
-      port: 1774
-      cipher: aes-256-cfb
-      password: 1234!@#$
-    - name: wbnet-trojan-ss-1442
-      type: ss
-      server: 49.254.204.134
-      port: 1774
-      cipher: aes-256-cfb
-      password: 1234!@#$
     - name: wbnet-trojan-ss-1478
       type: ss
       server: 217.30.10.44
@@ -6142,6 +6118,11 @@ proxies:
     - name: wbnet-trojan-ss-1672
       type: ss
       server: 172.111.36.151
+      port: 19999
+      cipher: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D
+    - name: wbnet-trojan-ss-1674
+      type: ss
+      server: 216.106.178.79
       port: 19999
       cipher: YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D
     - name: wbnet-trojan-ss-1675
@@ -7178,6 +7159,12 @@ proxies:
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    - name: wbnet-trojan-ss-1862
+      type: ss
+      server: 216.106.178.79
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     - name: wbnet-trojan-ss-1863
       type: ss
       server: 216.122.186.45
@@ -7868,6 +7855,12 @@ proxies:
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    - name: wbnet-trojan-ss-1995
+      type: ss
+      server: 95.177.109.35
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     - name: wbnet-trojan-ss-1996
       type: ss
       server: 95.215.201.18
@@ -8484,6 +8477,12 @@ proxies:
     - name: wbnet-trojan-ss-2118
       type: ss
       server: 216.106.178.242
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    - name: wbnet-trojan-ss-2119
+      type: ss
+      server: 216.106.178.79
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -9138,6 +9137,12 @@ proxies:
     - name: wbnet-trojan-ss-2246
       type: ss
       server: 95.173.217.121
+      port: 19999
+      cipher: aes-256-gcm
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    - name: wbnet-trojan-ss-2247
+      type: ss
+      server: 95.177.109.35
       port: 19999
       cipher: aes-256-gcm
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
