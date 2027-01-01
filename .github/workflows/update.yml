@@ -37,5 +37,6 @@ jobs:
           git add sub.txt wbnet.yaml ru.txt ru.yaml radar.txt radar.yaml ss.txt sub.json ru.json radar.json ss.json ss.yaml sub[0-9]*.txt wbnet[0-9]*.yaml sub[0-9]*.json vmess.txt vmess.yaml vmess.json ws-grpc.txt ws-grpc.yaml ws-grpc.json trojan-ss.txt trojan-ss.yaml trojan-ss.json hysteria2.txt hysteria2.yaml hysteria2.json
           git add -A -- ss-collapse-guard.txt 2>/dev/null || true
           git add -A -- main-collapse-guard.txt 2>/dev/null || true
+          git add -A sub1.txt sub2.txt sub3.txt sub4.txt sub5.txt wbnet1.yaml wbnet2.yaml wbnet3.yaml wbnet4.yaml wbnet5.yaml sub1.json sub2.json sub3.json sub4.json sub5.json || true
           git diff --cached --quiet || git commit -m "update"
           git push
