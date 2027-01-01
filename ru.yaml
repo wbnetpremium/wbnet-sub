@@ -14,69 +14,6 @@ dns:
         - 223.5.5.5
         - 119.29.29.29
 proxies:
-    - name: "🇫🇮 wbnet-ru- Finland-4"
-      type: vless
-      server: 92.242.165.157
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
-        short-id: a010989006a71b7d
-      servername: api.orechkin.store
-      tls: true
-      uuid: 05391893-0229-40ee-a0c7-8f3328cd9b6e
-    - name: "🇫🇮 wbnet-ru- Finland-5"
-      type: vless
-      server: 2.26.52.146
-      port: 2053
-      client-fingerprint: chrome
-      network: grpc
-      reality-opts:
-        public-key: tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI
-        short-id: a1b2c3d4e5f6a7b8
-      servername: www.asus.com
-      tls: true
-      uuid: 6cc640c4-6c30-47a0-92bb-e9b8251d188e
-    - name: "🇩🇪 wbnet-ru- Germany-6"
-      type: vless
-      server: 213.189.9.208
-      port: 8443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: abH4b9yEL7YcPJ0MZI82N-L2Ej-YYSZjfvq5XfQSwGU
-      servername: ger.xatabvpn.cc
-      tls: true
-      uuid: ce14d2ec-fc18-4a8e-a541-c28e6a16a73d
-    - name: "🇩🇪 wbnet-ru- Germany-8"
-      type: vless
-      server: 188.66.27.25
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: _jUsh1nhmRzSt51GOSIdkDpS9vgH-pKVfLC_--V0k3c
-        short-id: efdd4e2f7510d814
-      servername: 188.66.27.25
-      tls: true
-      uuid: 93cd7a63-e4a1-4ab5-9db6-cd3803c5398b
-    - name: "🇩🇪 wbnet-ru- Germany-9"
-      type: vless
-      server: 78.17.25.5
-      port: 2066
-      client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: zJLgiRirCjyXJiMa7EDDjufP4-Eu5TiP_fNAWtl_c3A
-        short-id: 1b2a3f
-      servername: google.com
-      tls: true
-      uuid: 008a610f-71bd-4e5c-b5c8-a4ca39eca542
     - name: "🇭🇰 wbnet-ru- Hong Kong-11"
       type: vless
       server: 16.106.48.199
@@ -90,45 +27,6 @@ proxies:
       servername: aws.amazon.com
       tls: true
       uuid: 8ab86707-6dc1-43bc-8a90-39000f8ee7c0
-    - name: "🇮🇱 wbnet-ru- Israel-13"
-      type: vless
-      server: 82.41.188.236
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: nlV5HS26rgQzdTky3vgX_IDmRhBF4V0fUH4cONSHsBc
-        short-id: e1202a4652ea79cb
-      servername: 92e6d3t.pl12.velloran.shop
-      tls: true
-      uuid: 5bab48bb-7c36-4863-b401-9c1cdc3e679a
-    - name: "🇱🇻 wbnet-ru- Latvia-17"
-      type: vless
-      server: 31.76.104.197
-      port: 7823
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
-        short-id: "4326"
-      servername: onf.ru
-      tls: true
-      uuid: f2feb027-3900-4aa9-978f-96dfb51ac5e6
-    - name: "🇵🇱 wbnet-ru- Poland-18"
-      type: vless
-      server: 129.101.109.230
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: rmUt8I3rRQBu3qiz_Z-kXK87f_M-4rStVM1vSJkxxTM
-        short-id: 8afda70d6054b019
-      servername: raskur.stroy-comp.site
-      tls: true
-      uuid: ce14d2ec-fc18-4a8e-a541-c28e6a16a73d
     - name: "🇵🇱 wbnet-ru- Poland-20"
       type: vless
       server: 201.58.190.8
@@ -155,43 +53,6 @@ proxies:
       servername: www.googletagmanager.com
       tls: true
       uuid: ef52d135-09a8-4a4d-990b-c63a1df4dda1
-    - name: "🇳🇱 wbnet-ru- Netherlands-24"
-      type: vless
-      server: 195.80.51.219
-      port: 443
-      client-fingerprint: firefox
-      network: tcp
-      reality-opts:
-        public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-        short-id: db04ce8bdb8900f1
-      servername: 195.80.51.219
-      tls: true
-      uuid: f1dbff03-6b63-47aa-b7e9-9722beb5d9c6
-    - name: "🇬🇧 wbnet-ru- UK-26"
-      type: vless
-      server: 177.202.94.5
-      port: 443
-      client-fingerprint: chrome
-      network: tcp
-      reality-opts:
-        public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-        short-id: db04ce8bdb8900f1
-      servername: 1.1.1.1
-      tls: true
-      uuid: f1dbff03-6b63-47aa-b7e9-9722beb5d9c6
-    - name: "🇺🇸 wbnet-ru- USA-28"
-      type: vless
-      server: 129.203.128.199
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM
-        short-id: 36e01cd1ef834218
-      servername: www.apple.com
-      tls: true
-      uuid: acafe29e-348d-479a-a9d5-9d711ea48f9a
     - name: "🇺🇸 wbnet-ru- USA-29"
       type: vless
       server: 38.189.62.62
@@ -218,19 +79,6 @@ proxies:
       servername: www.microsoft.com
       tls: true
       uuid: b3d8e470-2f6a-41c9-8e57-9a0c5f1b7e28
-    - name: "🇺🇸 wbnet-ru- USA-33"
-      type: vless
-      server: 156.238.231.248
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: x742W3HEvZw2bnech3JR9NnKa4sz1Ub9KCeaN86Sryw
-        short-id: b6ef5cbb70fb4d13
-      servername: www.adobe.com
-      tls: true
-      uuid: 7ce6f3d9-7925-4f73-a955-1c8237132a10
     - name: "🇺🇸 wbnet-ru- USA-34"
       type: vless
       server: 198.84.90.186

@@ -113,26 +113,6 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "server": "82.41.50.104",
-      "server_port": 20057,
-      "tag": "🇯🇵 wbnet-radar- Japan-6",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4",
-          "short_id": "46e3b75cd192562a"
-        },
-        "server_name": "aws.amazon.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "c597ad5d-e376-4681-9d5e-8210cdd0f59e"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "82.47.148.16",
       "server_port": 52014,
