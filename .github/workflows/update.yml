@@ -31,17 +31,6 @@ jobs:
           /tmp/subconverter-ng convert --url ./sub.txt --target clash -o wbnet.yaml
           /tmp/subconverter-ng convert --url ./ru.txt --target clash -o ru.yaml
           /tmp/subconverter-ng convert --url ./radar.txt --target clash -o radar.yaml
-          curl -sL https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-amd64-compatible-v1.19.36.gz -o /tmp/mihomo.gz && gzip -dc /tmp/mihomo.gz > /tmp/mihomo && chmod +x /tmp/mihomo
-          cp wbnet.yaml sub.yaml
-          for f in radar ru hysteria2; do python url_test.py $f.txt $f.yaml || true; done
-          for f in radar ru hysteria2; do /tmp/subconverter-ng convert --url ./$f.txt --target clash -o $f.yaml; /tmp/subconverter-ng convert --url ./$f.txt --target singbox -o $f.json; done
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ "$(date -u +%H)" = "00" ] && [ $(( $(date -u +%j) % 2 )) -eq 0 ]; }; then
-          for f in sub ss vmess ws-grpc trojan-ss; do python url_test.py $f.txt $f.yaml || true; done
-          python3 -c "lines=[l.strip() for l in open('sub.txt') if l.strip()]; parts=[lines[i:i+2500] for i in range(0,len(lines),2500)] or [[]]; [open(f'sub{i}.txt','w').write(chr(10).join(c)+chr(10)) for i,c in enumerate(parts,1)]; print('parts', [len(c) for c in parts])"
-          for f in sub ss vmess ws-grpc trojan-ss; do /tmp/subconverter-ng convert --url ./$f.txt --target clash -o $f.yaml; /tmp/subconverter-ng convert --url ./$f.txt --target singbox -o $f.json; done
-          mv sub.yaml wbnet.yaml
-          for f in sub1 sub2 sub3 sub4 sub5; do if [ -f ./$f.txt ]; then /tmp/subconverter-ng convert --url ./$f.txt --target clash -o wbnet${f#sub}.yaml; /tmp/subconverter-ng convert --url ./$f.txt --target singbox -o $f.json; fi; done
-          fi
       - run: |
           git config user.name wbnet-bot
           git config user.email bot@users.noreply.github.com
