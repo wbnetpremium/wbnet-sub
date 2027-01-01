@@ -461,3 +461,61 @@ for _stale in range(_part_count + 1, 11):
     for _f in (f'sub{_stale}.txt', f'wbnet{_stale}.yaml', f'sub{_stale}.json'):
         if _os_split.path.exists(_f):
             _os_split.remove(_f)
+
+# --- protocol category subs, max 2500 each ---
+import json as _json_cat
+_cats = {'vmess': [], 'ws-grpc': [], 'trojan-ss': [], 'hysteria2': []}
+_cat_seen = {k: set() for k in _cats}
+def _cat_add(cat, line):
+    key = line.split('#')[0]
+    if key in _cat_seen[cat] or len(_cats[cat]) >= 2500:
+        return
+    _cat_seen[cat].add(key)
+    _cats[cat].append(line)
+for _data in datas:
+    if not _data:
+        continue
+    _text = _data.decode('utf-8', 'ignore')
+    if '://' not in _text[:2000]:
+        try:
+            _text = base64.b64decode(re.sub(r'\s', '', _text) + '==').decode('utf-8', 'ignore')
+        except Exception:
+            continue
+    for _line in _text.splitlines()[:1000]:
+        _line = _line.strip()
+        _low = _line.lower()
+        try:
+            if _low.startswith('vmess://'):
+                _cfg = _json_cat.loads(base64.b64decode(_line[8:] + '==').decode('utf-8', 'ignore'))
+                if _cfg.get('add') and _cfg.get('id') and int(_cfg.get('port', 0)):
+                    _cat_add('vmess', _line)
+            elif _low.startswith('vless://') and 'security=reality' not in _low and re.search(r'[?&]type=(ws|grpc|xhttp|splithttp)', _low):
+                _u = urlparse(_line)
+                if _u.hostname and _u.username:
+                    _cat_add('ws-grpc', _line)
+            elif _low.startswith('trojan://'):
+                _u = urlparse(_line)
+                if _u.hostname and _u.username:
+                    _cat_add('trojan-ss', _line)
+            elif _low.startswith(('hysteria2://', 'hy2://')):
+                _u = urlparse(_line)
+                if _u.hostname:
+                    _cat_add('hysteria2', _line)
+        except Exception:
+            pass
+try:
+    for _line in open('ss.txt'):
+        _line = _line.strip()
+        if _line:
+            _cat_add('trojan-ss', _line)
+        if len(_cats['trojan-ss']) >= 2500:
+            break
+except Exception:
+    pass
+for _cat, _lines in _cats.items():
+    _named = []
+    for _i, _line in enumerate(_lines, 1):
+        _base = _line.split('#')[0]
+        _named.append(f"{_base}#wbnet-{_cat}-{_i}")
+    open(f'{_cat}.txt', 'w').write('\n'.join(_named) + ('\n' if _named else ''))
+    print(f'category {_cat}: {len(_named)} nodes')
