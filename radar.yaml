@@ -131,19 +131,6 @@ proxies:
       servername: fuji.etherhub.cc
       tls: true
       uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
-    - name: "🇸🇬 wbnet-radar- Singapore-15"
-      type: vless
-      server: 163.128.99.186
-      port: 443
-      client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-        short-id: 52cec7b7cc6880ad
-      servername: www.apple.com
-      tls: true
-      uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
     - name: "🇸🇬 wbnet-radar- Singapore-21"
       type: vless
       server: 163.128.98.104
@@ -443,19 +430,6 @@ proxies:
       servername: yahoo.com
       tls: true
       uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
-    - name: "🇸🇬 wbnet-radar- Singapore-52"
-      type: vless
-      server: 163.128.98.245
-      port: 443
-      client-fingerprint: safari
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-        short-id: f85930b7b7fd1b57
-      servername: www.apple.com
-      tls: true
-      uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
     - name: "🇸🇬 wbnet-radar- Singapore-54"
       type: vless
       server: 140.245.113.33

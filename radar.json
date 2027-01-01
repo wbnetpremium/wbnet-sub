@@ -219,27 +219,6 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "163.128.99.186",
-      "server_port": 443,
-      "tag": "🇸🇬 wbnet-radar- Singapore-15",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00",
-          "short_id": "52cec7b7cc6880ad"
-        },
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "163.128.98.104",
       "server_port": 443,
       "tag": "🇸🇬 wbnet-radar- Singapore-21",
@@ -720,27 +699,6 @@
       },
       "type": "vless",
       "uuid": "7d4a8e01-a063-4745-a791-e24233a14a5d"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "163.128.98.245",
-      "server_port": 443,
-      "tag": "🇸🇬 wbnet-radar- Singapore-52",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM",
-          "short_id": "f85930b7b7fd1b57"
-        },
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        }
-      },
-      "type": "vless",
-      "uuid": "999ccd5a-7f5d-4cd2-8686-176bb0dc507b"
     },
     {
       "flow": "xtls-rprx-vision",
