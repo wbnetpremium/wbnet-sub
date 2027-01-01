@@ -19,6 +19,7 @@ for l in lines:
     n = line_name(l)
     if n: by_name[norm(n)] = l
 yaml_text = open(YAML).read()
+yaml_text = re.sub(r'^password:', '      password:', yaml_text, flags=re.M)
 names = re.findall(r'^\s*- name:\s*"?([^"\n]+)"?\s*$', yaml_text, re.M)
 print(TXT, 'lines', len(lines), 'proxies in yaml', len(names))
 proxies_part = yaml_text[yaml_text.find('proxies:'):]
@@ -55,7 +56,7 @@ alive_names = [n for n,d in results if d]
 print(TXT, 'url-alive', len(alive_names), 'of', len(names))
 alive_lines = [by_name[norm(n)] for n in alive_names if norm(n) in by_name]
 print(TXT, 'mapped lines', len(alive_lines))
-if lines and len(alive_lines) >= len(lines)*0.15:
+if lines and len(alive_lines) >= len(lines)*0.05:
     open(TXT,'w').write('\n'.join(alive_lines) + ('\n' if alive_lines else ''))
     print(TXT, 'filtered to', len(alive_lines))
 else:
