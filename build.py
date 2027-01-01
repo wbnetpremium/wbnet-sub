@@ -433,3 +433,27 @@ _ss = open('ss.txt').read()
 print('verify ss vless', _ss.count('vless://'), 'reality', _ss.count('security=reality'), 'ss-lines', sum(1 for l in _ss.splitlines() if l.startswith('ss://')))
 _sub = open('sub.txt').read().splitlines()
 print('verify sub bad-ipv6', sum(1 for l in _sub if re.match(r'vless://[^@/]+@(?!\[)[^/?#]*:[^/?#]*:', l)))
+# --- split main sub into parts of at most 2500 nodes ---
+import os as _os_split, yaml as _yaml_split
+_split_lines = [l.strip() for l in open('sub.txt') if l.strip()]
+_split_doc = _yaml_split.safe_load(open('wbnet.yaml'))
+_split_proxies = (_split_doc or {}).get('proxies', [])
+_parts = (_split_lines[i:i+2500] for i in range(0, len(_split_lines), 2500))
+_part_count = 0
+for _part_count, _chunk in enumerate(_parts, 1):
+    open(f'sub{_part_count}.txt', 'w').write('\n'.join(_chunk) + '\n')
+    _pchunk = _split_proxies[(_part_count-1)*2500:_part_count*2500]
+    _names = [p['name'] for p in _pchunk]
+    _doc = dict(_split_doc)
+    _doc['proxies'] = _pchunk
+    _doc['proxy-groups'] = [
+        {'name': 'AUTO', 'type': 'url-test', 'url': 'http://www.gstatic.com/generate_204',
+         'interval': 300, 'tolerance': 50, 'proxies': _names},
+        {'name': 'SELECT', 'type': 'select', 'proxies': ['AUTO'] + _names}]
+    _yaml_split.safe_dump(_doc, open(f'wbnet{_part_count}.yaml', 'w'),
+                          allow_unicode=True, sort_keys=False, width=200)
+    print(f'main part {_part_count}: {len(_chunk)} nodes')
+for _stale in range(_part_count + 1, 11):
+    for _f in (f'sub{_stale}.txt', f'wbnet{_stale}.yaml', f'sub{_stale}.json'):
+        if _os_split.path.exists(_f):
+            _os_split.remove(_f)
