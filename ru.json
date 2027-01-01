@@ -29,48 +29,6 @@
   },
   "outbounds": [
     {
-      "flow": "xtls-rprx-vision",
-      "server": "plcdn-a1.msemse.ru",
-      "server_port": 443,
-      "tag": "🇷🇺 wbnet-ru-1",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA",
-          "short_id": "58b281371fb21d07"
-        },
-        "server_name": "plcdn-a1.msemse.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "92.242.165.157",
-      "server_port": 443,
-      "tag": "🇫🇮 wbnet-ru- Finland-4",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk",
-          "short_id": "a010989006a71b7d"
-        },
-        "server_name": "api.orechkin.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "05391893-0229-40ee-a0c7-8f3328cd9b6e"
-    },
-    {
       "server": "2.26.52.146",
       "server_port": 2053,
       "tag": "🇫🇮 wbnet-ru- Finland-5",
@@ -99,26 +57,6 @@
       "server": "213.189.9.208",
       "server_port": 8443,
       "tag": "🇩🇪 wbnet-ru- Germany-6",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "abH4b9yEL7YcPJ0MZI82N-L2Ej-YYSZjfvq5XfQSwGU"
-        },
-        "server_name": "ger.xatabvpn.cc",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "ce14d2ec-fc18-4a8e-a541-c28e6a16a73d"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "ger.xatabvpn.cc",
-      "server_port": 8443,
-      "tag": "🇩🇪 wbnet-ru- Germany-7",
       "tls": {
         "enabled": true,
         "reality": {
@@ -262,27 +200,6 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "168.110.7.136",
-      "server_port": 443,
-      "tag": "🇯🇵 wbnet-ru- Japan-14",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "QAV-C5tzBFhLPUsexbK77xal8QFZiT918gS1WXcIbmw",
-          "short_id": "e6130a07"
-        },
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "029811ae-b7bd-4184-beda-81da0cdb1f25"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "161.33.147.111",
       "server_port": 443,
       "tag": "🇯🇵 wbnet-ru- Japan-15",
@@ -304,72 +221,9 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "duocomic-jp.mm22.top",
-      "server_port": 443,
-      "tag": "🇯🇵 wbnet-ru- Japan-16",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "eL_Kr5APctalrAYi5ybd3KMPvA_yHJWcYfrC87JulF0",
-          "short_id": "a9ddb62f53deec98"
-        },
-        "server_name": "duocomic-jp.mm22.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "f3312930-94f3-4d0c-8bdf-5f6a5e8690d3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "31.76.104.197",
-      "server_port": 7823,
-      "tag": "🇱🇻 wbnet-ru- Latvia-17",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI",
-          "short_id": "4326"
-        },
-        "server_name": "onf.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "f2feb027-3900-4aa9-978f-96dfb51ac5e6"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "129.101.109.230",
       "server_port": 443,
       "tag": "🇵🇱 wbnet-ru- Poland-18",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "rmUt8I3rRQBu3qiz_Z-kXK87f_M-4rStVM1vSJkxxTM",
-          "short_id": "8afda70d6054b019"
-        },
-        "server_name": "raskur.stroy-comp.site",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "ce14d2ec-fc18-4a8e-a541-c28e6a16a73d"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "raskur.stroy-comp.site",
-      "server_port": 443,
-      "tag": "🇵🇱 wbnet-ru- Poland-19",
       "tls": {
         "enabled": true,
         "reality": {
@@ -406,27 +260,6 @@
       },
       "type": "vless",
       "uuid": "06285b43-b428-4512-9e49-715154406d4a"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "block.krepmet.top",
-      "server_port": 443,
-      "tag": "🇷🇺 wbnet-ru- Sweden-21",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "FGDVlNhlAGe-8yl6-FVWU3JaCCfrY_vDf9_xPw3fZko",
-          "short_id": "ac6f288050e71e92"
-        },
-        "server_name": "block.krepmet.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "ce14d2ec-fc18-4a8e-a541-c28e6a16a73d"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -491,49 +324,9 @@
       "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6"
     },
     {
-      "flow": "xtls-rprx-vision",
-      "server": "tr01-a.importmsk.org",
-      "server_port": 443,
-      "tag": "🇷🇺 wbnet-ru- Turkey-25",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI"
-        },
-        "server_name": "tr01.importmsk.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "f54a077f-c35e-4b13-91cd-89b1b21bce64"
-    },
-    {
       "server": "177.202.94.5",
       "server_port": 443,
       "tag": "🇬🇧 wbnet-ru- UK-26",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
-          "short_id": "db04ce8bdb8900f1"
-        },
-        "server_name": "1.1.1.1",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6"
-    },
-    {
-      "server": "gdd-uk.ok-habits.xyz",
-      "server_port": 443,
-      "tag": "🇬🇧 wbnet-ru- UK-27",
       "tls": {
         "enabled": true,
         "reality": {
@@ -591,46 +384,6 @@
       },
       "type": "vless",
       "uuid": "129d2744-ba0e-4d71-89bf-fd25bdbe1abb"
-    },
-    {
-      "server": "198.44.49.11",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-30",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg",
-          "short_id": "ab32f78f"
-        },
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "5593d19d-5ab3-4167-8564-51f1ff30ee64"
-    },
-    {
-      "server": "198.44.49.11",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-31",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg",
-          "short_id": "ab32f78f"
-        },
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "831a174d-ff2d-493a-80ac-2ae2f7816691"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -717,48 +470,6 @@
       "uuid": "5f01f9eb-a7fc-4dd6-92cd-b4cb8c6f09ad"
     },
     {
-      "flow": "xtls-rprx-vision",
-      "server": "c67s2.portablesubmarines.com",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-36",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE",
-          "short_id": "051f20c2344a2dfd"
-        },
-        "server_name": "portal.citygrainla.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "050c401e-3814-4a74-8685-63593439a342"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "95.169.4.17",
-      "server_port": 27431,
-      "tag": "🇺🇸 wbnet-ru- USA-37",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "v9SQrIy5vVmGGf3Tm72lAeCODvJqM3qN7JDVydke8AY",
-          "short_id": "993414f0bb"
-        },
-        "server_name": "intel.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "3a64969c-f577-4d40-bed2-8d33b9c47783"
-    },
-    {
       "server": "47.77.216.98",
       "server_port": 443,
       "tag": "🇺🇸 wbnet-ru- USA-38",
@@ -801,48 +512,6 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "129.153.122.50",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-40",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "vIB_-3lWrSG46k_L85Wwd2lsq8Mlgu7pticguMqKjjY",
-          "short_id": "d38c896e2b8f946d"
-        },
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "71358559-2d34-4ba3-b58e-39d2509e5638"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "158.101.28.101",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-41",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "BLT_Es0zAAnPwjQhFJPvAKB0hkM9UTqRZ_VEAJ0cEis",
-          "short_id": "22d20fc56aa40064"
-        },
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "994d73ed-b176-4b91-b9f1-576e6dd0576d"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "167.234.214.197",
       "server_port": 443,
       "tag": "🇺🇸 wbnet-ru- USA-42",
@@ -864,90 +533,6 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "webdisk.jaggyslawa.org",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-43",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s",
-          "short_id": "611ceeb0ae78"
-        },
-        "server_name": "www.tradingview.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "type": "vless",
-      "uuid": "73cb2a0d-e2a9-4e61-a343-f2845e8c272e"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "webdisk.jaggyslawa.org",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-44",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s",
-          "short_id": "baf023e1026a"
-        },
-        "server_name": "www.mozilla.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "type": "vless",
-      "uuid": "75113671-63e3-452d-87d3-261a37e8b472"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "webdisk.jaggyslawa.org",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-45",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s",
-          "short_id": "8f79726c5002"
-        },
-        "server_name": "www.mozilla.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "type": "vless",
-      "uuid": "88742d38-3f5c-4b9c-b256-7df5db8257ec"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "webdisk.jaggyslawa.org",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-46",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s",
-          "short_id": "87174b37ce3b"
-        },
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "type": "vless",
-      "uuid": "8cc7d0fc-1b83-4ee3-b51d-8a03a9b19435"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "104.164.94.193",
       "server_port": 443,
       "tag": "🇺🇸 wbnet-ru- USA-47",
@@ -962,27 +547,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "b62e3646-b84d-443c-9c94-718b646502e0"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "webdisk.jaggyslawa.org",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-48",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s",
-          "short_id": "dda5f542d835"
-        },
-        "server_name": "www.foxsports.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
         }
       },
       "type": "vless",
@@ -1008,30 +572,6 @@
       },
       "type": "vless",
       "uuid": "dfe40dc0-6730-4448-b9fe-09298e744a3d"
-    },
-    {
-      "server": "ru.sosun4ik.top",
-      "server_port": 443,
-      "tag": "🇫🇷 wbnet-ru- France-50",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "ySyX4Mm_BgyhABKADbeP9EW9-CyNGBL_QkTfMWqrlSo",
-          "short_id": "36481eb5da1aa49b"
-        },
-        "server_name": "ru.sosun4ik.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "service_name": "",
-        "type": "grpc"
-      },
-      "type": "vless",
-      "uuid": "acd0cdb3-8e36-45ad-a63a-49369f36cdcb"
     },
     {
       "tag": "direct",

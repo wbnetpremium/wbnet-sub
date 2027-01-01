@@ -1414,15 +1414,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "178.105.180.142",
-      "server_port": 4443,
-      "tag": "wbnet-vmess-108",
-      "type": "vmess",
-      "uuid": "b99e21ea-def6-4645-ae5b-a304f906f32b"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "87.83.1.24",
       "server_port": 11371,
       "tag": "wbnet-vmess-109",
@@ -5017,26 +5008,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "drbkg16egf3fzlm3.v.3dns.vip",
-      "server_port": 443,
-      "tag": "wbnet-vmess-389",
-      "tls": {
-        "enabled": true,
-        "server_name": "DrBKg16eGf3FZlM3.v.3dns.vip"
-      },
-      "transport": {
-        "headers": {
-          "Host": "DrBKg16eGf3FZlM3.v.3dns.vip"
-        },
-        "path": "/ws-vmess",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "f23bb427c1f94373876c2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "qtkdr8jxe3wefxjm.v.3dns.vip",
       "server_port": 443,
       "tag": "wbnet-vmess-390",
@@ -5069,63 +5040,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "ce0gedpxwou6cqon.v.3dns.vip",
-      "server_port": 443,
-      "tag": "wbnet-vmess-392",
-      "tls": {
-        "enabled": true,
-        "server_name": "ce0gedpxwou6cqon.v.3dns.vip"
-      },
-      "transport": {
-        "headers": {
-          "Host": "ce0gedpxwou6cqon.v.3dns.vip"
-        },
-        "path": "/ws-vmess",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "f23bb427c1f94373876c2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "47.83.207.148",
-      "server_port": 443,
-      "tag": "wbnet-vmess-393",
-      "tls": {
-        "enabled": true,
-        "server_name": "vah4urdzl3jdx5r2.v.3dns.vip"
-      },
-      "transport": {
-        "path": "/ws-vmess",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "f23bb427c1f94373876c2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "ce0gedpxwou6cqon.v.3dns.vip",
-      "server_port": 443,
-      "tag": "wbnet-vmess-394",
-      "tls": {
-        "enabled": true,
-        "server_name": "cE0gedPXwOU6cqoN.v.3dns.vip"
-      },
-      "transport": {
-        "headers": {
-          "Host": "cE0gedPXwOU6cqoN.v.3dns.vip"
-        },
-        "path": "/ws-vmess",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "f23bb427c1f94373876c2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "qtkdr8jxe3wefxjm.v.3dns.vip",
       "server_port": 443,
       "tag": "wbnet-vmess-395",
@@ -5136,66 +5050,6 @@
       "transport": {
         "headers": {
           "Host": "qTKDR8jXE3wEFxJM.v.3dns.vip"
-        },
-        "path": "/ws-vmess",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "f23bb427c1f94373876c2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "drbkg16egf3fzlm3.v.3dns.vip",
-      "server_port": 443,
-      "tag": "wbnet-vmess-396",
-      "tls": {
-        "enabled": true,
-        "server_name": "drbkg16egf3fzlm3.v.3dns.vip"
-      },
-      "transport": {
-        "headers": {
-          "Host": "drbkg16egf3fzlm3.v.3dns.vip"
-        },
-        "path": "/ws-vmess",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "f23bb427-c1f9-4373-876c-2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "6jdvarazgu3qqr6q.v.3dns.vip",
-      "server_port": 443,
-      "tag": "wbnet-vmess-397",
-      "tls": {
-        "enabled": true,
-        "server_name": "6JDvArazgU3qQR6Q.v.3dns.vip"
-      },
-      "transport": {
-        "headers": {
-          "Host": "6JDvArazgU3qQR6Q.v.3dns.vip"
-        },
-        "path": "/ws-vmess",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "f23bb427c1f94373876c2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "i2psm3knof5qjjix.v.3dns.vip",
-      "server_port": 443,
-      "tag": "wbnet-vmess-398",
-      "tls": {
-        "enabled": true,
-        "server_name": "i2psm3knof5qjjix.v.3dns.vip"
-      },
-      "transport": {
-        "headers": {
-          "Host": "I2PSm3Knof5qjjix.v.3dns.vip"
         },
         "path": "/ws-vmess",
         "type": "ws"
@@ -5246,23 +5100,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "47.83.19.148",
-      "server_port": 443,
-      "tag": "wbnet-vmess-401",
-      "tls": {
-        "enabled": true,
-        "server_name": "6jdvarazgu3qqr6q.v.3dns.vip"
-      },
-      "transport": {
-        "path": "/ws-vmess",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "f23bb427c1f94373876c2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "47.243.92.155",
       "server_port": 443,
       "tag": "wbnet-vmess-402",
@@ -5296,56 +5133,6 @@
       },
       "type": "vmess",
       "uuid": "f23bb427c1f94373876c2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "sacda.tr.snapeurop.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-404",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "a17be1ef-d5bc-41a1-aeac-b02345823f07"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "vah4urdzl3jdx5r2.v.3dns.vip",
-      "server_port": 443,
-      "tag": "wbnet-vmess-405",
-      "tls": {
-        "enabled": true
-      },
-      "transport": {
-        "path": "/ws-vmess",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "f23bb427c1f94373876c2f43e9f790f3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "chatgpt.com",
-      "server_port": 8443,
-      "tag": "wbnet-vmess-406",
-      "tls": {
-        "enabled": true,
-        "server_name": "7036a4b64c36c2f3.iranpuls.ir",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "path": "/",
-        "type": "httpupgrade"
-      },
-      "type": "vmess",
-      "uuid": "b0366d39-44ef-40b6-9332-fdb589ebcaa8"
     },
     {
       "alter_id": 0,
@@ -5999,19 +5786,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-457",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -9227,19 +9001,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "leviko-gb3457.shopingggg.ir",
-      "server_port": 1270,
-      "tag": "wbnet-vmess-705",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "83.245.45.8",
       "server_port": 1270,
       "tag": "wbnet-vmess-706",
@@ -9448,21 +9209,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-722",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0179"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "104.17.147.222",
       "server_port": 80,
       "tag": "wbnet-vmess-723",
@@ -9497,55 +9243,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-726",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0179"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-727",
-      "transport": {
-        "headers": {
-          "Host": "null"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.85.46",
       "server_port": 18000,
       "tag": "wbnet-vmess-728",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-729",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -9559,35 +9261,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-731",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "84.17.41.2",
       "server_port": 18000,
       "tag": "wbnet-vmess-732",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-733",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -9617,49 +9295,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-736",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0179"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-737",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0184"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-738",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "57.129.132.223",
       "server_port": 80,
       "tag": "wbnet-vmess-739",
@@ -9685,30 +9320,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-741",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-742",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "188.114.96.3",
       "server_port": 8443,
       "tag": "wbnet-vmess-743",
@@ -9729,98 +9340,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-744",
-      "transport": {
-        "headers": {
-          "Host": "kr02.a0a.xyz"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-745",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-746",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-747",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "23.162.200.198",
       "server_port": 18000,
       "tag": "wbnet-vmess-748",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "chatgpt.com",
-      "server_port": 8443,
-      "tag": "wbnet-vmess-749",
-      "tls": {
-        "enabled": true,
-        "server_name": "v2ray1.dozapp.xyz"
-      },
-      "transport": {
-        "headers": {
-          "Host": "v2ray1.dozapp.xyz"
-        },
-        "path": "/lMnsZUN4/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-750",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0204"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -9834,35 +9358,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-752",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.110.1.246",
       "server_port": 18000,
       "tag": "wbnet-vmess-753",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-754",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -9876,83 +9376,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-756",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-757",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-758",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-759",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-760",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-761",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0202"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.95.3",
       "server_port": 18000,
       "tag": "wbnet-vmess-762",
@@ -9962,234 +9385,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-763",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-764",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-765",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-766",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-767",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-768",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-769",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-770",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-771",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-772",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-773",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-774",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-775",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-776",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-777",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-778",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-779",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0200"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-780",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-781",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -10221,132 +9421,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-785",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-786",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0200"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-787",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0204"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-788",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0210 | 0.0mb"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-789",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-790",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0242"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-791",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0202"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-792",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0250"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-793",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "104.17.147.222",
       "server_port": 80,
       "tag": "wbnet-vmess-794",
@@ -10359,30 +9433,6 @@
       },
       "type": "vmess",
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-795",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-796",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -10431,30 +9481,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-799",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-800",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "188.114.99.137",
       "server_port": 443,
       "tag": "wbnet-vmess-801",
@@ -10484,30 +9510,6 @@
       "tag": "wbnet-vmess-802",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-803",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-804",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -10547,66 +9549,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-808",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-809",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-810",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-811",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0184"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-812",
-      "transport": {
-        "headers": {
-          "Host": "152.67.8.205"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -10635,59 +9582,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-814",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-815",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "47.250.135.244",
       "server_port": 10000,
       "tag": "wbnet-vmess-816",
       "type": "vmess",
       "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-817",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-818",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -10721,18 +9620,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-821",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "84.17.41.2",
       "server_port": 18000,
       "tag": "wbnet-vmess-822",
@@ -10742,85 +9629,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "cf.0sm.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-823",
-      "transport": {
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        },
-        "path": "/ws",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-824",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "84.17.41.2",
       "server_port": 18000,
       "tag": "wbnet-vmess-825",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-826",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "chacha20-poly1305",
-      "server": "www.gptcloudai.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-827",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.gptcloudai.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-828",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -10912,26 +9725,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "www.gptcloudai.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-835",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.gptcloudai.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.gptcloudai.com"
-        },
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "104.18.0.1",
       "server_port": 8443,
       "tag": "wbnet-vmess-836",
@@ -10990,36 +9783,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-840",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "149.88.23.202",
       "server_port": 18000,
       "tag": "wbnet-vmess-841",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-842",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -11157,22 +9925,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-853",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0242"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-854",
@@ -11209,18 +9961,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-858",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "172.67.187.145",
       "server_port": 80,
       "tag": "wbnet-vmess-859",
@@ -11251,31 +9991,6 @@
       "tag": "wbnet-vmess-861",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-862",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-863",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -11473,37 +10188,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-877",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0250"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-878",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0184"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-879",
@@ -11576,38 +10260,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-887",
-      "transport": {
-        "headers": {
-          "Host": "null"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-888",
-      "transport": {
-        "headers": {
-          "Host": "152.67.8.205"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-889",
@@ -11633,18 +10285,6 @@
       },
       "type": "vmess",
       "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-891",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -11676,19 +10316,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-895",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.95.3",
       "server_port": 18000,
       "tag": "wbnet-vmess-896",
@@ -11707,43 +10334,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-898",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com"
-      },
-      "transport": {
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-899",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.windowssearchtools.com"
-        },
-        "path": "/truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "129.146.77.248",
       "server_port": 39495,
       "tag": "wbnet-vmess-900",
@@ -11756,31 +10346,6 @@
       },
       "type": "vmess",
       "uuid": "f836c736-87fc-4fde-aabc-00857ecdff3e"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-901",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-902",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -11817,34 +10382,6 @@
       "tag": "wbnet-vmess-906",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.gptcloudai.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-907",
-      "tls": {
-        "enabled": true
-      },
-      "transport": {
-        "path": "/truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-908",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -11907,18 +10444,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-913",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.95.3",
       "server_port": 18000,
       "tag": "wbnet-vmess-914",
@@ -11945,60 +10470,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-916",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.95.3",
       "server_port": 18000,
       "tag": "wbnet-vmess-917",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-918",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "path": "/truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.gptcloudai.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-919",
-      "tls": {
-        "enabled": true
-      },
-      "transport": {
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0"
     },
     {
       "alter_id": 0,
@@ -12048,39 +10524,6 @@
       },
       "type": "vmess",
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.gptcloudai.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-923",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.gptcloudai.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.gptcloudai.com"
-        },
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-924",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -12141,61 +10584,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-930",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-931",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "84.17.41.2",
       "server_port": 18000,
       "tag": "wbnet-vmess-932",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-933",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-934",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -12238,58 +10631,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "wwww.speedtest.org",
-      "server_port": 443,
-      "tag": "wbnet-vmess-938",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowsmsidownloads.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.windowsmsidownloads.com"
-        },
-        "path": "/truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-939",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-940",
-      "transport": {
-        "headers": {
-          "Host": "132.145.80.230"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.110.1.246",
       "server_port": 18000,
       "tag": "wbnet-vmess-941",
@@ -12308,107 +10649,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "wwww.speedtest.org",
-      "server_port": 443,
-      "tag": "wbnet-vmess-943",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowsmsidownloads.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.windowsmsidownloads.com"
-        },
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.95.3",
       "server_port": 18000,
       "tag": "wbnet-vmess-944",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-945",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳IN-152.67.8.205-0278 | 0.158MB"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-946",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0112 | 0.031mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-947",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0297 | 3.97mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-948",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-949",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0179 | 0.0mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -12431,18 +10676,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-952",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "84.17.41.2",
       "server_port": 18000,
       "tag": "wbnet-vmess-953",
@@ -12457,18 +10690,6 @@
       "tag": "wbnet-vmess-954",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-955",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -12489,18 +10710,6 @@
       },
       "type": "vmess",
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-957",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -12534,18 +10743,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-960",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "84.17.41.2",
       "server_port": 18000,
       "tag": "wbnet-vmess-961",
@@ -12573,18 +10770,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-964",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "188.114.97.1",
       "server_port": 443,
       "tag": "wbnet-vmess-965",
@@ -12601,49 +10786,6 @@
       },
       "type": "vmess",
       "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-966",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0282"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-967",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0158 | 2.771mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-968",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -12675,49 +10817,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-972",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳IN-152.67.8.205-0205 | 0.0MB"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-973",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0128"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-974",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "169.197.142.22",
       "server_port": 18000,
       "tag": "wbnet-vmess-975",
@@ -12732,18 +10831,6 @@
       "tag": "wbnet-vmess-976",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-977",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -12804,46 +10891,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-983",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-984",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0210"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-985",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "57.129.132.223",
       "server_port": 80,
       "tag": "wbnet-vmess-986",
@@ -12856,18 +10903,6 @@
       },
       "type": "vmess",
       "uuid": "a25cbf11-2908-4a1b-a3a8-9a571777dca3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-987",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -12917,18 +10952,6 @@
       },
       "type": "vmess",
       "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-991",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -12983,18 +11006,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-995",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.95.3",
       "server_port": 18000,
       "tag": "wbnet-vmess-996",
@@ -13024,22 +11035,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "www.windowsmsidownloads.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-998",
-      "tls": {
-        "enabled": true
-      },
-      "transport": {
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "172.111.146.64",
       "server_port": 80,
       "tag": "wbnet-vmess-999",
@@ -13052,34 +11047,6 @@
       },
       "type": "vmess",
       "uuid": "05b8c783-7f59-47f9-9923-06a465679f6a"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1000",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1001",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0200 | 0.0mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -13113,51 +11080,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1004",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0242"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1005",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "23.162.200.198",
       "server_port": 18000,
       "tag": "wbnet-vmess-1006",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1007",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -13182,111 +11109,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1009",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0165 | 0.0mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1010",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0132 | 3.18mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1011",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0184"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1012",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳IN-152.67.8.205-0193 | 1.166MB"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1013",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0128 | 4.066mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1014",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1015",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-1016",
@@ -13301,18 +11123,6 @@
       "tag": "wbnet-vmess-1017",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1018",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -13346,37 +11156,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1021",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0210"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1022",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0191 | 0.0mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.95.3",
       "server_port": 18000,
       "tag": "wbnet-vmess-1023",
@@ -13402,31 +11181,6 @@
       },
       "type": "vmess",
       "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1025",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1026",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -13485,50 +11239,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1031",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0250"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1032",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0204"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1033",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.85.46",
       "server_port": 18000,
       "tag": "wbnet-vmess-1034",
@@ -13556,113 +11266,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1037",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0202"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "84.17.41.2",
       "server_port": 18000,
       "tag": "wbnet-vmess-1038",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1039",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0183 | 1.37mb"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1040",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳IN-152.67.8.205-0278 | 0.164MB"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1041",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0128"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1042",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1043",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1044",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0279 | 3.849mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -13707,42 +11315,6 @@
       },
       "type": "vmess",
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "nomino.11hi8itbaf.workers.dev",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1049",
-      "tls": {
-        "enabled": true,
-        "server_name": "nomino.11hi8itbaf.workers.dev"
-      },
-      "transport": {
-        "headers": {
-          "Host": "nomino.11hi8itbaf.workers.dev"
-        },
-        "path": "/guanwang.awsno.com/hls/cctv5phd.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1050",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0210"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -13852,26 +11424,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "chatgpt.com",
-      "server_port": 8443,
-      "tag": "wbnet-vmess-1059",
-      "tls": {
-        "enabled": true,
-        "server_name": "v2ray1.dozapp.xyz"
-      },
-      "transport": {
-        "headers": {
-          "Host": "v2ray1.dozapp.xyz"
-        },
-        "path": "/lMnsZUN4/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "188.114.96.1",
       "server_port": 443,
       "tag": "wbnet-vmess-1060",
@@ -13955,22 +11507,6 @@
       },
       "type": "vmess",
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1066",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0128 | 4.066mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -14075,46 +11611,6 @@
       },
       "type": "vmess",
       "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1074",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1075",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0278"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1076",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -14280,77 +11776,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "nomino.11hi8itbaf.workers.dev",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1090",
-      "tls": {
-        "enabled": true,
-        "server_name": "nomino.11hi8itbaf.workers.dev"
-      },
-      "transport": {
-        "path": "/guanwang.awsno.com/hls/cctv5phd.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1091",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.95.3",
       "server_port": 18000,
       "tag": "wbnet-vmess-1092",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.windowsmsidownloads.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1093",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowsmsidownloads.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.windowsmsidownloads.com"
-        },
-        "path": "/truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1094",
-      "transport": {
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        },
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
     },
     {
       "alter_id": 0,
@@ -14382,19 +11812,6 @@
       "tag": "wbnet-vmess-1097",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1098",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -14433,39 +11850,6 @@
       },
       "type": "vmess",
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1102",
-      "transport": {
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwpqozy.fabpfs6fgizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        },
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.windowsmsidownloads.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1103",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowsmsidownloads.com"
-      },
-      "transport": {
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
     },
     {
       "alter_id": 0,
@@ -14654,22 +12038,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1117",
-      "transport": {
-        "headers": {
-          "Host": "none"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-1118",
@@ -14850,19 +12218,6 @@
       "uuid": "d4603cc2-e0ee-4651-83f5-1db5b7168177"
     },
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1132",
-      "transport": {
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
       "alter_id": 64,
       "security": "auto",
       "server": "38.107.234.57",
@@ -14957,72 +12312,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1140",
-      "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.91.107.49",
       "server_port": 18000,
       "tag": "wbnet-vmess-1141",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1142",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1143",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1144",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0282"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -15041,31 +12335,6 @@
       "tag": "wbnet-vmess-1146",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1147",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1148",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -15143,19 +12412,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1155",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "172.66.203.67",
       "server_port": 443,
       "tag": "wbnet-vmess-1156",
@@ -15169,21 +12425,6 @@
       },
       "type": "vmess",
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1157",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0132"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -15245,53 +12486,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1162",
-      "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-1163",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1164",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0200 | 0.0mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1165",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -15452,22 +12651,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "www.gptcloudai.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1178",
-      "tls": {
-        "enabled": true
-      },
-      "transport": {
-        "path": "/truth?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "172.66.0.1",
       "server_port": 443,
       "tag": "wbnet-vmess-1179",
@@ -15490,46 +12673,6 @@
       "tag": "wbnet-vmess-1180",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1181",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1182",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0278"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1183",
-      "transport": {
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
     },
     {
       "alter_id": 0,
@@ -15561,44 +12704,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1187",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-1188",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.windowsmsidownloads.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1189",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowsmsidownloads.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.windowsmsidownloads.com"
-        },
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
     },
     {
       "alter_id": 0,
@@ -15623,22 +12733,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1191",
-      "transport": {
-        "headers": {
-          "Host": "132.145.80.230"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.95.3",
       "server_port": 18000,
       "tag": "wbnet-vmess-1192",
@@ -15653,38 +12747,6 @@
       "tag": "wbnet-vmess-1193",
       "type": "vmess",
       "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "cf.090227.xyz",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1194",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org"
-      },
-      "transport": {
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        },
-        "path": "/ws?ed=2048",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1195",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -15764,35 +12826,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1201",
-      "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1202",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0210"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "57.129.132.223",
       "server_port": 80,
       "tag": "wbnet-vmess-1203",
@@ -15855,38 +12888,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1207",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1208",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.windowssearchtools.com"
-        },
-        "path": "/truth?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "67.220.85.46",
       "server_port": 18000,
       "tag": "wbnet-vmess-1209",
@@ -15921,38 +12922,6 @@
       },
       "type": "vmess",
       "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "cf.877771.xyz",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1212",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org"
-      },
-      "transport": {
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        },
-        "path": "/ws",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1213",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -16006,35 +12975,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1217",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.110.1.246",
       "server_port": 18000,
       "tag": "wbnet-vmess-1218",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1219",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -16053,18 +12998,6 @@
       "tag": "wbnet-vmess-1221",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1222",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -16181,52 +13114,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "cf.877771.xyz",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1233",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org"
-      },
-      "transport": {
-        "path": "/ws",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1234",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0128"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1235",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "134.195.196.211",
       "server_port": 18000,
       "tag": "wbnet-vmess-1236",
@@ -16258,30 +13145,6 @@
       },
       "type": "vmess",
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "wwww.speedtest.org",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1239",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowsmsidownloads.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.windowsmsidownloads.com"
-        },
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
     },
     {
       "alter_id": 0,
@@ -16726,19 +13589,6 @@
       "server": "151.242.20.26",
       "server_port": 1270,
       "tag": "wbnet-vmess-1277",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "leviko-at9219.shopingggg.ir",
-      "server_port": 11371,
-      "tag": "wbnet-vmess-1278",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
@@ -17230,24 +14080,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "dog-hk.kunlun01dns.com",
-      "server_port": 21019,
-      "tag": "wbnet-vmess-1316",
-      "type": "vmess",
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "dog-hk.kunlun01dns.com",
-      "server_port": 21022,
-      "tag": "wbnet-vmess-1317",
-      "type": "vmess",
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "151.247.44.6",
       "server_port": 11371,
       "tag": "wbnet-vmess-1318",
@@ -17322,24 +14154,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "dog-us.kunlun01dns.com",
-      "server_port": 21010,
-      "tag": "wbnet-vmess-1324",
-      "type": "vmess",
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "dog-us.kunlun01dns.com",
-      "server_port": 21011,
-      "tag": "wbnet-vmess-1325",
-      "type": "vmess",
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2"
     },
     {
       "alter_id": 0,
@@ -22384,19 +19198,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "69.10.173.62",
-      "server_port": 1270,
-      "tag": "wbnet-vmess-1711",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.86.135.127",
       "server_port": 1270,
       "tag": "wbnet-vmess-1712",
@@ -24377,19 +21178,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "leviko-at9219.shopingggg.ir",
-      "server_port": 11371,
-      "tag": "wbnet-vmess-1870",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "95.177.87.56",
       "server_port": 11371,
       "tag": "wbnet-vmess-1871",
@@ -24412,15 +21200,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "178.105.180.142",
-      "server_port": 4443,
-      "tag": "wbnet-vmess-1873",
-      "type": "vmess",
-      "uuid": "b99e21ea-def6-4645-ae5b-a304f906f32b"
     },
     {
       "alter_id": 0,
@@ -24557,209 +21336,6 @@
       },
       "type": "vmess",
       "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1884",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1885",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1886",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0202"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1887",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0179"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1888",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1889",
-      "transport": {
-        "headers": {
-          "Host": "152.67.8.205"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1890",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0184"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1891",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0184"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1892",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0242"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1893",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0250"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1894",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1895",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0128"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1896",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1897",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -24905,19 +21481,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1908",
-      "transport": {
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "140.238.2.81",
       "server_port": 39892,
       "tag": "wbnet-vmess-1909",
@@ -24939,110 +21502,6 @@
       "tag": "wbnet-vmess-1910",
       "type": "vmess",
       "uuid": "ac1b933d-afff-4487-93ef-f57130a55dff"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "129.154.61.196",
-      "server_port": 800,
-      "tag": "wbnet-vmess-1911",
-      "type": "vmess",
-      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1912",
-      "transport": {
-        "headers": {
-          "Host": "132.145.80.230"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "129.154.61.196",
-      "server_port": 800,
-      "tag": "wbnet-vmess-1913",
-      "type": "vmess",
-      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1914",
-      "transport": {
-        "headers": {
-          "Host": "kr02.a0a.xyz"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "129.154.61.196",
-      "server_port": 800,
-      "tag": "wbnet-vmess-1915",
-      "type": "vmess",
-      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1916",
-      "transport": {
-        "headers": {
-          "Host": "kr02.a0a.xyz"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1917",
-      "transport": {
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        },
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1918",
-      "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
     },
     {
       "alter_id": 0,
@@ -25126,32 +21585,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1924",
-      "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1925",
-      "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.107.234.57",
       "server_port": 80,
       "tag": "wbnet-vmess-1926",
@@ -25194,39 +21627,10 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1929",
-      "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.107.234.57",
       "server_port": 80,
       "tag": "wbnet-vmess-1930",
       "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1931",
-      "transport": {
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        },
         "path": "/vmess/",
         "type": "ws"
       },
@@ -25326,35 +21730,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1938",
-      "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1939",
-      "transport": {
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        },
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.107.234.57",
       "server_port": 80,
       "tag": "wbnet-vmess-1940",
@@ -25371,44 +21746,12 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1941",
-      "transport": {
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        },
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.107.234.57",
       "server_port": 80,
       "tag": "wbnet-vmess-1942",
       "transport": {
         "headers": {
           "Host": "google.com"
-        },
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-1943",
-      "transport": {
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
         },
         "path": "/vmess/",
         "type": "ws"
@@ -25522,41 +21865,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "129.226.157.220",
-      "server_port": 59121,
-      "tag": "wbnet-vmess-1953",
-      "type": "vmess",
-      "uuid": "d9865d63-d95c-454b-ba07-8e88b838a801"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "149.88.106.79",
-      "server_port": 1270,
-      "tag": "wbnet-vmess-1954",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "149.88.106.70",
-      "server_port": 11371,
-      "tag": "wbnet-vmess-1955",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "149.88.23.202",
       "server_port": 18000,
       "tag": "wbnet-vmess-1956",
@@ -25607,24 +21915,6 @@
       "tag": "wbnet-vmess-1961",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "dog-hk.kunlun01dns.com",
-      "server_port": 21020,
-      "tag": "wbnet-vmess-1962",
-      "type": "vmess",
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "dog-us.kunlun01dns.com",
-      "server_port": 21010,
-      "tag": "wbnet-vmess-1963",
-      "type": "vmess",
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2"
     },
     {
       "alter_id": 0,
@@ -25726,19 +22016,6 @@
     },
     {
       "alter_id": 0,
-      "security": "auto",
-      "server": "149.88.107.51",
-      "server_port": 1270,
-      "tag": "wbnet-vmess-1974",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
       "security": "none",
       "server": "178.83.114.80",
       "server_port": 1270,
@@ -25825,19 +22102,6 @@
       },
       "type": "vmess",
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "leviko-de5285.shopingggg.ir",
-      "server_port": 1270,
-      "tag": "wbnet-vmess-1981",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "alter_id": 0,
@@ -26090,26 +22354,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "guanwang.awsno.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-1998",
-      "tls": {
-        "enabled": true,
-        "server_name": "guanwang.awsno.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "guanwang.awsno.com"
-        },
-        "path": "/hls/cctv5phd.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "158.173.196.81",
       "server_port": 1270,
       "tag": "wbnet-vmess-1999",
@@ -26178,37 +22422,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2004",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0179 | 0.0mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2005",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0128"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -26303,23 +22516,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "chatgpt.com",
-      "server_port": 8443,
-      "tag": "wbnet-vmess-2013",
-      "tls": {
-        "enabled": true,
-        "server_name": "v2ray1.dozapp.xyz"
-      },
-      "transport": {
-        "path": "/lMnsZUN4/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "161.33.20.255",
       "server_port": 8880,
       "tag": "wbnet-vmess-2014",
@@ -26345,15 +22541,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "188.40.20.154",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2016",
-      "type": "vmess",
-      "uuid": "e265efc4-9000-4167-9641-151bf3876f2d"
     },
     {
       "alter_id": 64,
@@ -26459,27 +22646,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "www.npmjs.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2024",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "path": "/ws",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "158.173.198.8",
       "server_port": 1270,
       "tag": "wbnet-vmess-2025",
@@ -26528,23 +22694,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "nomino.11hi8itbaf.workers.dev",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2029",
-      "tls": {
-        "enabled": true,
-        "server_name": "nomino.11hi8itbaf.workers.dev"
-      },
-      "transport": {
-        "path": "/guanwang.awsno.com/hls/cctv5phd.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a"
     },
     {
       "alter_id": 0,
@@ -26608,21 +22757,6 @@
       },
       "type": "vmess",
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2034",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0282"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -26764,26 +22898,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "186.190.211.67",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2045",
-      "tls": {
-        "enabled": true,
-        "server_name": "pahobac.org"
-      },
-      "transport": {
-        "headers": {
-          "Host": "pahobac.org"
-        },
-        "path": "/linkvws",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "104.26.0.1",
       "server_port": 443,
       "tag": "wbnet-vmess-2046",
@@ -26858,22 +22972,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2050",
-      "transport": {
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        },
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "178.93.231.6",
       "server_port": 11371,
       "tag": "wbnet-vmess-2051",
@@ -26896,75 +22994,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "167.17.68.89",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2053",
-      "tls": {
-        "enabled": true,
-        "server_name": "vspeedfast.org"
-      },
-      "transport": {
-        "headers": {
-          "Host": "vspeedfast.org"
-        },
-        "path": "/linkvws",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "62.93.166.184",
-      "server_port": 1270,
-      "tag": "wbnet-vmess-2054",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2055",
-      "transport": {
-        "headers": {
-          "Host": "kr02.a0a.xyz"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "194.99.79.26",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2056",
-      "tls": {
-        "enabled": true,
-        "server_name": "aksai.org"
-      },
-      "transport": {
-        "headers": {
-          "Host": "aksai.org"
-        },
-        "path": "/linkvws",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
     },
     {
       "alter_id": 0,
@@ -27086,21 +23115,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2066",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0242"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -27301,26 +23315,6 @@
     },
     {
       "alter_id": 0,
-      "security": "auto",
-      "server": "66.163.118.73",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2082",
-      "tls": {
-        "enabled": true,
-        "server_name": "mygptagent.org"
-      },
-      "transport": {
-        "headers": {
-          "Host": "mygptagent.org"
-        },
-        "path": "/linkvws",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
-    },
-    {
-      "alter_id": 0,
       "security": "none",
       "server": "67.220.95.3",
       "server_port": 18000,
@@ -27389,21 +23383,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2088",
-      "transport": {
-        "headers": {
-          "Host": "in-152.67.8.205-0210"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "95.155.131.132",
       "server_port": 11371,
       "tag": "wbnet-vmess-2089",
@@ -27426,22 +23405,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2091",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0158 | 2.771mb"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "172.66.203.67",
       "server_port": 443,
       "tag": "wbnet-vmess-2092",
@@ -27458,21 +23421,6 @@
       },
       "type": "vmess",
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2093",
-      "transport": {
-        "headers": {
-          "Host": "🇮🇳in-152.67.8.205-0210 | 0.0mb"
-        },
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -27684,15 +23632,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "ttsp.sublinkplas.ir",
-      "server_port": 37703,
-      "tag": "wbnet-vmess-2109",
-      "type": "vmess",
-      "uuid": "8e750783-ddce-4f97-bf9f-fff08017a133"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "178.83.114.17",
       "server_port": 1270,
       "tag": "wbnet-vmess-2110",
@@ -27709,26 +23648,6 @@
       "server": "172.67.153.127",
       "server_port": 443,
       "tag": "wbnet-vmess-2111",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowsmsidownloads.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.windowsmsidownloads.com"
-        },
-        "path": "/truth",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.windowsmsidownloads.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2112",
       "tls": {
         "enabled": true,
         "server_name": "www.windowsmsidownloads.com"
@@ -27842,19 +23761,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2120",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "188.114.96.1",
       "server_port": 443,
       "tag": "wbnet-vmess-2121",
@@ -27871,19 +23777,6 @@
       },
       "type": "vmess",
       "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "154.47.19.225",
-      "server_port": 1270,
-      "tag": "wbnet-vmess-2122",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "alter_id": 0,
@@ -27908,119 +23801,11 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "154.47.19.225",
-      "server_port": 1270,
-      "tag": "wbnet-vmess-2124",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "154.47.19.225",
-      "server_port": 1270,
-      "tag": "wbnet-vmess-2125",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "Ir.wbzo.ir",
-      "server_port": 2070,
-      "tag": "wbnet-vmess-2126",
-      "type": "vmess",
-      "uuid": "b7e3e8af-d1ca-45da-a95f-8b9ad77398b1"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "38.110.1.246",
       "server_port": 18000,
       "tag": "wbnet-vmess-2127",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "www.npmjs.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2128",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        },
-        "path": "/ws",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "47.244.120.197",
-      "server_port": 36703,
-      "tag": "wbnet-vmess-2129",
-      "transport": {
-        "path": "/arki?ed=2048",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "45b83519-9c4f-4052-a11b-02e017b636d4"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "165.154.195.38",
-      "server_port": 35034,
-      "tag": "wbnet-vmess-2130",
-      "type": "vmess",
-      "uuid": "959a8caf-4cea-43d0-a548-3628e7ddfafc"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "216.106.185.141",
-      "server_port": 22324,
-      "tag": "wbnet-vmess-2131",
-      "type": "vmess",
-      "uuid": "04621bae-ab36-11ec-b909-0242ac120002"
-    },
-    {
-      "alter_id": 1,
-      "security": "auto",
-      "server": "67.220.72.237",
-      "server_port": 22324,
-      "tag": "wbnet-vmess-2132",
-      "type": "vmess",
-      "uuid": "04621bae-ab36-11ec-b909-0242ac120002"
-    },
-    {
-      "alter_id": 1,
-      "security": "auto",
-      "server": "216.106.183.35",
-      "server_port": 22324,
-      "tag": "wbnet-vmess-2133",
-      "type": "vmess",
-      "uuid": "04621bae-ab36-11ec-b909-0242ac120002"
     },
     {
       "alter_id": 0,
@@ -28046,18 +23831,6 @@
       "tag": "wbnet-vmess-2135",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2136",
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
     },
     {
       "alter_id": 0,
@@ -31267,22 +27040,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2385",
-      "transport": {
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        },
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "217.217.207.6",
       "server_port": 11371,
       "tag": "wbnet-vmess-2386",
@@ -31335,26 +27092,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "copies-prevent-corporate-matt.trycloudflare.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2390",
-      "tls": {
-        "enabled": true,
-        "server_name": "copies-prevent-corporate-matt.trycloudflare.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "copies-prevent-corporate-matt.trycloudflare.com"
-        },
-        "path": "/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "151.241.36.6",
       "server_port": 11371,
       "tag": "wbnet-vmess-2391",
@@ -31386,142 +27123,6 @@
       "tag": "wbnet-vmess-2393",
       "type": "vmess",
       "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
-    },
-    {
-      "alter_id": 0,
-      "security": "chacha20-poly1305",
-      "server": "https://t.me/blueshekan",
-      "server_port": 433,
-      "tag": "wbnet-vmess-2394",
-      "type": "vmess",
-      "uuid": "Free"
-    },
-    {
-      "alter_id": 0,
-      "security": "chacha20-poly1305",
-      "server": "https://t.me/blueshekan",
-      "server_port": 433,
-      "tag": "wbnet-vmess-2395",
-      "type": "vmess",
-      "uuid": "Free"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "seoul03.zgjok.com",
-      "server_port": 443,
-      "tag": "wbnet-vmess-2396",
-      "tls": {
-        "enabled": true,
-        "server_name": "seoul03.zgjok.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "seoul03.zgjok.com"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "72a0dac4-9689-4a57-b164-5c65bfa94772"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "95.164.4.88",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2397",
-      "transport": {
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "c04c3b34-70fd-4fec-963e-c12d09f36bef"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "pq-brazil1.09vpn.com",
-      "server_port": 80,
-      "tag": "wbnet-vmess-2398",
-      "transport": {
-        "headers": {
-          "Host": "pq-brazil1.09vpn.com"
-        },
-        "path": "/vmess/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "c04c3b34-70fd-4fec-963e-c12d09f36bef"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "8.218.105.196",
-      "server_port": 52752,
-      "tag": "wbnet-vmess-2399",
-      "type": "vmess",
-      "uuid": "925bdbf5-72be-4437-bebf-441c61089f6b"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "47.242.145.160",
-      "server_port": 44457,
-      "tag": "wbnet-vmess-2400",
-      "type": "vmess",
-      "uuid": "40290609-2743-4d85-c9c3-4c72dd151b9f"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "185.84.161.150",
-      "server_port": 20086,
-      "tag": "wbnet-vmess-2401",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "ebba0676-e05a-49ec-8344-d96d749e01c0"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "hgtrojan.zabc.net",
-      "server_port": 2083,
-      "tag": "wbnet-vmess-2402",
-      "tls": {
-        "enabled": true,
-        "server_name": "hgtrojan.zabc.net"
-      },
-      "transport": {
-        "headers": {
-          "Host": "hgtrojan.zabc.net"
-        },
-        "path": "/e6395c20",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "e6395c20-4571-4b34-d6b1-55a5d36e49ea"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "https://t.me/blueshekan",
-      "server_port": 433,
-      "tag": "wbnet-vmess-2403",
-      "type": "vmess",
-      "uuid": "Free"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "https://t.me/blueshekan",
-      "server_port": 433,
-      "tag": "wbnet-vmess-2404",
-      "type": "vmess",
-      "uuid": "Free"
     },
     {
       "alter_id": 0,

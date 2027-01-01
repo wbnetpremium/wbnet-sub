@@ -30,27 +30,6 @@
   "outbounds": [
     {
       "flow": "xtls-rprx-vision",
-      "server": "187.54.52.254",
-      "server_port": 15670,
-      "tag": "🇭🇰 wbnet-radar- Hong Kong-1",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q",
-          "short_id": "d405e0cb146f67f2"
-        },
-        "server_name": "www.lovelive-anime.jp",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "type": "vless",
-      "uuid": "601cb3b6-a056-40cb-a8fe-90832111fca2"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "151.247.44.16",
       "server_port": 52014,
       "tag": "🇭🇰 wbnet-radar- Hong Kong-2",
@@ -280,27 +259,6 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "140.238.55.215",
-      "server_port": 46935,
-      "tag": "🇯🇵 wbnet-radar- Japan-13",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4",
-          "short_id": "e582410c5e3ccd68"
-        },
-        "server_name": "yahoo.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "7a87d516-058e-495a-bc09-e527178639b4"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "23.175.24.62",
       "server_port": 443,
       "tag": "🇯🇵 wbnet-radar- Japan-14",
@@ -340,48 +298,6 @@
       },
       "type": "vless",
       "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "149.88.106.68",
-      "server_port": 52014,
-      "tag": "🇸🇬 wbnet-radar- Singapore-16",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "149.88.106.72",
-      "server_port": 52014,
-      "tag": "🇸🇬 wbnet-radar- Singapore-17",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -531,132 +447,6 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "149.88.106.76",
-      "server_port": 52014,
-      "tag": "🇸🇬 wbnet-radar- Singapore-25",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "149.88.106.76",
-      "server_port": 8443,
-      "tag": "🇸🇬 wbnet-radar- Singapore-26",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "adfstat.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "149.88.106.81",
-      "server_port": 8443,
-      "tag": "🇸🇬 wbnet-radar- Singapore-27",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "adfstat.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "149.88.107.35",
-      "server_port": 52014,
-      "tag": "🇸🇬 wbnet-radar- Singapore-28",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "149.88.107.38",
-      "server_port": 52014,
-      "tag": "🇸🇬 wbnet-radar- Singapore-29",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "149.88.107.38",
-      "server_port": 8443,
-      "tag": "🇸🇬 wbnet-radar- Singapore-30",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "adfstat.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "149.88.107.40",
       "server_port": 8443,
       "tag": "🇸🇬 wbnet-radar- Singapore-31",
@@ -668,27 +458,6 @@
           "short_id": "d4b7e8c1a9f2b3e5"
         },
         "server_name": "adfstat.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "149.88.107.54",
-      "server_port": 52014,
-      "tag": "🇸🇬 wbnet-radar- Singapore-32",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "random"
@@ -1875,27 +1644,6 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "57.129.76.128",
-      "server_port": 8443,
-      "tag": "🇩🇪 wbnet-radar- Germany-89",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "adfstat.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "62.41.37.7",
       "server_port": 52014,
       "tag": "🇩🇪 wbnet-radar- Germany-90",
@@ -2144,26 +1892,6 @@
       },
       "type": "vless",
       "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "141.147.61.235",
-      "server_port": 26261,
-      "tag": "🇩🇪 wbnet-radar- Germany-102",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg"
-        },
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "0a66dfee-7f0c-4a19-b2de-ba632facc32e"
     },
     {
       "server": "45.86.158.205",
@@ -2836,26 +2564,6 @@
       },
       "type": "vless",
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "server": "119.59.98.52",
-      "server_port": 443,
-      "tag": "🇹🇭 wbnet-radar- Thailand-135",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A",
-          "short_id": "a6d88500078b6e0e"
-        },
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "64f1b1f0-6544-41c0-9ebf-c57997383b63"
     },
     {
       "tag": "direct",
