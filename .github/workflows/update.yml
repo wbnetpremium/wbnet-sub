@@ -20,6 +20,7 @@ jobs:
           curl -sL -o /tmp/subng.tar.gz https://github.com/Jungley8/subconverter-ng/releases/download/v0.20.0/subconverter-ng_0.20.0_linux_amd64.tar.gz
           tar xzf /tmp/subng.tar.gz -C /tmp subconverter-ng
           /tmp/subconverter-ng convert --url ./sub.txt --target singbox -o sub.json
+          for f in sub1 sub2 sub3 sub4 sub5; do if [ -f ./$f.txt ]; then /tmp/subconverter-ng convert --url ./$f.txt --target singbox -o $f.json; fi; done
           /tmp/subconverter-ng convert --url ./ru.txt --target singbox -o ru.json
           /tmp/subconverter-ng convert --url ./radar.txt --target singbox -o radar.json
           /tmp/subconverter-ng convert --url ./ss.txt --target singbox -o ss.json
@@ -27,7 +28,7 @@ jobs:
       - run: |
           git config user.name wbnet-bot
           git config user.email bot@users.noreply.github.com
-          git add sub.txt wbnet.yaml ru.txt ru.yaml radar.txt radar.yaml ss.txt sub.json ru.json radar.json ss.json ss.yaml
+          git add sub.txt wbnet.yaml ru.txt ru.yaml radar.txt radar.yaml ss.txt sub.json ru.json radar.json ss.json ss.yaml sub[0-9]*.txt wbnet[0-9]*.yaml sub[0-9]*.json
           git add -A -- ss-collapse-guard.txt 2>/dev/null || true
           git add -A -- main-collapse-guard.txt 2>/dev/null || true
           git diff --cached --quiet || git commit -m "update"
