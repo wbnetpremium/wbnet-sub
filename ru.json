@@ -344,46 +344,6 @@
       "uuid": "129d2744-ba0e-4d71-89bf-fd25bdbe1abb"
     },
     {
-      "server": "198.44.49.11",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-30",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg",
-          "short_id": "ab32f78f"
-        },
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "5593d19d-5ab3-4167-8564-51f1ff30ee64"
-    },
-    {
-      "server": "198.44.49.11",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-31",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg",
-          "short_id": "ab32f78f"
-        },
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "831a174d-ff2d-493a-80ac-2ae2f7816691"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "216.173.64.108",
       "server_port": 443,

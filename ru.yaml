@@ -205,30 +205,6 @@ proxies:
       servername: www.nvidia.com
       tls: true
       uuid: 129d2744-ba0e-4d71-89bf-fd25bdbe1abb
-    - name: "🇺🇸 wbnet-ru- USA-30"
-      type: vless
-      server: 198.44.49.11
-      port: 443
-      client-fingerprint: firefox
-      network: tcp
-      reality-opts:
-        public-key: Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg
-        short-id: ab32f78f
-      servername: www.apple.com
-      tls: true
-      uuid: 5593d19d-5ab3-4167-8564-51f1ff30ee64
-    - name: "🇺🇸 wbnet-ru- USA-31"
-      type: vless
-      server: 198.44.49.11
-      port: 443
-      client-fingerprint: chrome
-      network: tcp
-      reality-opts:
-        public-key: Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg
-        short-id: ab32f78f
-      servername: www.apple.com
-      tls: true
-      uuid: 831a174d-ff2d-493a-80ac-2ae2f7816691
     - name: "🇺🇸 wbnet-ru- USA-32"
       type: vless
       server: 216.173.64.108
