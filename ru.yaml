@@ -14,30 +14,6 @@ dns:
         - 223.5.5.5
         - 119.29.29.29
 proxies:
-    - name: "🇷🇺 wbnet-ru-1"
-      type: vless
-      server: plcdn-a1.msemse.ru
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-        short-id: 58b281371fb21d07
-      servername: plcdn-a1.msemse.ru
-      tls: true
-      uuid: 06285b43-b428-4512-9e49-715154406d4a
-    - name: "🇷🇺 wbnet-ru-2"
-      type: vless
-      server: r8.pythonmakemigreat.wiki
-      port: 443
-      client-fingerprint: firefox
-      network: xhttp
-      reality-opts:
-        public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-      servername: cdn.study.golangwikito.cfd
-      tls: true
-      uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
     - name: "🇫🇮 wbnet-ru- Finland-4"
       type: vless
       server: 92.242.165.157
@@ -114,19 +90,6 @@ proxies:
       servername: aws.amazon.com
       tls: true
       uuid: 8ab86707-6dc1-43bc-8a90-39000f8ee7c0
-    - name: "🇭🇰 wbnet-ru- Hong Kong-12"
-      type: vless
-      server: 108.165.255.247
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: mqhLngU5Ca_Hl55BBlHU1QhNtMuac176HZhMpDY1vgA
-        short-id: 4937bba3910cddd1
-      servername: www.microsoft.com
-      tls: true
-      uuid: 788e3dcd-678d-4f3b-9d05-21bba808d0a3
     - name: "🇮🇱 wbnet-ru- Israel-13"
       type: vless
       server: 82.41.188.236
@@ -140,19 +103,6 @@ proxies:
       servername: 92e6d3t.pl12.velloran.shop
       tls: true
       uuid: 5bab48bb-7c36-4863-b401-9c1cdc3e679a
-    - name: "🇯🇵 wbnet-ru- Japan-15"
-      type: vless
-      server: 161.33.147.111
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: uyJHlLlw0f1wjit1gpLVL7mJ0Z3dCCKZ6Zfyc70cVnI
-        short-id: d1230ab0d048f05b
-      servername: gateway.icloud.com
-      tls: true
-      uuid: 3ebca272-70f5-47b9-909b-aa94dc4ea2fb
     - name: "🇱🇻 wbnet-ru- Latvia-17"
       type: vless
       server: 31.76.104.197
@@ -343,45 +293,6 @@ proxies:
       servername: www.bing.com
       tls: true
       uuid: 00000000-0000-0000-0000-000000000000
-    - name: "🇺🇸 wbnet-ru- USA-39"
-      type: vless
-      server: 47.77.194.87
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: oEOM6X4syw4a-oiJfNDR-bay72nCcT-ZBdo_8lj8E0E
-        short-id: b09a2f4d1f4e72c9
-      servername: www.cloudflare.com
-      tls: true
-      uuid: 330c5b48-03e8-4d84-b7eb-4b08d2753d11
-    - name: "🇺🇸 wbnet-ru- USA-40"
-      type: vless
-      server: 129.153.122.50
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: vIB_-3lWrSG46k_L85Wwd2lsq8Mlgu7pticguMqKjjY
-        short-id: d38c896e2b8f946d
-      servername: www.microsoft.com
-      tls: true
-      uuid: 71358559-2d34-4ba3-b58e-39d2509e5638
-    - name: "🇺🇸 wbnet-ru- USA-42"
-      type: vless
-      server: 167.234.214.197
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: tGX4jvlxWUO4IIpLJnwLj8FBVLysZU8eTig1aODWdkY
-        short-id: 5db392ec49659f5e
-      servername: addons.mozilla.org
-      tls: true
-      uuid: d852bf93-ae99-43bd-94bc-233b3bd3368b
     - name: "🇺🇸 wbnet-ru- USA-47"
       type: vless
       server: 104.164.94.193

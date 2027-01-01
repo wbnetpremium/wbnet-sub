@@ -30,27 +30,6 @@
   "outbounds": [
     {
       "flow": "xtls-rprx-vision",
-      "server": "plcdn-a1.msemse.ru",
-      "server_port": 443,
-      "tag": "🇷🇺 wbnet-ru-1",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA",
-          "short_id": "58b281371fb21d07"
-        },
-        "server_name": "plcdn-a1.msemse.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "92.242.165.157",
       "server_port": 443,
       "tag": "🇫🇮 wbnet-ru- Finland-4",
@@ -179,27 +158,6 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "108.165.255.247",
-      "server_port": 443,
-      "tag": "🇭🇰 wbnet-ru- Hong Kong-12",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "mqhLngU5Ca_Hl55BBlHU1QhNtMuac176HZhMpDY1vgA",
-          "short_id": "4937bba3910cddd1"
-        },
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "788e3dcd-678d-4f3b-9d05-21bba808d0a3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "82.41.188.236",
       "server_port": 443,
       "tag": "🇮🇱 wbnet-ru- Israel-13",
@@ -218,27 +176,6 @@
       },
       "type": "vless",
       "uuid": "5bab48bb-7c36-4863-b401-9c1cdc3e679a"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "161.33.147.111",
-      "server_port": 443,
-      "tag": "🇯🇵 wbnet-ru- Japan-15",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "uyJHlLlw0f1wjit1gpLVL7mJ0Z3dCCKZ6Zfyc70cVnI",
-          "short_id": "d1230ab0d048f05b"
-        },
-        "server_name": "gateway.icloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "3ebca272-70f5-47b9-909b-aa94dc4ea2fb"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -549,69 +486,6 @@
       },
       "type": "vless",
       "uuid": "00000000-0000-0000-0000-000000000000"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "47.77.194.87",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-39",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "oEOM6X4syw4a-oiJfNDR-bay72nCcT-ZBdo_8lj8E0E",
-          "short_id": "b09a2f4d1f4e72c9"
-        },
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "330c5b48-03e8-4d84-b7eb-4b08d2753d11"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "129.153.122.50",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-40",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "vIB_-3lWrSG46k_L85Wwd2lsq8Mlgu7pticguMqKjjY",
-          "short_id": "d38c896e2b8f946d"
-        },
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "71358559-2d34-4ba3-b58e-39d2509e5638"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "167.234.214.197",
-      "server_port": 443,
-      "tag": "🇺🇸 wbnet-ru- USA-42",
-      "tls": {
-        "enabled": true,
-        "reality": {
-          "enabled": true,
-          "public_key": "tGX4jvlxWUO4IIpLJnwLj8FBVLysZU8eTig1aODWdkY",
-          "short_id": "5db392ec49659f5e"
-        },
-        "server_name": "addons.mozilla.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "d852bf93-ae99-43bd-94bc-233b3bd3368b"
     },
     {
       "flow": "xtls-rprx-vision",
