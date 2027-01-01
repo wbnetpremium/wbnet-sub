@@ -328,6 +328,13 @@ proxies:
       port: 2443
       password: b652305a-0c63-4527-8cb3-0ea582076124
       sni: la.freeguard.org
+    - name: wbnet-hysteria2-402
+      type: hysteria2
+      server: 195.128.101.253
+      port: 2443
+      password: b652305a-0c63-4527-8cb3-0ea582076124
+      skip-cert-verify: true
+      sni: ka2.freeguard.org
     - name: wbnet-hysteria2-403
       type: hysteria2
       server: 209.50.228.248
@@ -440,13 +447,6 @@ proxies:
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       skip-cert-verify: true
       sni: vpn-hk-004.fastervpn.world
-    - name: wbnet-hysteria2-447
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: 8.211.175.236,jp
     - name: wbnet-hysteria2-448
       type: hysteria2
       server: 179.254.94.184
@@ -481,12 +481,6 @@ proxies:
       password: github.com/Alvin9999-newpac/fanqiang
       skip-cert-verify: true
       sni: css.rbxcdn.com
-    - name: wbnet-hysteria2-456
-      type: hysteria2
-      server: fre.guren1.me
-      port: 8443
-      password: e795f042-4c9f-46d1-9d85-8816e0ff0cfb
-      sni: fre.guren1.me
     - name: wbnet-hysteria2-457
       type: hysteria2
       server: 132.226.226.189
@@ -532,6 +526,12 @@ proxies:
       password: 84a506ca5aca505696a454d828420b3f
       skip-cert-verify: true
       sni: 140.238.213.114
+    - name: wbnet-hysteria2-467
+      type: hysteria2
+      server: ddfd0b64-tmm5c0-u0aht1-1rz5s.nw4.hyhuawei.com
+      port: 443
+      password: 40e084d6-0316-11f0-90e2-f23c913c8d2b
+      sni: ddfd0b64-tmm5c0-u0aht1-1rz5s.nw4.hyhuawei.com
     - name: wbnet-hysteria2-468
       type: hysteria2
       server: 202.146.222.29
@@ -592,12 +592,6 @@ proxies:
       password: capadm912be8e6:oOFamDlufuLeHFOMNHg5qoj1
       skip-cert-verify: true
       sni: vpn.local
-    - name: wbnet-hysteria2-484
-      type: hysteria2
-      server: d0f180c2-tmm5c0-tphvvu-gacy.nw4.hyhuawei.com
-      port: 443
-      password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
-      sni: d0f180c2-tmm5c0-tphvvu-gacy.nw4.hyhuawei.com
     - name: wbnet-hysteria2-493
       type: hysteria2
       server: 31.76.27.151
@@ -1068,15 +1062,6 @@ proxies:
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       skip-cert-verify: true
       sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
-    - name: wbnet-hysteria2-629
-      type: hysteria2
-      server: hysteria.udpgw.com
-      port: 8443
-      obfs: salamander
-      obfs-password: HysteriaHowdy
-      password: HowdyHysteria2023w0W
-      skip-cert-verify: true
-      sni: sni-here.com%23
     - name: wbnet-hysteria2-630
       type: hysteria2
       server: 209.50.228.248
@@ -1189,6 +1174,13 @@ proxies:
       password: f87376e17da040ed04c9665ce8972930
       skip-cert-verify: true
       sni: 138.2.73.238,sg
+    - name: wbnet-hysteria2-646
+      type: hysteria2
+      server: 138.2.73.238
+      port: 50160
+      password: f87376e17da040ed04c9665ce8972930
+      skip-cert-verify: true
+      sni: www.bing.com%252csg
     - name: wbnet-hysteria2-647
       type: hysteria2
       server: 138.2.73.238
@@ -1196,6 +1188,13 @@ proxies:
       password: f87376e17da040ed04c9665ce8972930
       skip-cert-verify: true
       sni: www.bing.com%2csg
+    - name: wbnet-hysteria2-648
+      type: hysteria2
+      server: 138.2.73.238
+      port: 50160
+      password: f87376e17da040ed04c9665ce8972930
+      skip-cert-verify: true
+      sni: www.bing.com,sg
     - name: wbnet-hysteria2-649
       type: hysteria2
       server: 138.2.73.238
@@ -1258,55 +1257,6 @@ proxies:
       password: oracle_hy2_pass_2026
       skip-cert-verify: true
       sni: off%252cjp%252cjp
-    - name: wbnet-hysteria2-660
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: bing.com%2cjp
-    - name: wbnet-hysteria2-661
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: bing.com,jp,jp
-    - name: wbnet-hysteria2-662
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: off%2cjp
-    - name: wbnet-hysteria2-663
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: off%2cjp%2cjp
-    - name: wbnet-hysteria2-664
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: off,jp
-    - name: wbnet-hysteria2-665
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: off,jp,jp
-    - name: wbnet-hysteria2-666
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: off,jp,jp,jp
     - name: wbnet-hysteria2-667
       type: hysteria2
       server: 8.209.247.109
@@ -1339,6 +1289,13 @@ proxies:
       port: 8443
       password: 35a9ecb40902c0046d5e3288fdd209a6
       sni: 64.83.31.233
+    - name: wbnet-hysteria2-688
+      type: hysteria2
+      server: 47.89.232.46
+      port: 8443
+      password: 4afd4e1b1b0edd429b10d800a1cf64a7
+      skip-cert-verify: true
+      sni: 47.89.232.46%25252cus
     - name: wbnet-hysteria2-689
       type: hysteria2
       server: 47.89.232.46
@@ -1346,13 +1303,6 @@ proxies:
       password: 4afd4e1b1b0edd429b10d800a1cf64a7
       skip-cert-verify: true
       sni: 47.89.232.46%2cus
-    - name: wbnet-hysteria2-690
-      type: hysteria2
-      server: 47.89.232.46
-      port: 8443
-      password: 4afd4e1b1b0edd429b10d800a1cf64a7
-      skip-cert-verify: true
-      sni: 47.89.232.46,us
     - name: wbnet-hysteria2-691
       type: hysteria2
       server: 47.89.232.46
@@ -1360,6 +1310,13 @@ proxies:
       password: 4afd4e1b1b0edd429b10d800a1cf64a7
       skip-cert-verify: true
       sni: hysteria2.local
+    - name: wbnet-hysteria2-692
+      type: hysteria2
+      server: 47.89.232.46
+      port: 8443
+      password: 4afd4e1b1b0edd429b10d800a1cf64a7
+      skip-cert-verify: true
+      sni: hysteria2.local,us,us
     - name: wbnet-hysteria2-693
       type: hysteria2
       server: 172.104.203.43
@@ -1384,12 +1341,6 @@ proxies:
       password: 65cce62b-c419-4c6b-9471-7f909217ac49
       skip-cert-verify: true
       sni: www.bing.com
-    - name: wbnet-hysteria2-696
-      type: hysteria2
-      server: fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com
-      port: 443
-      password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
-      sni: fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com
     - name: wbnet-hysteria2-700
       type: hysteria2
       server: 24.233.8.109
@@ -1399,15 +1350,6 @@ proxies:
       password: 8294f130408299df8cab08c80bf6f819
       skip-cert-verify: true
       sni: www.bing.com
-    - name: wbnet-hysteria2-704
-      type: hysteria2
-      server: 198.44.19.125
-      port: 8444
-      obfs: salamander
-      obfs-password: f8ceea3b22c936043d4e
-      password: 9180a5d0c6d210deafd3
-      skip-cert-verify: true
-      sni: 198-44-19-125.sslip.io
     - name: wbnet-hysteria2-708
       type: hysteria2
       server: 160.187.100.109
@@ -1758,19 +1700,33 @@ proxies:
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       skip-cert-verify: true
       sni: vpn-tw-002.fastervpn.world%5cu0026insecure%3d1%5cu0026allowinsecure%3d1
-    - name: wbnet-hysteria2-767
+    - name: wbnet-hysteria2-764
       type: hysteria2
-      server: b3dfb3ed-tmm5c0-trg4wh-z65w.nw4.hyhuawei.com
-      port: 443
-      password: a2313fba-74a6-11ed-a8bf-f23c91cfbbc9
+      server: 51.15.19.206
+      port: 8443
+      obfs: salamander
+      obfs-password: HysteriaHowdy
+      password: HowdyHysteria2023w0W
       skip-cert-verify: true
-      sni: b3dfb3ed-tmm5c0-trg4wh-z65w.nw4.hyhuawei.com
-    - name: wbnet-hysteria2-769
+      sni: t.me
+    - name: wbnet-hysteria2-765
       type: hysteria2
-      server: 8a10b982-tmm5c0-truoje-1uni.nw4.hyhuawei.com
-      port: 443
-      password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-      sni: 8a10b982-tmm5c0-truoje-1uni.nw4.hyhuawei.com
+      server: 51.15.19.206
+      port: 8443
+      obfs: salamander
+      obfs-password: HysteriaHowdy
+      password: HowdyHysteria2023w0W
+      skip-cert-verify: true
+      sni: vk.com
+    - name: wbnet-hysteria2-766
+      type: hysteria2
+      server: hysteria.udpgw.com
+      port: 8443
+      obfs: salamander
+      obfs-password: HysteriaHowdy
+      password: HowdyHysteria2023w0W
+      skip-cert-verify: true
+      sni: hysteria.udpgw.com
     - name: wbnet-hysteria2-775
       type: hysteria2
       server: 66.70.179.198
@@ -1843,12 +1799,6 @@ proxies:
       password: capadmae6e0190:iZy3zLesAUKUNuQIN984xVCB
       skip-cert-verify: true
       sni: vpn.local
-    - name: wbnet-hysteria2-783
-      type: hysteria2
-      server: arena-pl.lalibobi.online
-      port: 443
-      password: cba11bd8-5b5f-436b-a006-3df053b31a83
-      sni: arena-pl.lalibobi.online
     - name: wbnet-hysteria2-787
       type: hysteria2
       server: promo.betust.net
@@ -1868,13 +1818,15 @@ proxies:
       password: dca14e9f-0501-4b65-b740-b801c09fd80c
       skip-cert-verify: true
       sni: maps.google.com
-    - name: wbnet-hysteria2-792
+    - name: wbnet-hysteria2-795
       type: hysteria2
-      server: 198.247.124.187
-      port: 23456
-      password: dongtaiwang.com
+      server: 152.32.254.68
+      port: 5010
+      obfs: salamander
+      obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+      password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
       skip-cert-verify: true
-      sni: www.bing.com
+      sni: 127.0.0.1
     - name: wbnet-hysteria2-797
       type: hysteria2
       server: 129.159.156.109
@@ -1981,28 +1933,6 @@ proxies:
       password: oracle_hy2_pass_2026
       skip-cert-verify: true
       sni: bing.com
-    - name: wbnet-hysteria2-819
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-    - name: wbnet-hysteria2-820
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: bing.com
-    - name: wbnet-hysteria2-821
-      type: hysteria2
-      server: 8.211.175.236
-      port: 8443
-      alpn:
-        - h3
-      password: u63SxILNwtrQZ7Y1ZrFaZfsA
-      skip-cert-verify: true
-      sni: bing.com
     - name: wbnet-hysteria2-822
       type: hysteria2
       server: 8.209.247.109
@@ -2016,24 +1946,6 @@ proxies:
       port: 443
       password: usqmqUKJFIlCmvkCNSY64L3k
       skip-cert-verify: true
-    - name: wbnet-hysteria2-824
-      type: hysteria2
-      server: 8.209.247.109
-      port: 443
-      alpn:
-        - h3
-      password: usqmqUKJFIlCmvkCNSY64L3k
-      skip-cert-verify: true
-      sni: 8.209.247.109
-    - name: wbnet-hysteria2-825
-      type: hysteria2
-      server: 8.209.247.109
-      port: 443
-      alpn:
-        - h3
-      password: usqmqUKJFIlCmvkCNSY64L3k
-      skip-cert-verify: true
-      sni: bing.com
     - name: wbnet-hysteria2-836
       type: hysteria2
       server: 31.76.27.151
@@ -2069,19 +1981,6 @@ proxies:
       obfs-password: C0DD7bgChaltqnh/T2az6ijM
       password: C0DD7bgChaltqnh/T2az6ijM
       sni: hy2-kr.whuiy.xyz
-    - name: wbnet-hysteria2-844
-      type: hysteria2
-      server: 48.102.166.185
-      port: 443
-      obfs: salamander
-      obfs-password: da46afcd70aee39439c6bfdafa387235
-      password: aa1277571258a76e3274aa6bb30e38aa
-    - name: wbnet-hysteria2-845
-      type: hysteria2
-      server: 23.106.44.13
-      port: 2443
-      password: b652305a-0c63-4527-8cb3-0ea582076124
-      sni: sj5.freeguard.org
     - name: wbnet-hysteria2-847
       type: hysteria2
       server: 156.231.116.252
@@ -2140,6 +2039,18 @@ proxies:
       password: 35a9ecb40902c0046d5e3288fdd209a6
       skip-cert-verify: true
       sni: 64.83.31.233
+    - name: wbnet-hysteria2-970
+      type: hysteria2
+      server: 83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com
+      port: 443
+      password: 40fb1315-191a-11ed-b0ca-f23c91cfbbc9
+      sni: 83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com
+    - name: wbnet-hysteria2-971
+      type: hysteria2
+      server: f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com
+      port: 443
+      password: 40fb1315-191a-11ed-b0ca-f23c91cfbbc9
+      sni: f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com
     - name: wbnet-hysteria2-986
       type: hysteria2
       server: 171.22.183.158
@@ -2172,11 +2083,11 @@ proxies:
       sni: promo.betust.net
     - name: wbnet-hysteria2-997
       type: hysteria2
-      server: 202.146.222.54
+      server: vpn-tw-002.fastervpn.world
       port: 443
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       skip-cert-verify: true
-      sni: vpn-hk-004.fastervpn.world
+      sni: t.me
     - name: wbnet-hysteria2-998
       type: hysteria2
       server: 23.82.99.162
@@ -2526,11 +2437,5 @@ proxies:
       password: github.com/Alvin9999-newpac/fanqiang
       skip-cert-verify: true
       sni: www.microsoft.com
-    - name: wbnet-hysteria2-1047
-      type: hysteria2
-      server: 23.94.208.69
-      port: 443
-      password: 7oPAkMUIMtJSVD4QSGzLc4yK
-      sni: hy2.mm22.top
 proxy-groups: []
 rules: []

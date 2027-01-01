@@ -592,6 +592,18 @@
     },
     {
       "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "server": "195.128.101.253",
+      "server_port": 2443,
+      "tag": "wbnet-hysteria2-402",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "ka2.freeguard.org"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
       "server": "209.50.228.248",
       "server_port": 2443,
       "tag": "wbnet-hysteria2-403",
@@ -789,18 +801,6 @@
       "type": "hysteria2"
     },
     {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-447",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "8.211.175.236,jp"
-      },
-      "type": "hysteria2"
-    },
-    {
       "password": "0b396097d052915ef304b40d2bda6a2d",
       "server": "179.254.94.184",
       "server_port": 8443,
@@ -856,17 +856,6 @@
         "enabled": true,
         "insecure": true,
         "server_name": "css.rbxcdn.com"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "e795f042-4c9f-46d1-9d85-8816e0ff0cfb",
-      "server": "fre.guren1.me",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-456",
-      "tls": {
-        "enabled": true,
-        "server_name": "fre.guren1.me"
       },
       "type": "hysteria2"
     },
@@ -946,6 +935,17 @@
         "enabled": true,
         "insecure": true,
         "server_name": "140.238.213.114"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "password": "40e084d6-0316-11f0-90e2-f23c913c8d2b",
+      "server": "ddfd0b64-tmm5c0-u0aht1-1rz5s.nw4.hyhuawei.com",
+      "server_port": 443,
+      "tag": "wbnet-hysteria2-467",
+      "tls": {
+        "enabled": true,
+        "server_name": "ddfd0b64-tmm5c0-u0aht1-1rz5s.nw4.hyhuawei.com"
       },
       "type": "hysteria2"
     },
@@ -1050,17 +1050,6 @@
         "enabled": true,
         "insecure": true,
         "server_name": "vpn.local"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "20f87b02-0eaa-11eb-8684-f23c913c8d2b",
-      "server": "d0f180c2-tmm5c0-tphvvu-gacy.nw4.hyhuawei.com",
-      "server_port": 443,
-      "tag": "wbnet-hysteria2-484",
-      "tls": {
-        "enabled": true,
-        "server_name": "d0f180c2-tmm5c0-tphvvu-gacy.nw4.hyhuawei.com"
       },
       "type": "hysteria2"
     },
@@ -1877,22 +1866,6 @@
       "type": "hysteria2"
     },
     {
-      "obfs": {
-        "password": "HysteriaHowdy",
-        "type": "salamander"
-      },
-      "password": "HowdyHysteria2023w0W",
-      "server": "hysteria.udpgw.com",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-629",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "sni-here.com%23"
-      },
-      "type": "hysteria2"
-    },
-    {
       "password": "b652305a-0c63-4527-8cb3-0ea582076124",
       "server": "209.50.228.248",
       "server_port": 2443,
@@ -2093,11 +2066,35 @@
       "password": "f87376e17da040ed04c9665ce8972930",
       "server": "138.2.73.238",
       "server_port": 50160,
+      "tag": "wbnet-hysteria2-646",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "www.bing.com%252csg"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "password": "f87376e17da040ed04c9665ce8972930",
+      "server": "138.2.73.238",
+      "server_port": 50160,
       "tag": "wbnet-hysteria2-647",
       "tls": {
         "enabled": true,
         "insecure": true,
         "server_name": "www.bing.com%2csg"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "password": "f87376e17da040ed04c9665ce8972930",
+      "server": "138.2.73.238",
+      "server_port": 50160,
+      "tag": "wbnet-hysteria2-648",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "www.bing.com,sg"
       },
       "type": "hysteria2"
     },
@@ -2209,90 +2206,6 @@
       "type": "hysteria2"
     },
     {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-660",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "bing.com%2cjp"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-661",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "bing.com,jp,jp"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-662",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "off%2cjp"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-663",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "off%2cjp%2cjp"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-664",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "off,jp"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-665",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "off,jp,jp"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-666",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "off,jp,jp,jp"
-      },
-      "type": "hysteria2"
-    },
-    {
       "password": "usqmqUKJFIlCmvkCNSY64L3k",
       "server": "8.209.247.109",
       "server_port": 443,
@@ -2353,6 +2266,18 @@
       "password": "4afd4e1b1b0edd429b10d800a1cf64a7",
       "server": "47.89.232.46",
       "server_port": 8443,
+      "tag": "wbnet-hysteria2-688",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "47.89.232.46%25252cus"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "password": "4afd4e1b1b0edd429b10d800a1cf64a7",
+      "server": "47.89.232.46",
+      "server_port": 8443,
       "tag": "wbnet-hysteria2-689",
       "tls": {
         "enabled": true,
@@ -2365,11 +2290,11 @@
       "password": "4afd4e1b1b0edd429b10d800a1cf64a7",
       "server": "47.89.232.46",
       "server_port": 8443,
-      "tag": "wbnet-hysteria2-690",
+      "tag": "wbnet-hysteria2-691",
       "tls": {
         "enabled": true,
         "insecure": true,
-        "server_name": "47.89.232.46,us"
+        "server_name": "hysteria2.local"
       },
       "type": "hysteria2"
     },
@@ -2377,11 +2302,11 @@
       "password": "4afd4e1b1b0edd429b10d800a1cf64a7",
       "server": "47.89.232.46",
       "server_port": 8443,
-      "tag": "wbnet-hysteria2-691",
+      "tag": "wbnet-hysteria2-692",
       "tls": {
         "enabled": true,
         "insecure": true,
-        "server_name": "hysteria2.local"
+        "server_name": "hysteria2.local,us,us"
       },
       "type": "hysteria2"
     },
@@ -2429,17 +2354,6 @@
       "type": "hysteria2"
     },
     {
-      "password": "6d4abac0-86e6-11ef-83cc-f23c913c8d2b",
-      "server": "fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com",
-      "server_port": 443,
-      "tag": "wbnet-hysteria2-696",
-      "tls": {
-        "enabled": true,
-        "server_name": "fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com"
-      },
-      "type": "hysteria2"
-    },
-    {
       "obfs": {
         "password": "c8827ab99e316c5bd414e21afa915ddf",
         "type": "salamander"
@@ -2452,22 +2366,6 @@
         "enabled": true,
         "insecure": true,
         "server_name": "www.bing.com"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "obfs": {
-        "password": "f8ceea3b22c936043d4e",
-        "type": "salamander"
-      },
-      "password": "9180a5d0c6d210deafd3",
-      "server": "198.44.19.125",
-      "server_port": 8444,
-      "tag": "wbnet-hysteria2-704",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "198-44-19-125.sslip.io"
       },
       "type": "hysteria2"
     },
@@ -3072,25 +2970,50 @@
       "type": "hysteria2"
     },
     {
-      "password": "a2313fba-74a6-11ed-a8bf-f23c91cfbbc9",
-      "server": "b3dfb3ed-tmm5c0-trg4wh-z65w.nw4.hyhuawei.com",
-      "server_port": 443,
-      "tag": "wbnet-hysteria2-767",
+      "obfs": {
+        "password": "HysteriaHowdy",
+        "type": "salamander"
+      },
+      "password": "HowdyHysteria2023w0W",
+      "server": "51.15.19.206",
+      "server_port": 8443,
+      "tag": "wbnet-hysteria2-764",
       "tls": {
         "enabled": true,
         "insecure": true,
-        "server_name": "b3dfb3ed-tmm5c0-trg4wh-z65w.nw4.hyhuawei.com"
+        "server_name": "t.me"
       },
       "type": "hysteria2"
     },
     {
-      "password": "adbd0a82-3336-11ed-bd7c-f23c913c8d2b",
-      "server": "8a10b982-tmm5c0-truoje-1uni.nw4.hyhuawei.com",
-      "server_port": 443,
-      "tag": "wbnet-hysteria2-769",
+      "obfs": {
+        "password": "HysteriaHowdy",
+        "type": "salamander"
+      },
+      "password": "HowdyHysteria2023w0W",
+      "server": "51.15.19.206",
+      "server_port": 8443,
+      "tag": "wbnet-hysteria2-765",
       "tls": {
         "enabled": true,
-        "server_name": "8a10b982-tmm5c0-truoje-1uni.nw4.hyhuawei.com"
+        "insecure": true,
+        "server_name": "vk.com"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "obfs": {
+        "password": "HysteriaHowdy",
+        "type": "salamander"
+      },
+      "password": "HowdyHysteria2023w0W",
+      "server": "hysteria.udpgw.com",
+      "server_port": 8443,
+      "tag": "wbnet-hysteria2-766",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "hysteria.udpgw.com"
       },
       "type": "hysteria2"
     },
@@ -3223,17 +3146,6 @@
       "type": "hysteria2"
     },
     {
-      "password": "cba11bd8-5b5f-436b-a006-3df053b31a83",
-      "server": "arena-pl.lalibobi.online",
-      "server_port": 443,
-      "tag": "wbnet-hysteria2-783",
-      "tls": {
-        "enabled": true,
-        "server_name": "arena-pl.lalibobi.online"
-      },
-      "type": "hysteria2"
-    },
-    {
       "password": "d4ca9415f0eac7897472e1e5b86d2e96",
       "server": "promo.betust.net",
       "server_port": 443,
@@ -3268,14 +3180,18 @@
       "type": "hysteria2"
     },
     {
-      "password": "dongtaiwang.com",
-      "server": "198.247.124.187",
-      "server_port": 23456,
-      "tag": "wbnet-hysteria2-792",
+      "obfs": {
+        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9",
+        "type": "salamander"
+      },
+      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
+      "server": "152.32.254.68",
+      "server_port": 5010,
+      "tag": "wbnet-hysteria2-795",
       "tls": {
         "enabled": true,
         "insecure": true,
-        "server_name": "www.bing.com"
+        "server_name": "127.0.0.1"
       },
       "type": "hysteria2"
     },
@@ -3462,44 +3378,6 @@
       "type": "hysteria2"
     },
     {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-819",
-      "tls": {
-        "enabled": true,
-        "insecure": true
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-820",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "bing.com"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "tag": "wbnet-hysteria2-821",
-      "tls": {
-        "alpn": [
-          "h3"
-        ],
-        "enabled": true,
-        "insecure": true,
-        "server_name": "bing.com"
-      },
-      "type": "hysteria2"
-    },
-    {
       "password": "usqmqUKJFIlCmvkCNSY64L3k",
       "server": "8.209.247.109",
       "server_port": 443,
@@ -3519,36 +3397,6 @@
       "tls": {
         "enabled": true,
         "insecure": true
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "usqmqUKJFIlCmvkCNSY64L3k",
-      "server": "8.209.247.109",
-      "server_port": 443,
-      "tag": "wbnet-hysteria2-824",
-      "tls": {
-        "alpn": [
-          "h3"
-        ],
-        "enabled": true,
-        "insecure": true,
-        "server_name": "8.209.247.109"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "usqmqUKJFIlCmvkCNSY64L3k",
-      "server": "8.209.247.109",
-      "server_port": 443,
-      "tag": "wbnet-hysteria2-825",
-      "tls": {
-        "alpn": [
-          "h3"
-        ],
-        "enabled": true,
-        "insecure": true,
-        "server_name": "bing.com"
       },
       "type": "hysteria2"
     },
@@ -3612,31 +3460,6 @@
       "tls": {
         "enabled": true,
         "server_name": "hy2-kr.whuiy.xyz"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "obfs": {
-        "password": "da46afcd70aee39439c6bfdafa387235",
-        "type": "salamander"
-      },
-      "password": "aa1277571258a76e3274aa6bb30e38aa",
-      "server": "48.102.166.185",
-      "server_port": 443,
-      "tag": "wbnet-hysteria2-844",
-      "tls": {
-        "enabled": true
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
-      "server": "23.106.44.13",
-      "server_port": 2443,
-      "tag": "wbnet-hysteria2-845",
-      "tls": {
-        "enabled": true,
-        "server_name": "sj5.freeguard.org"
       },
       "type": "hysteria2"
     },
@@ -3745,6 +3568,28 @@
       "type": "hysteria2"
     },
     {
+      "password": "40fb1315-191a-11ed-b0ca-f23c91cfbbc9",
+      "server": "83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com",
+      "server_port": 443,
+      "tag": "wbnet-hysteria2-970",
+      "tls": {
+        "enabled": true,
+        "server_name": "83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com"
+      },
+      "type": "hysteria2"
+    },
+    {
+      "password": "40fb1315-191a-11ed-b0ca-f23c91cfbbc9",
+      "server": "f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com",
+      "server_port": 443,
+      "tag": "wbnet-hysteria2-971",
+      "tls": {
+        "enabled": true,
+        "server_name": "f675b7ac-tmeqo0-0-1imi4.hk3.hyhuawei.com"
+      },
+      "type": "hysteria2"
+    },
+    {
       "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
       "server": "171.22.183.158",
       "server_port": 42848,
@@ -3798,13 +3643,13 @@
     },
     {
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "server": "202.146.222.54",
+      "server": "vpn-tw-002.fastervpn.world",
       "server_port": 443,
       "tag": "wbnet-hysteria2-997",
       "tls": {
         "enabled": true,
         "insecure": true,
-        "server_name": "vpn-hk-004.fastervpn.world"
+        "server_name": "t.me"
       },
       "type": "hysteria2"
     },
@@ -4415,17 +4260,6 @@
         "enabled": true,
         "insecure": true,
         "server_name": "www.microsoft.com"
-      },
-      "type": "hysteria2"
-    },
-    {
-      "password": "7oPAkMUIMtJSVD4QSGzLc4yK",
-      "server": "23.94.208.69",
-      "server_port": 443,
-      "tag": "wbnet-hysteria2-1047",
-      "tls": {
-        "enabled": true,
-        "server_name": "hy2.mm22.top"
       },
       "type": "hysteria2"
     },
