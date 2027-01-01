@@ -14,6 +14,30 @@ dns:
         - 223.5.5.5
         - 119.29.29.29
 proxies:
+    - name: "🇷🇺 wbnet-ru-2"
+      type: vless
+      server: r8.pythonmakemigreat.wiki
+      port: 443
+      client-fingerprint: firefox
+      network: xhttp
+      reality-opts:
+        public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+      servername: cdn.study.golangwikito.cfd
+      tls: true
+      uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    - name: "🇫🇮 wbnet-ru- Finland-4"
+      type: vless
+      server: 92.242.165.157
+      port: 443
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
+        short-id: a010989006a71b7d
+      servername: api.orechkin.store
+      tls: true
+      uuid: 05391893-0229-40ee-a0c7-8f3328cd9b6e
     - name: "🇫🇮 wbnet-ru- Finland-5"
       type: vless
       server: 2.26.52.146
@@ -129,6 +153,19 @@ proxies:
       servername: gateway.icloud.com
       tls: true
       uuid: 3ebca272-70f5-47b9-909b-aa94dc4ea2fb
+    - name: "🇱🇻 wbnet-ru- Latvia-17"
+      type: vless
+      server: 31.76.104.197
+      port: 7823
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
+        short-id: "4326"
+      servername: onf.ru
+      tls: true
+      uuid: f2feb027-3900-4aa9-978f-96dfb51ac5e6
     - name: "🇵🇱 wbnet-ru- Poland-18"
       type: vless
       server: 129.101.109.230
@@ -283,6 +320,19 @@ proxies:
       servername: www.microsoft.com
       tls: true
       uuid: 5f01f9eb-a7fc-4dd6-92cd-b4cb8c6f09ad
+    - name: "🇺🇸 wbnet-ru- USA-37"
+      type: vless
+      server: 95.169.4.17
+      port: 27431
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: v9SQrIy5vVmGGf3Tm72lAeCODvJqM3qN7JDVydke8AY
+        short-id: 993414f0bb
+      servername: intel.com
+      tls: true
+      uuid: 3a64969c-f577-4d40-bed2-8d33b9c47783
     - name: "🇺🇸 wbnet-ru- USA-38"
       type: vless
       server: 47.77.216.98
@@ -308,19 +358,19 @@ proxies:
       servername: www.cloudflare.com
       tls: true
       uuid: 330c5b48-03e8-4d84-b7eb-4b08d2753d11
-    - name: "🇺🇸 wbnet-ru- USA-42"
+    - name: "🇺🇸 wbnet-ru- USA-40"
       type: vless
-      server: 167.234.214.197
+      server: 129.153.122.50
       port: 443
       client-fingerprint: firefox
       flow: xtls-rprx-vision
       network: tcp
       reality-opts:
-        public-key: tGX4jvlxWUO4IIpLJnwLj8FBVLysZU8eTig1aODWdkY
-        short-id: 5db392ec49659f5e
-      servername: addons.mozilla.org
+        public-key: vIB_-3lWrSG46k_L85Wwd2lsq8Mlgu7pticguMqKjjY
+        short-id: d38c896e2b8f946d
+      servername: www.microsoft.com
       tls: true
-      uuid: d852bf93-ae99-43bd-94bc-233b3bd3368b
+      uuid: 71358559-2d34-4ba3-b58e-39d2509e5638
     - name: "🇺🇸 wbnet-ru- USA-47"
       type: vless
       server: 104.164.94.193

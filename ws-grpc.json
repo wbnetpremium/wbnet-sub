@@ -3886,6 +3886,25 @@
       "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
     },
     {
+      "server": "31.76.104.19",
+      "server_port": 2083,
+      "tag": "wbnet-ws-grpc-351",
+      "tls": {
+        "enabled": true,
+        "server_name": "onecloudstream.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "path": "/vless-ws",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
+    },
+    {
       "server": "57.129.132.223",
       "server_port": 80,
       "tag": "wbnet-ws-grpc-359",
@@ -4454,6 +4473,20 @@
       "uuid": "18535741-e8b3-4b43-9348-785b55936751"
     },
     {
+      "server": "84.235.244.108",
+      "server_port": 22573,
+      "tag": "wbnet-ws-grpc-415",
+      "transport": {
+        "headers": {
+          "Host": "uae.unixzone.us"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23"
+    },
+    {
       "server": "104.16.0.1",
       "server_port": 2052,
       "tag": "wbnet-ws-grpc-416",
@@ -4856,6 +4889,20 @@
       },
       "type": "vless",
       "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    },
+    {
+      "server": "84.235.244.108",
+      "server_port": 22573,
+      "tag": "wbnet-ws-grpc-454",
+      "transport": {
+        "headers": {
+          "Host": "uae.unixzone.us"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23"
     },
     {
       "server": "152.228.162.19",
@@ -8454,6 +8501,25 @@
       },
       "type": "vless",
       "uuid": "bfbcca95-0a46-458b-8544-278c14f28cfc"
+    },
+    {
+      "server": "31.76.104.19",
+      "server_port": 2083,
+      "tag": "wbnet-ws-grpc-744",
+      "tls": {
+        "enabled": true,
+        "server_name": "onecloudstream.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "path": "/vless-ws",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
     },
     {
       "server": "44.227.253.200",
@@ -13984,6 +14050,28 @@
       },
       "type": "vless",
       "uuid": "18758b47-442c-ce87-982f-95da64c3228b"
+    },
+    {
+      "server": "89.105.208.118",
+      "server_port": 2083,
+      "tag": "wbnet-ws-grpc-1295",
+      "tls": {
+        "alpn": [
+          "http/1.1"
+        ],
+        "enabled": true,
+        "server_name": "onecloudstream.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "path": "/vless-ws?ed",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "1a6063be-dacc-484b-aa0f-42e91e3df5bd"
     },
     {
       "server": "167.233.182.218",

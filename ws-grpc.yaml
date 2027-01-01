@@ -1019,6 +1019,21 @@ proxies:
         headers:
             Host: josni.hoyes.cloudns.ch
         path: /sg-melbi#TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI?ed=512
+    - name: wbnet-ws-grpc-138
+      type: vless
+      server: static.lotussec.com
+      port: 443
+      alpn:
+        - h2
+      client-fingerprint: firefox
+      network: xhttp
+      servername: static.lotussec.com
+      tls: true
+      uuid: 14b48651-3738-4926-bc09-4c04e87ff80b
+      xhttp-opts:
+        host: static.lotussec.com
+        mode: stream-one
+        path: /Join-JavidnamanIran-on-Telegram
     - name: wbnet-ws-grpc-141
       type: vless
       server: 104.16.79.73
@@ -2667,6 +2682,17 @@ proxies:
       ws-opts:
         headers:
             Host: site.check-looks.space
+    - name: wbnet-ws-grpc-351
+      type: vless
+      server: 31.76.104.19
+      port: 2083
+      client-fingerprint: chrome
+      network: ws
+      servername: onecloudstream.com
+      tls: true
+      uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+      ws-opts:
+        path: /vless-ws
     - name: wbnet-ws-grpc-357
       type: vless
       server: 167.233.219.201
@@ -3061,6 +3087,16 @@ proxies:
         headers:
             Host: 57.129.41.216
         path: /vless/
+    - name: wbnet-ws-grpc-415
+      type: vless
+      server: 84.235.244.108
+      port: 22573
+      network: ws
+      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+      ws-opts:
+        headers:
+            Host: uae.unixzone.us
+        path: /
     - name: wbnet-ws-grpc-416
       type: vless
       server: 104.16.0.1
@@ -3339,6 +3375,16 @@ proxies:
         headers:
             Host: jp3.yohototo.top
         path: /tyxyws
+    - name: wbnet-ws-grpc-454
+      type: vless
+      server: 84.235.244.108
+      port: 22573
+      network: ws
+      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+      ws-opts:
+        headers:
+            Host: uae.unixzone.us
+        path: /
     - name: wbnet-ws-grpc-455
       type: vless
       server: 152.228.162.19
@@ -5875,6 +5921,17 @@ proxies:
         headers:
             Host: CdErmP372e9sb.KqBI5003cA.WorKers.DEv
         path: /
+    - name: wbnet-ws-grpc-744
+      type: vless
+      server: 31.76.104.19
+      port: 2083
+      client-fingerprint: firefox
+      network: ws
+      servername: onecloudstream.com
+      tls: true
+      uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+      ws-opts:
+        path: /vless-ws
     - name: wbnet-ws-grpc-747
       type: vless
       server: 31.77.248.237
@@ -10095,6 +10152,19 @@ proxies:
         headers:
             Host: sr-production-c685.up.railway.app
         path: /ws/18758b47-442c-ce87-982f-95da64c3228b
+    - name: wbnet-ws-grpc-1295
+      type: vless
+      server: 89.105.208.118
+      port: 2083
+      alpn:
+        - http/1.1
+      client-fingerprint: chrome
+      network: ws
+      servername: onecloudstream.com
+      tls: true
+      uuid: 1a6063be-dacc-484b-aa0f-42e91e3df5bd
+      ws-opts:
+        path: /vless-ws?ed
     - name: wbnet-ws-grpc-1296
       type: vless
       server: 167.233.182.218
