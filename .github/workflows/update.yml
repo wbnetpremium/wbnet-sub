@@ -32,12 +32,11 @@ jobs:
           /tmp/subconverter-ng convert --url ./ru.txt --target clash -o ru.yaml
           /tmp/subconverter-ng convert --url ./radar.txt --target clash -o radar.yaml
           curl -sL https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-amd64-compatible-v1.19.36.gz -o /tmp/mihomo.gz && gzip -dc /tmp/mihomo.gz > /tmp/mihomo && chmod +x /tmp/mihomo
-          python url_test.py radar.txt radar.yaml
-          python url_test.py hysteria2.txt hysteria2.yaml
-          /tmp/subconverter-ng convert --url ./radar.txt --target clash -o radar.yaml
-          /tmp/subconverter-ng convert --url ./radar.txt --target singbox -o radar.json
-          /tmp/subconverter-ng convert --url ./hysteria2.txt --target clash -o hysteria2.yaml
-          /tmp/subconverter-ng convert --url ./hysteria2.txt --target singbox -o hysteria2.json
+          for f in sub ru ss vmess ws-grpc trojan-ss radar hysteria2; do python url_test.py $f.txt $f.yaml || true; done
+          python3 -c "lines=[l.strip() for l in open('sub.txt') if l.strip()]; parts=[lines[i:i+2500] for i in range(0,len(lines),2500)] or [[]]; [open(f'sub{i}.txt','w').write(chr(10).join(c)+chr(10)) for i,c in enumerate(parts,1)]; print('parts', [len(c) for c in parts])"
+          for f in sub ru ss vmess ws-grpc trojan-ss radar hysteria2; do /tmp/subconverter-ng convert --url ./$f.txt --target clash -o $f.yaml; /tmp/subconverter-ng convert --url ./$f.txt --target singbox -o $f.json; done
+          mv sub.yaml wbnet.yaml
+          for f in sub1 sub2 sub3 sub4 sub5; do if [ -f ./$f.txt ]; then /tmp/subconverter-ng convert --url ./$f.txt --target clash -o wbnet${f#sub}.yaml; /tmp/subconverter-ng convert --url ./$f.txt --target singbox -o $f.json; fi; done
       - run: |
           git config user.name wbnet-bot
           git config user.email bot@users.noreply.github.com
