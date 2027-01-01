@@ -168,3 +168,4 @@ https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/regio
 https://raw.githubusercontent.com/Freedom-Guard-Builder/Freedom-Finder/main/out/configs/mobile.json
 https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/source/config/storage.json
 https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/no_cf_history.json
+https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top100-vless.txt
