@@ -25,10 +25,11 @@ jobs:
           /tmp/subconverter-ng convert --url ./radar.txt --target singbox -o radar.json
           /tmp/subconverter-ng convert --url ./ss.txt --target singbox -o ss.json
           /tmp/subconverter-ng convert --url ./ss.txt --target clash -o ss.yaml
+          for f in vmess ws-grpc trojan-ss hysteria2; do /tmp/subconverter-ng convert --url ./$f.txt --target singbox -o $f.json; /tmp/subconverter-ng convert --url ./$f.txt --target clash -o $f.yaml; done
       - run: |
           git config user.name wbnet-bot
           git config user.email bot@users.noreply.github.com
-          git add sub.txt wbnet.yaml ru.txt ru.yaml radar.txt radar.yaml ss.txt sub.json ru.json radar.json ss.json ss.yaml sub[0-9]*.txt wbnet[0-9]*.yaml sub[0-9]*.json
+          git add sub.txt wbnet.yaml ru.txt ru.yaml radar.txt radar.yaml ss.txt sub.json ru.json radar.json ss.json ss.yaml sub[0-9]*.txt wbnet[0-9]*.yaml sub[0-9]*.json vmess.txt vmess.yaml vmess.json ws-grpc.txt ws-grpc.yaml ws-grpc.json trojan-ss.txt trojan-ss.yaml trojan-ss.json hysteria2.txt hysteria2.yaml hysteria2.json
           git add -A -- ss-collapse-guard.txt 2>/dev/null || true
           git add -A -- main-collapse-guard.txt 2>/dev/null || true
           git diff --cached --quiet || git commit -m "update"
