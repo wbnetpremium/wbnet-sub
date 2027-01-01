@@ -12,32 +12,49 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- name: wbnet-ru-🇧🇬 Bulgaria-1
+- name: wbnet-ru-1
   type: vless
-  server: 188.164.156.216
-  port: 8447
-  uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3
+  server: r8.pythonmakemigreat.wiki
+  port: 443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   udp: true
   tls: true
-  servername: www.cooolbox.bg
+  servername: cdn.study.golangwikito.cfd
   client-fingerprint: chrome
   reality-opts:
-    public-key: H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw
-    short-id: 44087498a48b1bce
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: ''
+  network: xhttp
+  xhttp-opts:
+    path: /
+    host: ''
+- name: wbnet-ru-🇩🇪 Germany-2
+  type: vless
+  server: 213.189.9.208
+  port: 8443
+  uuid: ce14d2ec-fc18-4a8e-a541-c28e6a16a73d
+  udp: true
+  tls: true
+  servername: ger.xatabvpn.cc
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: abH4b9yEL7YcPJ0MZI82N-L2Ej-YYSZjfvq5XfQSwGU
+    short-id: ''
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇫🇷 France-2
+- name: wbnet-ru-🇩🇪 Germany-3
   type: vless
-  server: main.sorixety.zqpm.ir
-  port: 5001
-  uuid: 69b43d5b-c119-4f8c-b3b0-ccc77ebbf658
+  server: 31.59.190.91
+  port: 443
+  uuid: 587b416b-a0ae-4547-8202-3dbef03210dd
   udp: true
   tls: true
-  servername: aparat.com
-  client-fingerprint: chrome
+  servername: jkqlsq.store-mkqls.wiki
+  client-fingerprint: firefox
   reality-opts:
-    public-key: PCz-RNZdxxTLGtUrbMJb5HzhJPTCc9-Qweec1HO0qio
-    short-id: 0bfb9426bc314db0
-- name: wbnet-ru-🇩🇪 Germany-3
+    public-key: vnIswhlc5CLuHodIoLe0U1uBf3kBlDSdonn9rFCdwRQ
+    short-id: f6aff47458b3c5ab
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇩🇪 Germany-4
   type: vless
   server: 189.24.82.215
   port: 443
@@ -50,7 +67,7 @@ proxies:
     public-key: GRcx2r5VpaWCm_mLJgBlVwst9OHJz49FJ5Pr6OoJhWE
     short-id: 09a10d981a490590
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇭🇰 Hong Kong-4
+- name: wbnet-ru-🇭🇰 Hong Kong-5
   type: vless
   server: 38.76.174.25
   port: 8443
@@ -62,19 +79,6 @@ proxies:
   reality-opts:
     public-key: uSdnua6CyhC3gNk-5I_LEfmPI-0s1tlvnS7b42qvawY
     short-id: 4eaa4724f89b9d08
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇭🇰 Hong Kong-5
-  type: vless
-  server: 209.9.201.184
-  port: 443
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  udp: true
-  tls: true
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
-    short-id: e9d638b375f67e5b
   flow: xtls-rprx-vision
 - name: wbnet-ru-🇭🇰 Hong Kong-6
   type: vless
@@ -91,6 +95,19 @@ proxies:
   flow: xtls-rprx-vision
 - name: wbnet-ru-🇭🇰 Hong Kong-7
   type: vless
+  server: 16.106.48.199
+  port: 2053
+  uuid: 8ab86707-6dc1-43bc-8a90-39000f8ee7c0
+  udp: true
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IUwuvwwZB62A-Due0C3vUEWXNmZD1oizU4LjWBA_rkI
+    short-id: 855e3367
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇭🇰 Hong Kong-8
+  type: vless
   server: 108.165.255.247
   port: 443
   uuid: 788e3dcd-678d-4f3b-9d05-21bba808d0a3
@@ -101,19 +118,6 @@ proxies:
   reality-opts:
     public-key: mqhLngU5Ca_Hl55BBlHU1QhNtMuac176HZhMpDY1vgA
     short-id: 4937bba3910cddd1
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇭🇰 Hong Kong-8
-  type: vless
-  server: 103.38.83.82
-  port: 443
-  uuid: d7ceaf26-59f6-44ac-b2c5-60abd815ae3e
-  udp: true
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Fu3ULyVGHHyfSLo0GbCRFzA-uLN2peJYY8TOak1271A
-    short-id: c6950dfa6f3bd156
   flow: xtls-rprx-vision
 - name: wbnet-ru-🇯🇵 Japan-9
   type: vless
@@ -141,60 +145,22 @@ proxies:
     public-key: zHkwtR5dk5aS-NU0sJNFnb3JjXqcSDC9-1TXFeO5IHQ
     short-id: '73110277'
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇯🇵 Japan-11
+- name: wbnet-ru-🇵🇱 Poland-11
   type: vless
-  server: 45.192.207.238
+  server: raskur.stroy-comp.site
   port: 443
-  uuid: c959f936-9291-408d-b3ae-7760044ab902
+  uuid: ce14d2ec-fc18-4a8e-a541-c28e6a16a73d
   udp: true
   tls: true
-  servername: www.cloudflare.com
+  servername: raskur.stroy-comp.site
   client-fingerprint: firefox
   reality-opts:
-    public-key: 5HxrodlLRYamo1kScufXj30uXe-MH_mxRYblWxxp2AA
-    short-id: dbd6ddd1a25499d4
-- name: wbnet-ru-🇯🇵 Japan-12
-  type: vless
-  server: 45.143.234.187
-  port: 443
-  uuid: 17d0cecd-f88b-442f-a569-2be8ae2a3f0b
-  udp: true
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 6zbyAGTOEGPs8sbqJHrLXUuMzJDMfS6vtmyPbgBgITg
-    short-id: 6fe1843d7ae4a7ee
+    public-key: rmUt8I3rRQBu3qiz_Z-kXK87f_M-4rStVM1vSJkxxTM
+    short-id: 8afda70d6054b019
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇯🇵 Japan-13
+- name: wbnet-ru-🇵🇱 Poland-12
   type: vless
-  server: 45.159.48.199
-  port: 24443
-  uuid: 66a9be7f-a36d-488f-a48e-e4a7f69ef051
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: gjgi4zVBWnowM7ExxVXTMW1Bl5DpEQlMsRtftPn5sjo
-    short-id: fc3d38e6e4561230
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇲🇾 Malaysia-14
-  type: vless
-  server: 166.1.249.23
-  port: 443
-  uuid: 4967f48c-59c0-45bf-846c-d442dcd6963f
-  udp: true
-  tls: true
-  servername: www.icloud.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: yYL65F-XDzCqIvS9oCUaXEq0kbRUOI3ZzAD2H-5zdSE
-    short-id: 6ba85179e30d4fc2
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇵🇱 Poland-15
-  type: vless
-  server: 201.58.189.40
+  server: 201.58.190.8
   port: 443
   uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
@@ -205,7 +171,7 @@ proxies:
     public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
     short-id: 58b281371fb21d07
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇵🇱 Poland-16
+- name: wbnet-ru-🇵🇱 Poland-13
   type: vless
   server: plcdn-a1.msemse.ru
   port: 443
@@ -218,58 +184,20 @@ proxies:
     public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
     short-id: 58b281371fb21d07
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇵🇱 Poland-17
+- name: wbnet-ru-🇨🇭 Switzerland-14
   type: vless
-  server: p2tun4.greewebservices.ir
-  port: 2053
-  uuid: ecf027e7-32c3-4f86-8c09-8db9a4380d54
+  server: 185.186.76.37
+  port: 443
+  uuid: ef52d135-09a8-4a4d-990b-c63a1df4dda1
   udp: true
   tls: true
-  servername: www.aparat.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: ZlyoIAVvDFN8KARLfQv1-OHD2ivwIwNcZbcqY5Qz2Fo
-    short-id: fac9ca37589c58de
-- name: wbnet-ru-🇰🇷 South Korea-18
-  type: vless
-  server: 108.165.140.148
-  port: 8443
-  uuid: e7765aef-85f4-4462-a599-a07bbe3919b5
-  udp: true
-  tls: true
-  servername: w0n2t.anitama.net
+  servername: www.googletagmanager.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM
-    short-id: a0
+    public-key: 8-DLo66aDgcliFsdGULhe5QYOJf0cG6WpHvRF8i_h2E
+    short-id: fcea5dee
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇰🇷 South Korea-19
-  type: vless
-  server: 218.38.146.249
-  port: 443
-  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
-  udp: true
-  tls: true
-  servername: www.mathworks.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oM7hQ5fAGlO5ZXu8S_3LhlKViIVatet-OROLFBrLdAk
-    short-id: a9c59bbc
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇰🇷 South Korea-20
-  type: vless
-  server: cc4dd1da7e1a754534215f02fb9ba85d.5167482930.top
-  port: 443
-  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
-  udp: true
-  tls: true
-  servername: www.mathworks.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: oM7hQ5fAGlO5ZXu8S_3LhlKViIVatet-OROLFBrLdAk
-    short-id: a9c59bbc
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇹🇼 Taiwan-21
+- name: wbnet-ru-🇹🇼 Taiwan-15
   type: vless
   server: b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top
   port: 443
@@ -277,28 +205,25 @@ proxies:
   udp: true
   tls: true
   servername: www.blender.org
-  client-fingerprint: chrome
+  client-fingerprint: edge
   reality-opts:
     public-key: rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk
     short-id: afefc2e3
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇳🇱 Netherlands-22
+- name: wbnet-ru-🇳🇱 Netherlands-16
   type: vless
-  server: r8.pythonmakemigreat.wiki
+  server: 11a3aet.al3.kettlemoor.icu
   port: 443
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  uuid: 3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d
   udp: true
   tls: true
-  servername: cdn.study.golangwikito.cfd
+  servername: 11a3aet.al3.kettlemoor.icu
   client-fingerprint: firefox
   reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: ''
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: ''
-- name: wbnet-ru-🇳🇱 Netherlands-23
+    public-key: 7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI
+    short-id: 8a554f2a5bffb13f
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇳🇱 Netherlands-17
   type: vless
   server: 95.140.147.142
   port: 443
@@ -311,85 +236,44 @@ proxies:
     public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
     short-id: a1b2c3d4e5f6
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇬🇧 UK-24
+- name: wbnet-ru-🇳🇱 Netherlands-18
   type: vless
-  server: 89.125.124.52
+  server: 195.80.51.219
   port: 443
-  uuid: 755fc463-e20f-0004-88c6-2783f85da778
+  uuid: f1dbff03-6b63-47aa-b7e9-9722beb5d9c6
   udp: true
   tls: true
-  servername: uk.bunakov-dev.ru
+  servername: 195.80.51.219
   client-fingerprint: firefox
   reality-opts:
-    public-key: eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4
-    short-id: a1b2c3d4e5f6
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-25
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: wbnet-ru-🇹🇷 Turkey-19
   type: vless
-  server: 64.83.63.197
+  server: tr01-a.importmsk.org
   port: 443
-  uuid: 0cca468f-92af-47a0-a162-46a13b5ad70e
+  uuid: f54a077f-c35e-4b13-91cd-89b1b21bce64
   udp: true
   tls: true
-  servername: gateway.icloud.com
+  servername: tr01.importmsk.org
   client-fingerprint: firefox
   reality-opts:
-    public-key: 9wSmlhxhO-PZH5s92MEzlHg_eC328dK1rNE6nuFUvlQ
-    short-id: e82ff743
+    public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
+    short-id: ''
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-26
+- name: wbnet-ru-🇬🇧 UK-20
   type: vless
-  server: 166.88.33.87
+  server: gdd-uk.ok-habits.xyz
   port: 443
-  uuid: 67dbe120-bfd4-40bc-9504-0f5f5dd2cd81
+  uuid: f1dbff03-6b63-47aa-b7e9-9722beb5d9c6
   udp: true
   tls: true
-  servername: www.apple.com
-  client-fingerprint: firefox
+  servername: 1.1.1.1
+  client-fingerprint: hellofirefox_120
   reality-opts:
-    public-key: vya7OaWTyHkxehr3TRKEB7lmOLkd-c7ROrK1ZLXr4HE
-    short-id: eab10c60ac53977a
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-27
-  type: vless
-  server: 95.169.5.53
-  port: 443
-  uuid: 97375bf7-8692-417e-bf97-96868001d593
-  udp: true
-  tls: true
-  servername: luna.llmrelay.ai
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WlhMv-VLz_0hZTD8Bs3cbQYeKzWRnjIvInNKC6hFMQU
-    short-id: e04e5bd35eda1b07
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-28
-  type: vless
-  server: 198.44.32.35
-  port: 443
-  uuid: aaa52d64-5904-4321-ada0-ab988893d73e
-  udp: true
-  tls: true
-  servername: addons.mozilla.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: lDYhNjhsj4RpX0tZyhk0z10Rx30mzXrHxHTQltvOiGo
-    short-id: e67f279d23d9870a
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-29
-  type: vless
-  server: 95.169.5.53
-  port: 2083
-  uuid: c4e087fa-e386-4cdd-8729-99325aabed64
-  udp: true
-  tls: true
-  servername: images.apple.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: t5X2fAT2lvHCuBXZLlWIWlgIRXgAbZnjL0Av75flVXg
-    short-id: 2e484dbe1fda1923
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-30
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: wbnet-ru-🇺🇸 USA-21
   type: vless
   server: 129.203.128.199
   port: 443
@@ -402,7 +286,44 @@ proxies:
     public-key: ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM
     short-id: 36e01cd1ef834218
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-31
+- name: wbnet-ru-🇺🇸 USA-22
+  type: vless
+  server: 38.189.62.62
+  port: 443
+  uuid: 129d2744-ba0e-4d71-89bf-fd25bdbe1abb
+  udp: true
+  tls: true
+  servername: www.nvidia.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6BhtqrguCQnV4QSM176rTDAqcqgboIngiwhHY0YArmg
+    short-id: ce8ab04b
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇺🇸 USA-23
+  type: vless
+  server: 198.44.49.11
+  port: 443
+  uuid: 5593d19d-5ab3-4167-8564-51f1ff30ee64
+  udp: true
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg
+    short-id: ab32f78f
+- name: wbnet-ru-🇺🇸 USA-24
+  type: vless
+  server: 198.44.49.11
+  port: 443
+  uuid: 831a174d-ff2d-493a-80ac-2ae2f7816691
+  udp: true
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Bkc6n0pNA0fM68BQYTuPBNMmSmy1IG16NtN27oAHRlg
+    short-id: ab32f78f
+- name: wbnet-ru-🇺🇸 USA-25
   type: vless
   server: 23.238.36.72
   port: 443
@@ -415,72 +336,46 @@ proxies:
     public-key: bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10
     short-id: 6b15fd7d569bef61
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-32
+- name: wbnet-ru-🇺🇸 USA-26
   type: vless
-  server: 216.167.91.169
+  server: 64.188.1.142
   port: 443
-  uuid: 31c94baf-cd77-41e0-b170-f1de6ae3d15c
+  uuid: 63258e39-50e8-401c-948b-b8a59c646d2d
   udp: true
   tls: true
-  servername: www.microsoft.com
+  servername: www.caltech.edu
   client-fingerprint: firefox
   reality-opts:
-    public-key: BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU
-    short-id: d6cd640b1c990d5a
+    public-key: OOXs7AeuYWLIN8cjcj2DKZpNkndVHo30FeEDPw6cmgY
+    short-id: 6ba85179e30d4fc2
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-33
+- name: wbnet-ru-🇺🇸 USA-27
   type: vless
-  server: 23.95.56.67
+  server: 156.238.231.248
   port: 443
-  uuid: 3780cbc0-89ab-4389-b2ce-90ecf59fbe0c
+  uuid: 7ce6f3d9-7925-4f73-a955-1c8237132a10
   udp: true
   tls: true
-  servername: www.microsoft.com
+  servername: www.adobe.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: O6eJvRW2VRmLTDcpUteyRKlo_1Qp-WnW6-PLo2uZcDA
-    short-id: 4ce3101634be4cd7
+    public-key: x742W3HEvZw2bnech3JR9NnKa4sz1Ub9KCeaN86Sryw
+    short-id: b6ef5cbb70fb4d13
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-34
+- name: wbnet-ru-🇺🇸 USA-28
   type: vless
-  server: 204.152.208.75
+  server: 198.84.90.186
   port: 443
-  uuid: 39e0897b-2a25-4c76-844c-4daa8b0ad9f3
+  uuid: 80ee2132-34eb-4dde-a428-ffc77277bf74
   udp: true
   tls: true
-  servername: www.microsoft.com
+  servername: www.apple.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: fg-XY1q5pghsGYiwtFb0YHAbciKUb4SztShK12iJVXU
-    short-id: 73d5253c134b7f70
+    public-key: aZvi3-uL1HORCpAF1Pt1ff-aVOlPg-i7jLgv51fyLDc
+    short-id: 341e3ede
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-35
-  type: vless
-  server: 104.223.52.48
-  port: 443
-  uuid: 609ee193-b8ad-42d8-8bb3-e011ccbcc0e8
-  udp: true
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: QOUPmCWkpORoQ6WGK2m5XLlRbhmKGuCNS2TIv6N-Z0E
-    short-id: fcc9b3b6e6b37ae2
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-36
-  type: vless
-  server: 38.246.235.82
-  port: 2053
-  uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
-  udp: true
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
-    short-id: f8296be629de3832
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-37
+- name: wbnet-ru-🇺🇸 USA-29
   type: vless
   server: 38.244.25.89
   port: 443
@@ -493,46 +388,46 @@ proxies:
     public-key: etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8
     short-id: 4786fc78d7727096
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-38
+- name: wbnet-ru-🇺🇸 USA-30
   type: vless
-  server: 69.8.134.189
+  server: vpn2.emmiolapi.site
   port: 443
-  uuid: b1bc7c53-afaa-4fbc-9533-07304f356f5e
-  udp: true
-  tls: true
-  servername: addons.mozilla.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0vu437W1X6JKJxTasTn5rfNsoDAcsg9UiX5RIVsmLxg
-    short-id: 0f65c202ed6e9549
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-39
-  type: vless
-  server: 89.208.255.196
-  port: 10443
-  uuid: 95d05447-6be9-4aa0-80ce-9fcdd01fbd8f
-  udp: true
-  tls: true
-  servername: yahoo.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: GVygZHGegRCVYmBXbLhcfmWIAaX7prBktsAdelXJ_UU
-    short-id: ''
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-40
-  type: vless
-  server: 154.44.15.208
-  port: 443
-  uuid: db78b498-f9c7-4190-a895-21a3197723b4
+  uuid: 96acd1f8-8225-4694-82ec-7018285c800d
   udp: true
   tls: true
   servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8
+    short-id: 4786fc78d7727096
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇺🇸 USA-31
+  type: vless
+  server: 23.94.78.72
+  port: 25365
+  uuid: b584da10-9220-4f5d-9d58-a737f84402fb
+  udp: true
+  tls: true
+  servername: apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9KgapbdInqgO6lzidraxgyMAdT76Of-ZY9GqmZ07tgQ
+    short-id: 31dc1d23
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇺🇸 USA-32
+  type: vless
+  server: 103.94.185.73
+  port: 443
+  uuid: 5f01f9eb-a7fc-4dd6-92cd-b4cb8c6f09ad
+  udp: true
+  tls: true
+  servername: www.microsoft.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: Zy4W-dPKKCHqmJaeUle4eS6WaZnomDmBG7oWM7HvQhw
-    short-id: b2d63da4e7162433
+    public-key: 3D6fqDV366uvimxaCr9ZIS4Pz8nAtRQI77FMmoaZnX8
+    short-id: cbdcb97ab6f00ab4
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-41
+- name: wbnet-ru-🇺🇸 USA-33
   type: vless
   server: 95.169.4.17
   port: 27431
@@ -545,33 +440,7 @@ proxies:
     public-key: v9SQrIy5vVmGGf3Tm72lAeCODvJqM3qN7JDVydke8AY
     short-id: 993414f0bb
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-42
-  type: vless
-  server: 95.169.5.53
-  port: 2053
-  uuid: 3ec93249-1f46-4213-ba5f-411e6be6dd1f
-  udp: true
-  tls: true
-  servername: images.apple.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: t5X2fAT2lvHCuBXZLlWIWlgIRXgAbZnjL0Av75flVXg
-    short-id: 2e484dbe1fda1923
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-43
-  type: vless
-  server: 144.34.152.97
-  port: 443
-  uuid: aeac0b5b-3c6e-4823-af2e-4f5dbe99ee6e
-  udp: true
-  tls: true
-  servername: www.amd.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7YFxJvtipRT8ky0g9YyfvF6BIv1zR2HEWfw94P7FEAE
-    short-id: f206c77d951481c2
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-44
+- name: wbnet-ru-🇺🇸 USA-34
   type: vless
   server: 23.94.48.228
   port: 2053
@@ -584,7 +453,7 @@ proxies:
     public-key: foDh9raJbiGszQPMcuKNzYtn1PQdIvNmttzjbtOYP2s
     short-id: 6904c6dc
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-45
+- name: wbnet-ru-🇺🇸 USA-35
   type: vless
   server: 47.77.216.98
   port: 443
@@ -596,7 +465,7 @@ proxies:
   reality-opts:
     public-key: gX_whckmYG2mPhzQsQdMY6gJdTBlTN0AoTe8aRYnNzs
     short-id: 6855792d0b9093d4
-- name: wbnet-ru-🇺🇸 USA-46
+- name: wbnet-ru-🇺🇸 USA-36
   type: vless
   server: 47.77.194.87
   port: 443
@@ -609,33 +478,7 @@ proxies:
     public-key: oEOM6X4syw4a-oiJfNDR-bay72nCcT-ZBdo_8lj8E0E
     short-id: b09a2f4d1f4e72c9
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-47
-  type: vless
-  server: 47.251.172.5
-  port: 443
-  uuid: d37e011f-9db7-4a80-ad00-7ebdaf07a04e
-  udp: true
-  tls: true
-  servername: www.intel.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: mBXv6dcwQX-O7qOdDzP2Z5OIy84BDo_ssfQKGFKPVWs
-    short-id: 8c83497c
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-48
-  type: vless
-  server: 198.104.102.238
-  port: 8443
-  uuid: a4872779-b5f4-45bf-abf7-3fc9aa8c6aee
-  udp: true
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: BrCeQcX1J-38EEgr-MIpRy9--GAWMwLbX6ipGirvQXA
-    short-id: daa478528df9af02
-  flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-49
+- name: wbnet-ru-🇺🇸 USA-37
   type: vless
   server: 129.153.122.50
   port: 443
@@ -648,7 +491,7 @@ proxies:
     public-key: vIB_-3lWrSG46k_L85Wwd2lsq8Mlgu7pticguMqKjjY
     short-id: d38c896e2b8f946d
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-50
+- name: wbnet-ru-🇺🇸 USA-38
   type: vless
   server: 158.101.28.101
   port: 443
@@ -661,33 +504,59 @@ proxies:
     public-key: BLT_Es0zAAnPwjQhFJPvAKB0hkM9UTqRZ_VEAJ0cEis
     short-id: 22d20fc56aa40064
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-51
+- name: wbnet-ru-🇺🇸 USA-39
   type: vless
-  server: 154.23.244.112
-  port: 44638
-  uuid: 098cf6b2-46c9-4fa3-a023-da6285f634e1
+  server: webdisk.jaggyslawa.org
+  port: 443
+  uuid: 73cb2a0d-e2a9-4e61-a343-f2845e8c272e
   udp: true
   tls: true
-  servername: apple.com
-  client-fingerprint: firefox
+  servername: www.tradingview.com
+  client-fingerprint: edge
   reality-opts:
-    public-key: 9hqoftvBDXtf4rUVwhDUFUrprbRN7ns6JuKp9MLBnB4
-    short-id: 3b88847c
+    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
+    short-id: 611ceeb0ae78
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-52
+- name: wbnet-ru-🇺🇸 USA-40
   type: vless
-  server: 38.174.216.225
+  server: webdisk.jaggyslawa.org
   port: 443
-  uuid: 93c16a77-d75a-4987-bacc-24970f5c77d2
+  uuid: 75113671-63e3-452d-87d3-261a37e8b472
+  udp: true
+  tls: true
+  servername: www.mozilla.org
+  client-fingerprint: edge
+  reality-opts:
+    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
+    short-id: baf023e1026a
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇺🇸 USA-41
+  type: vless
+  server: webdisk.jaggyslawa.org
+  port: 443
+  uuid: 88742d38-3f5c-4b9c-b256-7df5db8257ec
+  udp: true
+  tls: true
+  servername: www.mozilla.org
+  client-fingerprint: edge
+  reality-opts:
+    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
+    short-id: 8f79726c5002
+  flow: xtls-rprx-vision
+- name: wbnet-ru-🇺🇸 USA-42
+  type: vless
+  server: webdisk.jaggyslawa.org
+  port: 443
+  uuid: 8cc7d0fc-1b83-4ee3-b51d-8a03a9b19435
   udp: true
   tls: true
   servername: www.microsoft.com
-  client-fingerprint: firefox
+  client-fingerprint: edge
   reality-opts:
-    public-key: IRJYkieZA_FjjWfDCiDltkn7owydZAc4pDzAl47ZXBs
-    short-id: e55ea1f5
+    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
+    short-id: 87174b37ce3b
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇺🇸 USA-53
+- name: wbnet-ru-🇺🇸 USA-43
   type: vless
   server: webdisk.jaggyslawa.org
   port: 443
@@ -700,19 +569,49 @@ proxies:
     public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
     short-id: dda5f542d835
   flow: xtls-rprx-vision
-- name: wbnet-ru-🇨🇦 Canada-54
+- name: wbnet-ru-🇺🇸 USA-44
   type: vless
-  server: 16.216.65.63
-  port: 443
-  uuid: b6d0aa30-bf1f-45ca-a4bc-84a6d78db75d
+  server: 107.172.16.124
+  port: 14770
+  uuid: dfe40dc0-6730-4448-b9fe-09298e744a3d
   udp: true
   tls: true
-  servername: www.microsoft.com
+  servername: www.cloudflare.com
   client-fingerprint: firefox
   reality-opts:
-    public-key: 6PXCjnUutCMtZzDlXXbs8b6Sa9rmh2Gq00u7yjSiGFU
-    short-id: ca816446
+    public-key: cofLwnLKhRS35_NCV2oBKABW506_z-GE2bCP8Xl4azY
+    short-id: e4
   flow: xtls-rprx-vision
+- name: wbnet-ru-🇷🇺 Russia-45
+  type: vless
+  server: yt4.zazazuza.ru
+  port: 8443
+  uuid: 54219158-57ba-002a-bfb2-2186d2025912
+  udp: true
+  tls: true
+  servername: strm.yandex.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI
+    short-id: fbe2d169f20b
+  network: grpc
+  grpc-opts:
+    grpc-service-name: google.storage.v2.Storage
+- name: wbnet-ru-🇫🇷 France-46
+  type: vless
+  server: ru.sosun4ik.top
+  port: 443
+  uuid: acd0cdb3-8e36-45ad-a63a-49369f36cdcb
+  udp: true
+  tls: true
+  servername: ru.sosun4ik.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ySyX4Mm_BgyhABKADbeP9EW9-CyNGBL_QkTfMWqrlSo
+    short-id: 36481eb5da1aa49b
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-matryoshka-rufi
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -720,30 +619,30 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - wbnet-ru-🇧🇬 Bulgaria-1
-  - wbnet-ru-🇫🇷 France-2
+  - wbnet-ru-1
+  - wbnet-ru-🇩🇪 Germany-2
   - wbnet-ru-🇩🇪 Germany-3
-  - wbnet-ru-🇭🇰 Hong Kong-4
+  - wbnet-ru-🇩🇪 Germany-4
   - wbnet-ru-🇭🇰 Hong Kong-5
   - wbnet-ru-🇭🇰 Hong Kong-6
   - wbnet-ru-🇭🇰 Hong Kong-7
   - wbnet-ru-🇭🇰 Hong Kong-8
   - wbnet-ru-🇯🇵 Japan-9
   - wbnet-ru-🇯🇵 Japan-10
-  - wbnet-ru-🇯🇵 Japan-11
-  - wbnet-ru-🇯🇵 Japan-12
-  - wbnet-ru-🇯🇵 Japan-13
-  - wbnet-ru-🇲🇾 Malaysia-14
-  - wbnet-ru-🇵🇱 Poland-15
-  - wbnet-ru-🇵🇱 Poland-16
-  - wbnet-ru-🇵🇱 Poland-17
-  - wbnet-ru-🇰🇷 South Korea-18
-  - wbnet-ru-🇰🇷 South Korea-19
-  - wbnet-ru-🇰🇷 South Korea-20
-  - wbnet-ru-🇹🇼 Taiwan-21
-  - wbnet-ru-🇳🇱 Netherlands-22
-  - wbnet-ru-🇳🇱 Netherlands-23
-  - wbnet-ru-🇬🇧 UK-24
+  - wbnet-ru-🇵🇱 Poland-11
+  - wbnet-ru-🇵🇱 Poland-12
+  - wbnet-ru-🇵🇱 Poland-13
+  - wbnet-ru-🇨🇭 Switzerland-14
+  - wbnet-ru-🇹🇼 Taiwan-15
+  - wbnet-ru-🇳🇱 Netherlands-16
+  - wbnet-ru-🇳🇱 Netherlands-17
+  - wbnet-ru-🇳🇱 Netherlands-18
+  - wbnet-ru-🇹🇷 Turkey-19
+  - wbnet-ru-🇬🇧 UK-20
+  - wbnet-ru-🇺🇸 USA-21
+  - wbnet-ru-🇺🇸 USA-22
+  - wbnet-ru-🇺🇸 USA-23
+  - wbnet-ru-🇺🇸 USA-24
   - wbnet-ru-🇺🇸 USA-25
   - wbnet-ru-🇺🇸 USA-26
   - wbnet-ru-🇺🇸 USA-27
@@ -764,44 +663,36 @@ proxy-groups:
   - wbnet-ru-🇺🇸 USA-42
   - wbnet-ru-🇺🇸 USA-43
   - wbnet-ru-🇺🇸 USA-44
-  - wbnet-ru-🇺🇸 USA-45
-  - wbnet-ru-🇺🇸 USA-46
-  - wbnet-ru-🇺🇸 USA-47
-  - wbnet-ru-🇺🇸 USA-48
-  - wbnet-ru-🇺🇸 USA-49
-  - wbnet-ru-🇺🇸 USA-50
-  - wbnet-ru-🇺🇸 USA-51
-  - wbnet-ru-🇺🇸 USA-52
-  - wbnet-ru-🇺🇸 USA-53
-  - wbnet-ru-🇨🇦 Canada-54
+  - wbnet-ru-🇷🇺 Russia-45
+  - wbnet-ru-🇫🇷 France-46
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - wbnet-ru-🇧🇬 Bulgaria-1
-  - wbnet-ru-🇫🇷 France-2
+  - wbnet-ru-1
+  - wbnet-ru-🇩🇪 Germany-2
   - wbnet-ru-🇩🇪 Germany-3
-  - wbnet-ru-🇭🇰 Hong Kong-4
+  - wbnet-ru-🇩🇪 Germany-4
   - wbnet-ru-🇭🇰 Hong Kong-5
   - wbnet-ru-🇭🇰 Hong Kong-6
   - wbnet-ru-🇭🇰 Hong Kong-7
   - wbnet-ru-🇭🇰 Hong Kong-8
   - wbnet-ru-🇯🇵 Japan-9
   - wbnet-ru-🇯🇵 Japan-10
-  - wbnet-ru-🇯🇵 Japan-11
-  - wbnet-ru-🇯🇵 Japan-12
-  - wbnet-ru-🇯🇵 Japan-13
-  - wbnet-ru-🇲🇾 Malaysia-14
-  - wbnet-ru-🇵🇱 Poland-15
-  - wbnet-ru-🇵🇱 Poland-16
-  - wbnet-ru-🇵🇱 Poland-17
-  - wbnet-ru-🇰🇷 South Korea-18
-  - wbnet-ru-🇰🇷 South Korea-19
-  - wbnet-ru-🇰🇷 South Korea-20
-  - wbnet-ru-🇹🇼 Taiwan-21
-  - wbnet-ru-🇳🇱 Netherlands-22
-  - wbnet-ru-🇳🇱 Netherlands-23
-  - wbnet-ru-🇬🇧 UK-24
+  - wbnet-ru-🇵🇱 Poland-11
+  - wbnet-ru-🇵🇱 Poland-12
+  - wbnet-ru-🇵🇱 Poland-13
+  - wbnet-ru-🇨🇭 Switzerland-14
+  - wbnet-ru-🇹🇼 Taiwan-15
+  - wbnet-ru-🇳🇱 Netherlands-16
+  - wbnet-ru-🇳🇱 Netherlands-17
+  - wbnet-ru-🇳🇱 Netherlands-18
+  - wbnet-ru-🇹🇷 Turkey-19
+  - wbnet-ru-🇬🇧 UK-20
+  - wbnet-ru-🇺🇸 USA-21
+  - wbnet-ru-🇺🇸 USA-22
+  - wbnet-ru-🇺🇸 USA-23
+  - wbnet-ru-🇺🇸 USA-24
   - wbnet-ru-🇺🇸 USA-25
   - wbnet-ru-🇺🇸 USA-26
   - wbnet-ru-🇺🇸 USA-27
@@ -822,16 +713,8 @@ proxy-groups:
   - wbnet-ru-🇺🇸 USA-42
   - wbnet-ru-🇺🇸 USA-43
   - wbnet-ru-🇺🇸 USA-44
-  - wbnet-ru-🇺🇸 USA-45
-  - wbnet-ru-🇺🇸 USA-46
-  - wbnet-ru-🇺🇸 USA-47
-  - wbnet-ru-🇺🇸 USA-48
-  - wbnet-ru-🇺🇸 USA-49
-  - wbnet-ru-🇺🇸 USA-50
-  - wbnet-ru-🇺🇸 USA-51
-  - wbnet-ru-🇺🇸 USA-52
-  - wbnet-ru-🇺🇸 USA-53
-  - wbnet-ru-🇨🇦 Canada-54
+  - wbnet-ru-🇷🇺 Russia-45
+  - wbnet-ru-🇫🇷 France-46
 rules:
 - GEOIP,IR,DIRECT
 - MATCH,SELECT
