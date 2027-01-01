@@ -515,6 +515,14 @@ except Exception:
 for _cat, _lines in _cats.items():
     _named = []
     for _i, _line in enumerate(_lines, 1):
+        if _cat == 'vmess':
+            try:
+                _cfg = _json_cat.loads(base64.b64decode(_line[8:] + '==').decode('utf-8', 'ignore'))
+                _cfg['ps'] = f'wbnet-vmess-{_i}'
+                _named.append('vmess://' + base64.b64encode(_json_cat.dumps(_cfg).encode()).decode())
+                continue
+            except Exception:
+                pass
         _base = _line.split('#')[0]
         _named.append(f"{_base}#wbnet-{_cat}-{_i}")
     open(f'{_cat}.txt', 'w').write('\n'.join(_named) + ('\n' if _named else ''))
