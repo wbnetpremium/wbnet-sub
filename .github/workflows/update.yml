@@ -15,6 +15,7 @@ jobs:
           python-version: '3.12'
       - run: pip install pyyaml
       - run: python build.py
+      - run: python test_filter.py
       - name: Convert with subconverter-ng
         run: |
           curl -sL -o /tmp/subng.tar.gz https://github.com/Jungley8/subconverter-ng/releases/download/v0.20.0/subconverter-ng_0.20.0_linux_amd64.tar.gz
@@ -26,6 +27,10 @@ jobs:
           /tmp/subconverter-ng convert --url ./ss.txt --target singbox -o ss.json
           /tmp/subconverter-ng convert --url ./ss.txt --target clash -o ss.yaml
           for f in vmess ws-grpc trojan-ss hysteria2; do /tmp/subconverter-ng convert --url ./$f.txt --target singbox -o $f.json; /tmp/subconverter-ng convert --url ./$f.txt --target clash -o $f.yaml; done
+          for f in sub1 sub2 sub3 sub4 sub5; do if [ -f ./$f.txt ]; then /tmp/subconverter-ng convert --url ./$f.txt --target clash -o wbnet${f#sub}.yaml; fi; done
+          /tmp/subconverter-ng convert --url ./sub.txt --target clash -o wbnet.yaml
+          /tmp/subconverter-ng convert --url ./ru.txt --target clash -o ru.yaml
+          /tmp/subconverter-ng convert --url ./radar.txt --target clash -o radar.yaml
       - run: |
           git config user.name wbnet-bot
           git config user.email bot@users.noreply.github.com
