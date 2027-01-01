@@ -41,7 +41,7 @@ async def main():
         results = await asyncio.gather(*[check(sem,h,p,cache) if h and p else asyncio.sleep(0,result=False) for h,p in targets])
         alive = [l for l,ok in zip(lines,results) if ok]
         print(fname, len(lines), '->', len(alive), 'alive')
-        if lines and len(alive) < len(lines)*0.3:
+        if lines and len(alive) < len(lines)*0.15:
             print(fname, 'guard: too few alive, keeping original'); continue
         open(fname,'w').write('\n'.join(alive) + ('\n' if alive else ''))
     if os.path.exists('sub.txt'):
