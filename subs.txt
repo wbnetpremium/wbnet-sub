@@ -169,3 +169,7 @@ https://raw.githubusercontent.com/Freedom-Guard-Builder/Freedom-Finder/main/out/
 https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/source/config/storage.json
 https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/no_cf_history.json
 https://raw.githubusercontent.com/imnocrew/vpn-configs/master/top100-vless.txt
+https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt
+https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt
+https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt
+https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs
