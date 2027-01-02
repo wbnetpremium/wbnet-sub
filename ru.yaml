@@ -14,67 +14,69 @@ dns:
         - 223.5.5.5
         - 119.29.29.29
 proxies:
-    - name: "🇭🇰 wbnet-ru- Hong Kong-1"
+    - name: "🇷🇺 wbnet-ru-1"
       type: vless
-      server: 0e05f970-tki800-traezq-1t5n1.hk2.hyhuawei.com
+      server: 168.110.7.136
       port: 443
-      client-fingerprint: chrome
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: QAV-C5tzBFhLPUsexbK77xal8QFZiT918gS1WXcIbmw
+        short-id: e6130a07
+      servername: www.microsoft.com
+      tls: true
+      uuid: 029811ae-b7bd-4184-beda-81da0cdb1f25
+    - name: "🇭🇰 wbnet-ru- Hong Kong-3"
+      type: vless
+      server: 42.3.2.65
+      port: 443
+      client-fingerprint: firefox
       network: tcp
       reality-opts:
         public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
       servername: download.windowsupdate.com
       tls: true
-      uuid: ea800f9e-ca6c-11ef-8e74-f23c913c8d2b
-    - name: "🇯🇵 wbnet-ru- Japan-2"
+      uuid: ea93064c-176c-11f0-885d-f23c91cfbbc9
+    - name: "🇯🇵 wbnet-ru- Japan-4"
       type: vless
-      server: 161.33.147.111
+      server: 168.138.194.15
       port: 443
       client-fingerprint: firefox
       flow: xtls-rprx-vision
       network: tcp
       reality-opts:
-        public-key: uyJHlLlw0f1wjit1gpLVL7mJ0Z3dCCKZ6Zfyc70cVnI
-        short-id: d1230ab0d048f05b
-      servername: gateway.icloud.com
+        public-key: XNpXOMmP2PwEY_Mw8ATpMg8MoLtMMzXUa33epDX_hVs
+        short-id: 58e39922
+      servername: www.microsoft.com
       tls: true
-      uuid: 3ebca272-70f5-47b9-909b-aa94dc4ea2fb
-    - name: "🇸🇬 wbnet-ru- Singapore-3"
+      uuid: 25ccf835-ec63-4032-9426-4a97ad7904c6
+    - name: "🇯🇵 wbnet-ru- Japan-6"
       type: vless
-      server: 13.214.104.187
-      port: 65473
-      client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: fWVC_NR850JIr4nrCfYfvX3ctG4XvKy6ngJ2MPe8Hn0
-      servername: aws.amazon.com
-      tls: true
-      uuid: 9982bbea-5cc8-42d2-ac8f-1815426ef3df
-    - name: "🇷🇺 wbnet-ru- Turkey-6"
-      type: vless
-      server: 217.60.187.14
+      server: 8.211.131.8
       port: 443
       client-fingerprint: firefox
       flow: xtls-rprx-vision
       network: tcp
       reality-opts:
-        public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
-        short-id: 4fa44664f6a566d3
-      servername: ger.milas.click
+        public-key: -6EQEub8IzQx3KBatHnmbSOs2cmlOM9oLXLZFAwZnRw
+        short-id: ffa37767
+      servername: www.apple.com
       tls: true
-      uuid: fbc1ecbf-bebf-4c7e-aca4-e49eb9979be3
-    - name: "🇺🇸 wbnet-ru- USA-7"
+      uuid: 21e9774c-bb55-452a-9f4a-3fb9488aa998
+    - name: "🇳🇱 wbnet-ru- Netherlands-7"
       type: vless
-      server: 82.41.188.101
+      server: 37.49.229.54
       port: 443
       client-fingerprint: firefox
+      flow: xtls-rprx-vision
       network: tcp
       reality-opts:
-        public-key: suhSVR3hxVXQ3gXOyNcrO00SuzSp7iQwqbfB4mriZUI
-        short-id: a2676c52e73fd4d3
-      servername: 6d92a0t.de27.quorral.top
+        public-key: oVHeon8tSGGG8ToktcgwBrAa0uTEaannTR9yZKShtiQ
+        short-id: 8bee1ab3244896b4
+      servername: media.rustle.vip
       tls: true
-      uuid: 027b0ae1-7a98-45ef-9ebb-f449d48baa1f
+      uuid: b219ab9a-60c9-4a9f-8797-d062f4a5ef45
     - name: "🇺🇸 wbnet-ru- USA-8"
       type: vless
       server: 167.234.214.197
@@ -92,7 +94,7 @@ proxies:
       type: vless
       server: 5.178.85.134
       port: 443
-      client-fingerprint: android
+      client-fingerprint: firefox
       flow: xtls-rprx-vision
       network: tcp
       reality-opts:
@@ -101,5 +103,18 @@ proxies:
       servername: crank.kachow.ink
       tls: true
       uuid: b219ab9a-60c9-4a9f-8797-d062f4a5ef45
+    - name: "🇵🇱 wbnet-ru- Poland-10"
+      type: vless
+      server: 185.86.147.85
+      port: 9443
+      client-fingerprint: android
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc
+        short-id: a72e90b4
+      servername: smotrim.ru
+      tls: true
+      uuid: 06285b43-b428-4512-9e49-715154406d4a
 proxy-groups: []
 rules: []
