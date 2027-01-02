@@ -262,7 +262,7 @@ for _ru_url in ('https://raw.githubusercontent.com/igareck/vpn-configs-for-russi
     ru = fetch(_ru_url)
     if ru:
         for line in ru.decode('utf-8','ignore').splitlines():
-        parse_link(line)
+            parse_link(line)
 for i,p in enumerate(proxies,1):
     p['name'] = p['name'].replace('wbnet-','wbnet-ru-',1)
 print('ru nodes:', len(proxies))
