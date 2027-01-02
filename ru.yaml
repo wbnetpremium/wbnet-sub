@@ -14,134 +14,92 @@ dns:
         - 223.5.5.5
         - 119.29.29.29
 proxies:
-    - name: "🇭🇰 wbnet-ru- Hong Kong-11"
+    - name: "🇭🇰 wbnet-ru- Hong Kong-1"
       type: vless
-      server: 16.106.48.199
-      port: 2053
+      server: 0e05f970-tki800-traezq-1t5n1.hk2.hyhuawei.com
+      port: 443
+      client-fingerprint: chrome
+      network: tcp
+      reality-opts:
+        public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+      servername: download.windowsupdate.com
+      tls: true
+      uuid: ea800f9e-ca6c-11ef-8e74-f23c913c8d2b
+    - name: "🇯🇵 wbnet-ru- Japan-2"
+      type: vless
+      server: 161.33.147.111
+      port: 443
+      client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      network: tcp
+      reality-opts:
+        public-key: uyJHlLlw0f1wjit1gpLVL7mJ0Z3dCCKZ6Zfyc70cVnI
+        short-id: d1230ab0d048f05b
+      servername: gateway.icloud.com
+      tls: true
+      uuid: 3ebca272-70f5-47b9-909b-aa94dc4ea2fb
+    - name: "🇸🇬 wbnet-ru- Singapore-3"
+      type: vless
+      server: 13.214.104.187
+      port: 65473
       client-fingerprint: chrome
       flow: xtls-rprx-vision
       network: tcp
       reality-opts:
-        public-key: IUwuvwwZB62A-Due0C3vUEWXNmZD1oizU4LjWBA_rkI
-        short-id: 855e3367
+        public-key: fWVC_NR850JIr4nrCfYfvX3ctG4XvKy6ngJ2MPe8Hn0
       servername: aws.amazon.com
       tls: true
-      uuid: 8ab86707-6dc1-43bc-8a90-39000f8ee7c0
-    - name: "🇵🇱 wbnet-ru- Poland-20"
+      uuid: 9982bbea-5cc8-42d2-ac8f-1815426ef3df
+    - name: "🇷🇺 wbnet-ru- Turkey-6"
       type: vless
-      server: 201.58.190.8
+      server: 217.60.187.14
       port: 443
       client-fingerprint: firefox
       flow: xtls-rprx-vision
       network: tcp
       reality-opts:
-        public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-        short-id: 58b281371fb21d07
-      servername: plcdn-a1.msemse.ru
+        public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
+        short-id: 4fa44664f6a566d3
+      servername: ger.milas.click
       tls: true
-      uuid: 06285b43-b428-4512-9e49-715154406d4a
-    - name: "🇨🇭 wbnet-ru- Switzerland-22"
+      uuid: fbc1ecbf-bebf-4c7e-aca4-e49eb9979be3
+    - name: "🇺🇸 wbnet-ru- USA-7"
       type: vless
-      server: 185.186.76.37
+      server: 82.41.188.101
+      port: 443
+      client-fingerprint: firefox
+      network: tcp
+      reality-opts:
+        public-key: suhSVR3hxVXQ3gXOyNcrO00SuzSp7iQwqbfB4mriZUI
+        short-id: a2676c52e73fd4d3
+      servername: 6d92a0t.de27.quorral.top
+      tls: true
+      uuid: 027b0ae1-7a98-45ef-9ebb-f449d48baa1f
+    - name: "🇺🇸 wbnet-ru- USA-8"
+      type: vless
+      server: 167.234.214.197
       port: 443
       client-fingerprint: firefox
       flow: xtls-rprx-vision
       network: tcp
       reality-opts:
-        public-key: 8-DLo66aDgcliFsdGULhe5QYOJf0cG6WpHvRF8i_h2E
-        short-id: fcea5dee
-      servername: www.googletagmanager.com
+        public-key: tGX4jvlxWUO4IIpLJnwLj8FBVLysZU8eTig1aODWdkY
+        short-id: 5db392ec49659f5e
+      servername: addons.mozilla.org
       tls: true
-      uuid: ef52d135-09a8-4a4d-990b-c63a1df4dda1
-    - name: "🇺🇸 wbnet-ru- USA-29"
+      uuid: d852bf93-ae99-43bd-94bc-233b3bd3368b
+    - name: "🇩🇪 wbnet-ru- Germany-9"
       type: vless
-      server: 38.189.62.62
+      server: 5.178.85.134
       port: 443
-      client-fingerprint: firefox
+      client-fingerprint: android
       flow: xtls-rprx-vision
       network: tcp
       reality-opts:
-        public-key: 6BhtqrguCQnV4QSM176rTDAqcqgboIngiwhHY0YArmg
-        short-id: ce8ab04b
-      servername: www.nvidia.com
+        public-key: Pk1ud983eZGXRMPVopzq6nhUN8oFxEP9PGkuAVcnoAQ
+        short-id: 5c12900f3fc5d9ee
+      servername: crank.kachow.ink
       tls: true
-      uuid: 129d2744-ba0e-4d71-89bf-fd25bdbe1abb
-    - name: "🇺🇸 wbnet-ru- USA-32"
-      type: vless
-      server: 216.173.64.108
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: hbq5ZAZ99LOLv5y2v6rXtH_KFRfyR9I4YKeIAnzk4FA
-        short-id: 2fe7c25b78866e5b
-      servername: www.microsoft.com
-      tls: true
-      uuid: b3d8e470-2f6a-41c9-8e57-9a0c5f1b7e28
-    - name: "🇺🇸 wbnet-ru- USA-34"
-      type: vless
-      server: 198.84.90.186
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: aZvi3-uL1HORCpAF1Pt1ff-aVOlPg-i7jLgv51fyLDc
-        short-id: 341e3ede
-      servername: www.apple.com
-      tls: true
-      uuid: 80ee2132-34eb-4dde-a428-ffc77277bf74
-    - name: "🇺🇸 wbnet-ru- USA-35"
-      type: vless
-      server: 103.94.185.73
-      port: 443
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: 3D6fqDV366uvimxaCr9ZIS4Pz8nAtRQI77FMmoaZnX8
-        short-id: cbdcb97ab6f00ab4
-      servername: www.microsoft.com
-      tls: true
-      uuid: 5f01f9eb-a7fc-4dd6-92cd-b4cb8c6f09ad
-    - name: "🇺🇸 wbnet-ru- USA-38"
-      type: vless
-      server: 47.77.216.98
-      port: 443
-      client-fingerprint: firefox
-      network: tcp
-      reality-opts:
-        public-key: gX_whckmYG2mPhzQsQdMY6gJdTBlTN0AoTe8aRYnNzs
-        short-id: 6855792d0b9093d4
-      servername: www.bing.com
-      tls: true
-      uuid: 00000000-0000-0000-0000-000000000000
-    - name: "🇺🇸 wbnet-ru- USA-47"
-      type: vless
-      server: 104.164.94.193
-      port: 443
-      client-fingerprint: random
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
-        short-id: dda5f542d835
-      servername: www.foxsports.com
-      tls: true
-      uuid: b62e3646-b84d-443c-9c94-718b646502e0
-    - name: "🇺🇸 wbnet-ru- USA-49"
-      type: vless
-      server: 107.172.16.124
-      port: 14770
-      client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      network: tcp
-      reality-opts:
-        public-key: cofLwnLKhRS35_NCV2oBKABW506_z-GE2bCP8Xl4azY
-        short-id: e4
-      servername: www.cloudflare.com
-      tls: true
-      uuid: dfe40dc0-6730-4448-b9fe-09298e744a3d
+      uuid: b219ab9a-60c9-4a9f-8797-d062f4a5ef45
 proxy-groups: []
 rules: []
