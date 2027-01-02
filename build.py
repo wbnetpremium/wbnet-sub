@@ -257,9 +257,11 @@ yaml.safe_dump(doc, open('wbnet.yaml', 'w'), allow_unicode=True, sort_keys=False
 
 # --- separate Russian source (igareck), kept apart from main sub ---
 proxies, seen = [], set()
-ru = fetch('https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt')
-if ru:
-    for line in ru.decode('utf-8','ignore').splitlines():
+for _ru_url in ('https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt',
+                'https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/Vless-Reality-White-Lists-Rus-Mobile.txt'):
+    ru = fetch(_ru_url)
+    if ru:
+        for line in ru.decode('utf-8','ignore').splitlines():
         parse_link(line)
 for i,p in enumerate(proxies,1):
     p['name'] = p['name'].replace('wbnet-','wbnet-ru-',1)
@@ -271,7 +273,7 @@ for x in proxies:
     if x.get('flow'): q['flow']=x['flow']
     q={k:v for k,v in q.items() if v not in ('',None)}
     lines.append(f"vless://{x['uuid']}@{x['server']}:{x['port']}?{urlencode(q)}#{quote(x['name'])}")
-if len(lines)>=20:
+if len(lines)>=5:
     open('ru.txt','w').write('\n'.join(lines)+'\n')
     names=[p['name'] for p in proxies]
     doc={'mixed-port':7890,'allow-lan':False,'mode':'rule','log-level':'info','ipv6':True,'unified-delay':True,
